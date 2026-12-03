@@ -109,7 +109,7 @@
       "id": 213,
       "control_type": "radiobutton",
       "label": "$LOCALIZE[31476]",
-      "visible": "not equals({layout}, Grid)"
+      "visible": "not equals({layout}, Grid) + not In({widget_preset}, [next_up, latest_albums, recent_albums, random_albums, liked_songs, favourites])"
     },
     "widget_art_keyart": {
       "field": "art_keyart",
