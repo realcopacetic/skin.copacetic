@@ -70,10 +70,10 @@
 		<control type="button" id="1004">
 			<description>Reset accent colour</description>
 			<visible>$EXP[skinsettings_Category_General]</visible>
-			<visible>!Skin.String(User_Defined_Accent_Color,copacetic_accent_color)</visible>
+			<visible>Skin.String(User_Defined_Accent_Color)</visible>
 			<label>- $LOCALIZE[31411]</label>
-			<onclick>Skin.SetString(User_Defined_Accent_Color,copacetic_accent_color)</onclick>
-			<onclick>SetFocus(1004)</onclick>
+			<onclick>Skin.Reset(User_Defined_Accent_Color)</onclick>
+			<onclick>SetFocus(1003)</onclick>
 		</control>
 		<control type="label" id="1015">
 			<description>Artwork</description>

@@ -71,7 +71,7 @@
 	<variable name="skinsettings_Description_Label">
 		<!-- The hand rows' hints; every other row's description is in controls_copacetic1.json -->
 		<value condition="Control.HasFocus(1002)">$LOCALIZE[31507]</value>
-		<value condition="Control.HasFocus(1003)">$LOCALIZE[31509]</value>
+		<value condition="Control.HasFocus(1003) | Control.HasFocus(1004)">$LOCALIZE[31509]</value>
 	</variable>
 
 	<variable name="subtitlesearch_Label">

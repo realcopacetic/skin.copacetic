@@ -45,7 +45,7 @@
 				<param name="right" value="150" />
 				<param name="textcolor" value="light" />
 				<param name="type" value="textbox" />
-				<param name="visible" value="!Control.HasFocus(3001) + !Control.HasFocus(1002) + !Control.HasFocus(1003)" />
+				<param name="visible" value="!Control.HasFocus(3001) + !Control.HasFocus(1002) + !Control.HasFocus(1003) + !Control.HasFocus(1004)" />
 			</include>
 			<include content="Description_Label">
 				<param name="bottom" value="40" />
@@ -54,7 +54,7 @@
 				<param name="right" value="150" />
 				<param name="textcolor" value="light" />
 				<param name="type" value="textbox" />
-				<param name="visible" value="Control.HasFocus(1002) | Control.HasFocus(1003)" />
+				<param name="visible" value="Control.HasFocus(1002) | Control.HasFocus(1003) | Control.HasFocus(1004)" />
 			</include>
 		</include>
 	</controls>
