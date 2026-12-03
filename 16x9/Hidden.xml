@@ -249,8 +249,7 @@
 					<onclick>Sendclick(16)</onclick>
 				</item>
 				<item>
-					<description>Left Arrow_With_Tail_Template</description>
-					<!--<label>←</label>-->
+					<description>Left arrow</description>
 					<label>‹</label>
 					<onclick>Sendclick(20)</onclick>
 				</item>
@@ -270,8 +269,7 @@
 					<onclick>Sendclick(13)</onclick>
 				</item>
 				<item>
-					<description>Right Arrow_With_Tail_Template</description>
-					<!--<label>←</label>-->
+					<description>Right arrow</description>
 					<label>›</label>
 					<onclick>Sendclick(22)</onclick>
 				</item>

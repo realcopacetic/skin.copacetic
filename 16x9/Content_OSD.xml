@@ -418,7 +418,7 @@
 		<usecontrolcoords>true</usecontrolcoords>
 		<include content="Simple_Button_Template">
 			<param name="id" value="15" />
-			<param name="description" value="Subtitle Language toggle" />
+			<param name="description" value="Audio Language toggle" />
 			<param name="icon" value="audio" />
 			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[285],home)</onfocus>
 			<onclick>AudioNextLanguage</onclick>
