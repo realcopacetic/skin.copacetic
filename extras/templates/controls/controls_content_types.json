@@ -43,7 +43,7 @@
       "field": "art_keyart",
       "id": 205,
       "control_type": "radiobutton",
-      "visible": "In({content_type}, [movies, sets, tvshows, seasons]) + In({layout}, [list, showcase, strip, grid])",
+      "visible": "In({content_type}, [movies, sets, tvshows, seasons]) + equals({layout}, list) + equals({display}, thumbnails) | In({content_type}, [movies, sets, tvshows, seasons]) + equals({layout}, strip) + equals({display}, posters) | In({content_type}, [movies, sets, tvshows, seasons]) + equals({layout}, grid) + equals({display}, posters) + In({details}, [off, breadcrumb]) | In({content_type}, [movies, sets, tvshows, seasons]) + equals({layout}, showcase) + equals({display}, posters) + not In({details}, [title_overlay, info_overlay])",
       "label": "$LOCALIZE[31498]",
       "description": "$LOCALIZE[31598]"
     },
