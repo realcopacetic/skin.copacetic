@@ -482,8 +482,8 @@
       "field": "script-upnext_Artwork",
       "id": 1410,
       "control_type": "sliderex",
-      "visible": "equals({settings_category}, customisations)",
-      "label": "$LOCALIZE[31491]",
+      "visible": "equals({settings_category}, customisations) + equals({playnext_enabled}, true)",
+      "label": "- $LOCALIZE[31491]",
       "description": "$LOCALIZE[31591]"
     },
     "Pause_Screen_Info_Enabled": {

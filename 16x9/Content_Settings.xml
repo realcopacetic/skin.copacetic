@@ -419,7 +419,8 @@
 			<label>$LOCALIZE[31718]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
 		</control>
-		<!-- Play next: its switch, then two cycles the helper hides while it's off; it shows each value as label2 -->
+		<!-- Play next: its switch, then two cycles (the helper shows each value as label2) and the card's artwork slider, which the
+			helper hides while it's off -->
 		<control type="radiobutton" id="208">
 			<description>Play next on or off</description>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
