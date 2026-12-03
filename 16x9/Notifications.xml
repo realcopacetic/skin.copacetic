@@ -261,7 +261,7 @@
 
 	<include name="Notification_GridView_Shadow">
 		<control type="image">
-			<visible>!$EXP[Music_Player_HasFocus] + Container.Row(0) + [[Container.Column(2) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [Container.Column(3) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Small)] | [Container.Column(3) + $EXP[GridView_Display_IsSquare] + Skin.String(GridView_Size,Horizontal)] | [Container.Column(4) + !$EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [Container.Column(5) + $EXP[GridView_Display_IsPosters] + Skin.String(GridView_Size,Horizontal)] | Container.Column(6)]</visible>
+			<visible>$PARAM[visible]</visible>
 			<bottom>0</bottom>
 			<height>120</height>
 			<texture colordiffuse="dark">views/dropshadow_top_120.png</texture>
@@ -284,19 +284,24 @@
 				<param name="progress_visible" value="$PARAM[progress_visible]" />
 				<param name="progress_top" value="$PARAM[progress_top]" />
 			</include>
-			<include content="Notification_GridView_Shadow" />
+			<!-- Drawn in a window, where Container.Row and Column without an id read its view or focused container -->
+			<include content="Notification_GridView_Shadow">
+				<param name="visible" value="!$EXP[Music_Player_HasFocus] + Container.Row(0) + [[Container.Column(2) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [Container.Column(3) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Small)] | [Container.Column(3) + $EXP[GridView_Display_IsSquare] + Skin.String(GridView_Size,Horizontal)] | [Container.Column(4) + !$EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [Container.Column(5) + $EXP[GridView_Display_IsPosters] + Skin.String(GridView_Size,Horizontal)] | Container.Column(6)]" />
+			</include>
 		</control>
 	</include>
 
 	<include name="Notification_Background">
 		<control type="group">
-			<animation effect="slide" start="0,0" end="0,-10" time="0" condition="!$EXP[Music_Player_HasFocus] + String.IsEqual(Window(home).Property(GridView_Row),0) + [[String.IsEqual(Window(home).Property(GridView_Column),2) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [String.IsEqual(Window(home).Property(GridView_Column),3) + $EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Small)] | [String.IsEqual(Window(home).Property(GridView_Column),3) + $EXP[GridView_Display_IsSquare] + Skin.String(GridView_Size,Horizontal)] | [String.IsEqual(Window(home).Property(GridView_Column),4) + !$EXP[GridView_Display_IsFanart] + Skin.String(GridView_Size,Large)] | [String.IsEqual(Window(home).Property(GridView_Column),5) + $EXP[GridView_Display_IsPosters] + Skin.String(GridView_Size,Horizontal)] | String.IsEqual(Window(home).Property(GridView_Column),6)]">Conditional</animation>
+			<animation effect="slide" start="0,0" end="0,-10" time="0" condition="$EXP[GridView_Notification_Overlap]">Conditional</animation>
 			<visible>$PARAM[background_visible]</visible>
 			<control type="image">
 				<texture colordiffuse="$VAR[Notification_Widget_Background_Color]">views/white_100.png</texture>
 				<aspectratio>scale</aspectratio>
 			</control>
-			<include content="Notification_GridView_Shadow" />
+			<include content="Notification_GridView_Shadow">
+				<param name="visible" value="$EXP[GridView_Notification_Overlap]" />
+			</include>
 		</control>
 	</include>
 
