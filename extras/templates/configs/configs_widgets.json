@@ -73,7 +73,7 @@
       "filter_mode": "exclude",
       "rules": [
         {
-          "condition": "In({widget_preset}, [latest_albums, recent_albums, random_albums, liked_songs, favourites])",
+          "condition": "In({widget_preset}, [next_up, latest_albums, recent_albums, random_albums, liked_songs, favourites])",
           "value": [ "true" ]
         }
       ],
