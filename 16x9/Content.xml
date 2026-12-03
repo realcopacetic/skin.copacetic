@@ -350,15 +350,16 @@
 			<description>Label</description>
 			<label>$LOCALIZE[21899]</label>
 		</control>
-		<!-- Home menu only. The helper hides them too, but only once the window has opened -->
+		<!-- Home menu only, and not while Home's background override ignores them. The helper hides them too, but only once the
+			window has opened -->
 		<control type="button" id="203">
 			<description>Background</description>
-			<visible>String.IsEqual(Window(home).Property(current_mapping),mainmenu)</visible>
+			<visible>String.IsEqual(Window(home).Property(current_mapping),mainmenu) + !Skin.HasSetting(Home_Background_Override_Enabled)</visible>
 			<label>$LOCALIZE[33068]</label>
 		</control>
 		<control type="button" id="204">
 			<description>Fanart slideshow</description>
-			<visible>String.IsEqual(Window(home).Property(current_mapping),mainmenu)</visible>
+			<visible>String.IsEqual(Window(home).Property(current_mapping),mainmenu) + !Skin.HasSetting(Home_Background_Override_Enabled)</visible>
 			<label>$LOCALIZE[20425]</label>
 		</control>
 	</include>

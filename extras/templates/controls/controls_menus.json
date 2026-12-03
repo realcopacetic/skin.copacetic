@@ -32,7 +32,7 @@
       "id": 203,
       "control_type": "button",
       "label": "$LOCALIZE[33068]",
-      "visible": "xml(String.IsEqual(Window(home).Property(current_mapping),mainmenu))",
+      "visible": "xml(String.IsEqual(Window(home).Property(current_mapping),mainmenu) + !Skin.HasSetting(Home_Background_Override_Enabled))",
       "onclick": {
         "type": "browse_single",
         "browseType": "images",
@@ -45,7 +45,7 @@
       "id": 204,
       "control_type": "button",
       "label": "$LOCALIZE[20425]",
-      "visible": "xml(String.IsEqual(Window(home).Property(current_mapping),mainmenu))",
+      "visible": "xml(String.IsEqual(Window(home).Property(current_mapping),mainmenu) + !Skin.HasSetting(Home_Background_Override_Enabled))",
       "onclick": {
         "type": "browse_content",
         "clearable": true,
