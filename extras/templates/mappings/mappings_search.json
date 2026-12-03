@@ -110,7 +110,7 @@
       "episodes": {
         "label": "$LOCALIZE[20360]",
         "target": "videos",
-        "content": "videodb://recentlyaddedepisodes/",
+        "content": "videodb://tvshows/titles/-1/-1/",
         "sortby": "votes",
         "sortorder": "descending",
         "layout": "Strip",
