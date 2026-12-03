@@ -51,7 +51,7 @@
       "field": "art_landscape",
       "id": 206,
       "control_type": "radiobutton",
-      "visible": "not In({content_type}, [episodes, videos, musicvideos]) + In({layout}, [strip, grid])",
+      "visible": "not In({content_type}, [episodes, videos, musicvideos]) + In({layout}, [strip, grid]) + equals({display}, fanart)",
       "label": "$LOCALIZE[31499]",
       "description": "$LOCALIZE[31599]"
     },
