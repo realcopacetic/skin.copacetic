@@ -1,63 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
 
+	<!-- Glyphs drawn from one texture each (Texture_Button_Template), so a fading button shows no bright crossings.
+		Each texture is a whole cell, glyph centred; a 90 cell draws the 120 texture, as the 120 glyph -->
 	<!-- Crosses and pluses -->
-	<include name="Cross_Template">
-		<param name="visible" />
-		<param name="width" />
-		<param name="sidebar" />
-		<param name="thickness" />
-		<param name="rotated" default="true" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<definition>
-			<control type="group">
-				<visible>$PARAM[visible]</visible>
-				<nested />
-				<width>100%</width>
-				<height>100%</height>
-				<control type="group">
-					<animation effect="rotate" center="auto" end="45" time="0" condition="$PARAM[rotated]" reversible="false">Conditional</animation>
-					<centerleft>50%</centerleft>
-					<centertop>50%</centertop>
-					<width>$PARAM[width]</width>
-					<height>$PARAM[width]</height>
-					<control type="image">
-						<centertop>50%</centertop>
-						<height>$PARAM[thickness]</height>
-						<width>100%</width>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-					<control type="image">
-						<centerleft>50%</centerleft>
-						<width>$PARAM[thickness]</width>
-						<height>100%</height>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-				</control>
-			</control>
-		</definition>
-	</include>
-
 	<include name="Cross_unfocused_template_120">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="36" />
-			<param name="sidebar" value="17" />
-			<param name="thickness" value="2" />
-			<param name="rotated" value="true" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_cross_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
 
 	<include name="Cross_unfocused_template_90">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="36" />
-			<param name="sidebar" value="17" />
-			<param name="thickness" value="2" />
-			<param name="rotated" value="true" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_cross_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -76,37 +38,31 @@
 	</include>
 
 	<include name="Cross_focused_template_30">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="16" />
-			<param name="sidebar" value="8" />
-			<param name="thickness" value="3" />
-			<param name="rotated" value="true" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_cross_focused_30.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="30" />
 			<nested />
 		</include>
 	</include>
 
 	<include name="Cross_focused_template_90">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="48" />
-			<param name="sidebar" value="20" />
-			<param name="thickness" value="8" />
-			<param name="rotated" value="true" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_cross_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
 
 	<include name="Cross_focused_template_120">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="48" />
-			<param name="sidebar" value="20" />
-			<param name="thickness" value="8" />
-			<param name="rotated" value="true" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_cross_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -125,25 +81,21 @@
 	</include>
 
 	<include name="Plus_unfocused_template_120">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="32" />
-			<param name="sidebar" value="15" />
-			<param name="thickness" value="2" />
-			<param name="rotated" value="false" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_plus_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
 
 	<include name="Plus_unfocused_template_90">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="32" />
-			<param name="sidebar" value="15" />
-			<param name="thickness" value="2" />
-			<param name="rotated" value="false" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_plus_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -162,25 +114,21 @@
 	</include>
 
 	<include name="Plus_focused_template_120">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="40" />
-			<param name="sidebar" value="16" />
-			<param name="thickness" value="8" />
-			<param name="rotated" value="false" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_plus_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
 
 	<include name="Plus_focused_template_90">
-		<include content="Cross_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="40" />
-			<param name="sidebar" value="16" />
-			<param name="thickness" value="8" />
-			<param name="rotated" value="false" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_plus_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -199,49 +147,12 @@
 	</include>
 
 	<!-- Checks -->
-	<include name="Check_Template">
-		<param name="visible" default="true" />
-		<param name="width" default="27" />
-		<param name="height" default="14" />
-		<param name="thickness" default="2" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<definition>
-			<control type="group">
-				<visible>$PARAM[visible]</visible>
-				<width>100%</width>
-				<height>100%</height>
-				<nested />
-				<control type="group">
-					<animation effect="slide" end="0,-5" time="0" condition="true" reversible="false">Conditional</animation>
-					<animation effect="rotate" center="auto" end="45" time="0" condition="true" reversible="false">Conditional</animation>
-					<centerleft>50%</centerleft>
-					<centertop>50%</centertop>
-					<width>$PARAM[width]</width>
-					<height>$PARAM[height]</height>
-					<control type="image">
-						<left>0</left>
-						<width>$PARAM[thickness]</width>
-						<height>100%</height>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-					<control type="image">
-						<width>100%</width>
-						<bottom>0</bottom>
-						<height>$PARAM[thickness]</height>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-				</control>
-			</control>
-		</definition>
-	</include>
-
 	<include name="Check_unfocused_template_120">
-		<include content="Check_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="height" value="14" />
-			<param name="thickness" value="2" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_check_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -249,36 +160,32 @@
 	<include name="Check_unfocused">
 		<param name="visible" default="true" />
 		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<param name="rotated" default="true" />
 		<param name="width" default="120" />
 		<definition>
 			<include content="Check_unfocused_template_$PARAM[width]">
 				<param name="visible" value="$PARAM[visible]" />
 				<param name="color" value="$PARAM[color]" />
-				<param name="rotated" value="$PARAM[rotated]" />
 				<nested />
 			</include>
 		</definition>
 	</include>
 
 	<include name="Check_focused_template_30">
-		<include content="Check_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="16" />
-			<param name="height" value="8" />
-			<param name="thickness" value="3" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,2" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="texture" value="icons/icon_check_focused_30.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="30" />
+			<nested />
 		</include>
 	</include>
 
 	<include name="Check_focused_template_120">
-		<include content="Check_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="48" />
-			<param name="height" value="24" />
-			<param name="thickness" value="9" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_check_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 			<nested />
 		</include>
 	</include>
@@ -286,62 +193,24 @@
 	<include name="Check_focused">
 		<param name="visible" default="true" />
 		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<param name="rotated" default="true" />
 		<param name="width" default="120" />
 		<definition>
 			<include content="Check_focused_template_$PARAM[width]">
 				<param name="visible" value="$PARAM[visible]" />
 				<param name="color" value="$PARAM[color]" />
-				<param name="rotated" value="$PARAM[rotated]" />
 				<nested />
 			</include>
 		</definition>
 	</include>
 
-	<!-- Arrows -->
-	<include name="Arrow_Template">
-		<param name="visible" default="true" />
-		<param name="width" default="20" />
-		<param name="thickness" default="2" />
-		<param name="rotateend" default="-45" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<definition>
-			<control type="group">
-				<nested />
-				<visible>$PARAM[visible]</visible>
-				<width>100%</width>
-				<height>100%</height>
-				<control type="group">
-					<animation effect="rotate" center="auto" end="$PARAM[rotateend]" time="0" condition="true" reversible="false">Conditional</animation>
-					<centerleft>50%</centerleft>
-					<centertop>50%</centertop>
-					<width>$PARAM[width]</width>
-					<height>$PARAM[width]</height>
-					<control type="image">
-						<top>0</top>
-						<height>$PARAM[thickness]</height>
-						<width>100%</width>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-					<control type="image">
-						<right>0</right>
-						<width>$PARAM[thickness]</width>
-						<height>100%</height>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-				</control>
-			</control>
-		</definition>
-	</include>
-
+	<!-- Arrows: Left and Up mirror the right and down chevrons -->
 	<include name="Left_Arrow_unfocused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="6,0" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="flipx" value="true" />
+			<param name="texture" value="icons/icon_chevron_right_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -358,13 +227,12 @@
 	</include>
 
 	<include name="Left_Arrow_focused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="thickness" value="9" />
-			<param name="rotateend" value="135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="7,0" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="flipx" value="true" />
+			<param name="texture" value="icons/icon_chevron_right_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -381,13 +249,11 @@
 	</include>
 
 	<include name="Right_Arrow_unfocused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="-45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="-6,0" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="texture" value="icons/icon_chevron_right_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -404,13 +270,11 @@
 	</include>
 
 	<include name="Right_Arrow_focused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="thickness" value="9" />
-			<param name="rotateend" value="-45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="-7,0" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="texture" value="icons/icon_chevron_right_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -427,24 +291,12 @@
 	</include>
 
 	<include name="Up_Arrow_unfocused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,6" time="0" condition="true" reversible="false">Conditional</animation>
-		</include>
-	</include>
-
-	<include name="Up_Arrow_unfocused_template_90">
-		<include content="Arrow_Template">
+			<param name="flipy" value="true" />
+			<param name="texture" value="icons/icon_chevron_down_unfocused_120.png" />
 			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="14" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="45" />
-			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,5" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -461,24 +313,12 @@
 	</include>
 
 	<include name="Up_Arrow_focused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="thickness" value="9" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,7" time="0" condition="true" reversible="false">Conditional</animation>
-		</include>
-	</include>
-
-	<include name="Up_Arrow_focused_template_90">
-		<include content="Arrow_Template">
+			<param name="flipy" value="true" />
+			<param name="texture" value="icons/icon_chevron_down_focused_120.png" />
 			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="21" />
-			<param name="thickness" value="6" />
-			<param name="rotateend" value="45" />
-			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,5" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -495,24 +335,11 @@
 	</include>
 
 	<include name="Down_Arrow_unfocused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="-135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,-6" time="0" condition="true" reversible="false">Conditional</animation>
-		</include>
-	</include>
-
-	<include name="Down_Arrow_unfocused_template_90">
-		<include content="Arrow_Template">
+			<param name="texture" value="icons/icon_chevron_down_unfocused_120.png" />
 			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="14" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="-135" />
-			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,-5" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -529,24 +356,11 @@
 	</include>
 
 	<include name="Down_Arrow_focused_template_120">
-		<include content="Arrow_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="thickness" value="9" />
-			<param name="rotateend" value="-135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,-7" time="0" condition="true" reversible="false">Conditional</animation>
-		</include>
-	</include>
-
-	<include name="Down_Arrow_focused_template_90">
-		<include content="Arrow_Template">
+			<param name="texture" value="icons/icon_chevron_down_focused_120.png" />
 			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="21" />
-			<param name="thickness" value="6" />
-			<param name="rotateend" value="-135" />
-			<param name="color" value="$PARAM[color]" />
-			<animation effect="slide" end="0,-5" time="0" condition="true" reversible="false">Conditional</animation>
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -563,79 +377,12 @@
 	</include>
 
 	<!-- Arrows with tails -->
-	<include name="Arrow_With_Tail_Template">
-		<param name="visible" default="true" />
-		<param name="width" default="28" />
-		<param name="arrowhead" default="20" />
-		<param name="tail" default="34" />
-		<param name="thickness" default="2" />
-		<param name="basevisible" default="false" />
-		<param name="basethickness" default="2" />
-		<param name="baseadjustment" default="0" />
-		<param name="rotateend" default="45" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<definition>
-			<control type="group">
-				<visible>$PARAM[visible]</visible>
-				<width>100%</width>
-				<height>100%</height>
-				<control type="group">
-					<nested />
-					<animation effect="rotate" center="auto" end="$PARAM[rotateend]" time="0" condition="true" reversible="false">Conditional</animation>
-					<centerleft>50%</centerleft>
-					<centertop>50%</centertop>
-					<width>$PARAM[width]</width>
-					<height>$PARAM[width]</height>
-					<control type="image">
-						<top>0</top>
-						<height>$PARAM[thickness]</height>
-						<right>0</right>
-						<width>$PARAM[arrowhead]</width>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-					<control type="image">
-						<right>0</right>
-						<width>$PARAM[thickness]</width>
-						<top>0</top>
-						<height>$PARAM[arrowhead]</height>
-						<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-					</control>
-					<control type="group">
-						<animation effect="rotate" center="auto" end="45" time="0" condition="true" reversible="false">Conditional</animation>
-						<centerleft>50%</centerleft>
-						<width>$PARAM[tail]</width>
-						<centertop>50%</centertop>
-						<height>$PARAM[arrowhead]</height>
-						<control type="image">
-							<centertop>50%</centertop>
-							<height>$PARAM[thickness]</height>
-							<width>100%</width>
-							<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-						</control>
-					</control>
-				</control>
-				<control type="image">
-					<animation effect="slide" end="0,-$PARAM[baseadjustment]" time="0" condition="true" reversible="false">Conditional</animation>
-					<visible>$PARAM[basevisible]</visible>
-					<centerleft>50%</centerleft>
-					<centertop>50%</centertop>
-					<width>$PARAM[width]</width>
-					<height>$PARAM[basethickness]</height>
-					<texture colordiffuse="$PARAM[color]">views/white_100.png</texture>
-				</control>
-			</control>
-		</definition>
-	</include>
-
 	<include name="Backspace_unfocused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="28" />
-			<param name="arrowhead" value="20" />
-			<param name="tail" value="34" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_backspace_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -652,14 +399,11 @@
 	</include>
 
 	<include name="Backspace_focused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="40" />
-			<param name="arrowhead" value="28" />
-			<param name="tail" value="42" />
-			<param name="thickness" value="9" />
-			<param name="rotateend" value="135" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_backspace_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -676,14 +420,11 @@
 	</include>
 
 	<include name="Shift_unfocused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="arrowhead" value="15" />
-			<param name="tail" value="26" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_shift_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -700,14 +441,11 @@
 	</include>
 
 	<include name="Shift_focused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="34" />
-			<param name="arrowhead" value="26" />
-			<param name="tail" value="34" />
-			<param name="thickness" value="8" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
+			<param name="texture" value="icons/icon_shift_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -724,17 +462,11 @@
 	</include>
 
 	<include name="Caps_unfocused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="arrowhead" value="15" />
-			<param name="tail" value="26" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<param name="basevisible" value="true" />
-			<param name="basethickness" value="2" />
-			<param name="baseadjustment" value="13" />
+			<param name="texture" value="icons/icon_caps_unfocused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -751,17 +483,11 @@
 	</include>
 
 	<include name="Caps_focused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="40" />
-			<param name="arrowhead" value="26" />
-			<param name="tail" value="34" />
-			<param name="thickness" value="8" />
-			<param name="rotateend" value="45" />
+		<include content="Texture_Button_Template">
 			<param name="color" value="$PARAM[color]" />
-			<param name="basevisible" value="true" />
-			<param name="basethickness" value="6" />
-			<param name="baseadjustment" value="26" />
+			<param name="texture" value="icons/icon_caps_focused_120.png" />
+			<param name="visible" value="$PARAM[visible]" />
+			<param name="width" value="120" />
 		</include>
 	</include>
 
@@ -771,54 +497,6 @@
 		<param name="width" default="120" />
 		<definition>
 			<include content="Caps_focused_template_$PARAM[width]">
-				<param name="visible" value="$PARAM[visible]" />
-				<param name="color" value="$PARAM[color]" />
-			</include>
-		</definition>
-	</include>
-
-	<include name="Download_unfocused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="20" />
-			<param name="arrowhead" value="15" />
-			<param name="tail" value="26" />
-			<param name="thickness" value="2" />
-			<param name="rotateend" value="225" />
-			<param name="color" value="$PARAM[color]" />
-		</include>
-	</include>
-
-	<include name="Download_unfocused">
-		<param name="visible" default="true" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<param name="width" default="120" />
-		<definition>
-			<include content="Download_unfocused_template_$PARAM[width]">
-				<param name="visible" value="$PARAM[visible]" />
-				<param name="color" value="$PARAM[color]" />
-			</include>
-		</definition>
-	</include>
-
-	<include name="Download_focused_template_120">
-		<include content="Arrow_With_Tail_Template">
-			<param name="visible" value="$PARAM[visible]" />
-			<param name="width" value="34" />
-			<param name="arrowhead" value="26" />
-			<param name="tail" value="34" />
-			<param name="thickness" value="8" />
-			<param name="rotateend" value="225" />
-			<param name="color" value="$PARAM[color]" />
-		</include>
-	</include>
-
-	<include name="Download_focused">
-		<param name="visible" default="true" />
-		<param name="color" default="$VAR[Breadcrumb_Label_Color]" />
-		<param name="width" default="120" />
-		<definition>
-			<include content="Download_focused_template_$PARAM[width]">
 				<param name="visible" value="$PARAM[visible]" />
 				<param name="color" value="$PARAM[color]" />
 			</include>
@@ -914,12 +592,14 @@
 	</include>
 
 
-	<!-- Texture buttons -->
+	<!-- Texture buttons. flipx, flipy mirror the texture, so one chevron file serves two directions -->
 	<include name="Texture_Button_Template">
+		<param name="color" />
+		<param name="flipx" default="false" />
+		<param name="flipy" default="false" />
+		<param name="texture" />
 		<param name="visible" default="true" />
 		<param name="width" />
-		<param name="texture" />
-		<param name="color" />
 		<definition>
 			<control type="group">
 				<visible>$PARAM[visible]</visible>
@@ -929,7 +609,7 @@
 					<centerleft>50%</centerleft>
 					<width>$PARAM[width]</width>
 					<height>$PARAM[width]</height>
-					<texture colordiffuse="$PARAM[color]">$PARAM[texture]</texture>
+					<texture colordiffuse="$PARAM[color]" flipx="$PARAM[flipx]" flipy="$PARAM[flipy]">$PARAM[texture]</texture>
 					<aspectratio>scale</aspectratio>
 				</control>
 			</control>
@@ -1531,7 +1211,6 @@
 			<include content="Check_unfocused_template_$PARAM[width]">
 				<param name="visible" value="!String.Contains(Container.FolderPath,/user/) + [ListItem.Property(Addon.IsInstalled) | String.Contains(ListItem.Label,Copacetic)]" />
 				<param name="color" value="$PARAM[color]" />
-				<param name="rotated" value="true" />
 				<nested />
 			</include>
 			<include content="Cross_unfocused_template_$PARAM[width]">
@@ -1549,7 +1228,6 @@
 			<include content="Check_focused_template_$PARAM[width]">
 				<param name="visible" value="!String.Contains(Container.FolderPath,/user/) + [ListItem.Property(Addon.IsInstalled) | String.Contains(ListItem.Label,Copacetic)]" />
 				<param name="color" value="$PARAM[color]" />
-				<param name="rotated" value="true" />
 				<nested />
 			</include>
 			<include content="Cross_focused_template_$PARAM[width]">
