@@ -291,23 +291,26 @@
 		<value>special://skin/extras/skinsettings/embedded-list-off_night.jpg</value>
 	</variable>
 
-	<!-- The view editor's picture: keyart or posters while the keyart switch has focus, otherwise the highlighted kind of item's layout (List has none) -->
+	<!-- The view editor's picture: keyart or posters while the keyart switch has focus, otherwise the highlighted kind of item's layout and art
+	     (the editor's display row), in the theme, and for Grid the size: <layout>[_<art>][_<size>]_<night|light>.jpg -->
 	<variable name="viewsettings_Screenshot">
 		<value condition="Control.HasFocus(205) + String.IsEqual(Container(100).ListItem.Property(art_keyart),true) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/prefer-keyart_light.jpg</value>
 		<value condition="Control.HasFocus(205) + String.IsEqual(Container(100).ListItem.Property(art_keyart),true)">special://skin/extras/skinsettings/prefer-keyart_night.jpg</value>
 		<value condition="Control.HasFocus(205) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/prefer-posters_light.jpg</value>
 		<value condition="Control.HasFocus(205)">special://skin/extras/skinsettings/prefer-posters_night.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),billboard)">special://skin/resources/screenshot-07.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),showcase) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/showcase_light.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),showcase)">special://skin/extras/skinsettings/showcase_night.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),strip) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/strip_light.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),strip)">special://skin/extras/skinsettings/strip_night.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid) + Skin.String(GridView_Size,Horizontal) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/grid_horizontal_light.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid) + Skin.String(GridView_Size,Horizontal)">special://skin/extras/skinsettings/grid_horizontal_night.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid) + Skin.String(GridView_Size,Large) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/grid_large_light.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid) + Skin.String(GridView_Size,Large)">special://skin/extras/skinsettings/grid_large_night.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid) + Skin.String(Theme,Light)">special://skin/extras/skinsettings/grid_small_light.jpg</value>
-		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid)">special://skin/extras/skinsettings/grid_small_night.jpg</value>
+		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),billboard)">special://skin/extras/skinsettings/billboard_$VAR[viewsettings_Screenshot_Theme].jpg</value>
+		<value condition="String.IsEqual(Container(100).ListItem.Property(layout),grid)">special://skin/extras/skinsettings/grid_$INFO[Container(100).ListItem.Property(display)]_$VAR[viewsettings_Screenshot_Grid_Size]_$VAR[viewsettings_Screenshot_Theme].jpg</value>
+		<value condition="!String.IsEmpty(Container(100).ListItem.Property(layout))">special://skin/extras/skinsettings/$INFO[Container(100).ListItem.Property(layout)]_$INFO[Container(100).ListItem.Property(display)]_$VAR[viewsettings_Screenshot_Theme].jpg</value>
+	</variable>
+	<!-- Unset is Large, as the Grid view reads it (Viewtype_505_Grid.xml:48) -->
+	<variable name="viewsettings_Screenshot_Grid_Size">
+		<value condition="Skin.String(GridView_Size,Horizontal)">horizontal</value>
+		<value condition="Skin.String(GridView_Size,Small)">small</value>
+		<value>large</value>
+	</variable>
+	<variable name="viewsettings_Screenshot_Theme">
+		<value condition="Skin.String(Theme,Light)">light</value>
+		<value>night</value>
 	</variable>
 
 	<!-- The video bookmarks' Grid Fanart row (Kodi's list 11) on reel, slots -2 to 4: each bookmark's thumb, none past the list's ends -->
