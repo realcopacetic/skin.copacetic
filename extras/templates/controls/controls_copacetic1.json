@@ -432,13 +432,24 @@
       "visible": "equals({settings_category}, customisations)",
       "label": "$LOCALIZE[31478]"
     },
-    "Subtitle_Limiter": {
-      "field": "Subtitle_Limiter",
+    "subtitle_language": {
+      "field": "subtitle_language",
       "id": 1421,
-      "control_type": "edit",
+      "control_type": "button",
       "visible": "equals({settings_category}, customisations)",
       "label": "$LOCALIZE[286]",
-      "description": "$LOCALIZE[31811]"
+      "onclick": {
+        "type": "multiselect",
+        "heading": "$LOCALIZE[286]",
+        "empty": "none"
+      }
+    },
+    "subtitle_kind": {
+      "field": "subtitle_kind",
+      "id": 1422,
+      "control_type": "cycle",
+      "visible": "equals({settings_category}, customisations) + not equals({subtitle_language}, none)",
+      "label": "- Subtitle type"
     },
     "Video_Breadcrumb_Disabled": {
       "field": "Video_Breadcrumb_Disabled",

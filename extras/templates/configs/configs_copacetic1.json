@@ -89,6 +89,26 @@
       "items": { "0": "$LOCALIZE[351]", "6": "6", "7": "7", "8": "8", "9": "9", "10": "10" },
       "defaults": { "*": "8" }
     },
+    "subtitle_language": {
+      "items": {
+        "none": "$LOCALIZE[231]",
+        "eng": "English", "fre": "French", "ger": "German",
+        "spa": "Spanish", "ita": "Italian", "jpn": "Japanese",
+        "kor": "Korean", "chi": "Chinese", "dut": "Dutch",
+        "por": "Portuguese", "rus": "Russian", "swe": "Swedish",
+        "nor": "Norwegian", "dan": "Danish", "fin": "Finnish",
+        "pol": "Polish", "cze": "Czech", "hun": "Hungarian",
+        "gre": "Greek", "tur": "Turkish", "heb": "Hebrew",
+        "ara": "Arabic", "hin": "Hindi", "tha": "Thai",
+        "ukr": "Ukrainian"
+      },
+      "separator": "|",
+      "defaults": { "*": "none" }
+    },
+    "subtitle_kind": {
+      "items": { "forced": "Forced", "full": "Full", "impaired": "Hearing impaired" },
+      "defaults": { "*": "full" }
+    },
     "script-upnext_Artwork": {
       "items": { "Posters": "$LOCALIZE[31006]", "Fanart": "$LOCALIZE[31007]", "Square": "$LOCALIZE[31008]" },
       "defaults": { "*": "Fanart" }

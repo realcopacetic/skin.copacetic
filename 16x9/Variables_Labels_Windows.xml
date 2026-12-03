@@ -82,8 +82,9 @@
 	</variable>
 
 	<variable name="videoosd_Subtitle_Toggle_Label">
-		<!-- LANG / Disabled / Not available -->
+		<!-- LANG / No preferred / Disabled / Not available -->
 		<value condition="VideoPlayer.SubtitlesEnabled + VideoPlayer.HasSubtitles">[UPPERCASE]$INFO[VideoPlayer.SubtitlesLanguage][/UPPERCASE]</value>
+		<value condition="VideoPlayer.HasSubtitles + String.IsEqual(Window(home).Property(player_subtitle_kind),missing)">No preferred</value><!-- player_stream found none of the chosen languages and type; cleared at the next video's start. Short: the focused label stops at 300 -->
 		<value condition="VideoPlayer.HasSubtitles">$LOCALIZE[1223]</value>
 		<value>$LOCALIZE[10005]</value>
 	</variable>

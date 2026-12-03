@@ -447,8 +447,8 @@
 			<param name="description" value="Subtitle Language toggle" />
 			<param name="icon" value="subtitles" />
 			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[286],home)</onfocus>
-			<onclick condition="Skin.String(Subtitle_Limiter)">RunScript(script.copacetic.helper,action=subtitle_limiter,lang=$INFO[Skin.String(Subtitle_Limiter)])</onclick>
-			<onclick condition="!Skin.String(Subtitle_Limiter)">NextSubtitle</onclick>
+			<onclick condition="$EXP[osd_subtitle_preferred]">RunScript(script.copacetic.helper,action=player_stream,type=subtitle,lang=$INFO[Skin.String(subtitle_language)],kind=$INFO[Skin.String(subtitle_kind)])</onclick>
+			<onclick condition="!$EXP[osd_subtitle_preferred]">RunScript(script.copacetic.helper,action=player_stream,type=subtitle)</onclick>
 			<onup>3010</onup>
 			<ondown>60</ondown>
 		</include>

@@ -35,7 +35,8 @@
       "SortLetter_Enabled": "SortLetter_Enabled",
       "like_threshold": "like_threshold",
       "Star_Ratings_Disabled": "Star_Ratings_Disabled",
-      "Subtitle_Limiter": "Subtitle_Limiter",
+      "subtitle_language": "subtitle_language",
+      "subtitle_kind": "subtitle_kind",
       "Video_Breadcrumb_Disabled": "Video_Breadcrumb_Disabled",
       "Prefer_TimeRemaining": "Prefer_TimeRemaining",
       "playnext_enabled": "playnext_enabled",
@@ -90,6 +91,8 @@
         "SortLetter_Enabled": "toggle_off",
         "like_threshold": "like_threshold",
         "Star_Ratings_Disabled": "toggle_off",
+        "subtitle_language": "subtitle_language",
+        "subtitle_kind": "subtitle_kind",
         "Video_Breadcrumb_Disabled": "toggle_off",
         "Prefer_TimeRemaining": "toggle_off",
         "playnext_enabled": "playnext_enabled",
@@ -113,7 +116,7 @@
       "background": { "label": "$LOCALIZE[31432]", "description": "$LOCALIZE[31532]" },
       "home": { "label": "$LOCALIZE[31401]", "description": "$LOCALIZE[31501]" },
       "views": { "label": "$LOCALIZE[31403]", "description": "$LOCALIZE[31503]" },
-      "customisations": { "label": "$LOCALIZE[31404]", "description": "$LOCALIZE[31504]", "Subtitle_Limiter": "" },
+      "customisations": { "label": "$LOCALIZE[31404]", "description": "$LOCALIZE[31504]" },
       "extras": { "label": "$LOCALIZE[31405]", "description": "$LOCALIZE[31505]" }
     }
   }

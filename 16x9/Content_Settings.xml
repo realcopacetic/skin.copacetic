@@ -402,12 +402,17 @@
 			<label>$LOCALIZE[31478]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
 		</control>
-		<!-- Subtitle_Limiter: the helper shows the stored language as the edit's text and saves what the keyboard returns. An edit,
-			as the helper's input button opens its keyboard empty and takes an empty entry as a cancel, so it couldn't clear one -->
-		<control type="edit" id="1421">
-			<description>Subtitle limiter</description>
+		<!-- Subtitles (C2's fields): subtitle_language, a multi-select of the languages, then subtitle_kind, a cycle the helper
+			hides while no language is chosen; it shows each value as label2. The OSD's Subtitles button reads both -->
+		<control type="button" id="1421">
+			<description>Preferred subtitle languages</description>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
 			<label>$LOCALIZE[286]</label>
+		</control>
+		<control type="button" id="1422">
+			<description>Preferred subtitle type</description>
+			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>- Subtitle type</label>
 		</control>
 		<control type="radiobutton" id="1424">
 			<description>Disable video information label during playback</description>
