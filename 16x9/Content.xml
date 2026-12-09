@@ -307,6 +307,7 @@
 		</control>
 	</include>
 
+	<!-- A disabled button hides (Button_Template), so the one on its left takes its place: Down on the top row, Add with one entry -->
 	<include name="editor_Left_List_Content">
 		<include content="Button_Template">
 			<param name="target_id" value="412" />
@@ -315,6 +316,7 @@
 			<param name="width" value="120" />
 			<param name="texture" value="Down_Arrow" />
 			<bottom>-15</bottom>
+			<animation effect="slide" end="90,0" time="0" condition="!Control.IsEnabled(411)">Conditional</animation>
 		</include>
 		<include content="Button_Template">
 			<param name="target_id" value="411" />
@@ -330,6 +332,7 @@
 			<param name="right" value="135" />
 			<param name="width" value="90" />
 			<param name="texture" value="Plus" />
+			<animation effect="slide" end="90,0" time="0" condition="!Control.IsEnabled(413)">Conditional</animation>
 		</include>
 		<include content="Button_Template">
 			<param name="target_id" value="413" />

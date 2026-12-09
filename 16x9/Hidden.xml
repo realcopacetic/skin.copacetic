@@ -344,14 +344,17 @@
 	</include>
 
 	<include name="editor_Hidden">
-		<!-- Move down, Move up, Add and Delete, drawn in the list's focused row; Up and Down on them move the list (the helper's onAction) -->
+		<!-- Move down, Move up, Add and Delete, drawn in the list's focused row; Up and Down on them move the list (the helper's onAction).
+			The moves are enabled by the skin, as the helper does, but on the frame the row moves, so the drawn buttons change with it -->
 		<control type="button" id="412">
 			<include content="Hidden_Button_Template" />
+			<enable>Integer.IsLess(Container(100).CurrentItem,Container(100).NumItems)</enable>
 			<onleft>100</onleft>
 			<onright>411</onright>
 		</control>
 		<control type="button" id="411">
 			<include content="Hidden_Button_Template" />
+			<enable>Integer.IsGreater(Container(100).CurrentItem,1)</enable>
 			<onleft>412</onleft>
 			<onright>410</onright>
 		</control>
