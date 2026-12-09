@@ -111,10 +111,10 @@
       }
     },
     "metadata": {
-      "general": { "label": "$LOCALIZE[31400]", "description": "$LOCALIZE[31500]" },
+      "general": { "label": "$LOCALIZE[128]", "description": "$LOCALIZE[31500]" },
       "menus": { "label": "$LOCALIZE[31416]", "description": "$LOCALIZE[31516]" },
-      "background": { "label": "$LOCALIZE[31432]", "description": "$LOCALIZE[31532]" },
-      "home": { "label": "$LOCALIZE[31401]", "description": "$LOCALIZE[31501]" },
+      "background": { "label": "$LOCALIZE[33068]", "description": "$LOCALIZE[31532]" },
+      "home": { "label": "$LOCALIZE[10000]", "description": "$LOCALIZE[31501]" },
       "views": { "label": "$LOCALIZE[31403]", "description": "$LOCALIZE[31503]" },
       "customisations": { "label": "$LOCALIZE[31404]", "description": "$LOCALIZE[31504]" },
       "extras": { "label": "$LOCALIZE[31405]", "description": "$LOCALIZE[31505]" }

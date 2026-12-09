@@ -41,11 +41,11 @@
 				<param name="button1" value="VideoPlayer.Content(livetv)" />
 				<param name="button1_label" value="$LOCALIZE[31619]" />
 				<param name="button2" value="true" />
-				<param name="button2_label" value="$LOCALIZE[31620]" />
+				<param name="button2_label" value="$LOCALIZE[14211]" />
 				<param name="button3" value="true" />
-				<param name="button3_label" value="$LOCALIZE[31621]" />
+				<param name="button3_label" value="$LOCALIZE[14200]" />
 				<param name="button4" value="true" />
-				<param name="button4_label" value="$LOCALIZE[31604]" />
+				<param name="button4_label" value="$LOCALIZE[13000]" />
 			</include>
 		</include>
 	</controls>

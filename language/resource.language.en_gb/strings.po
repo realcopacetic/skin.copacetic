@@ -41,12 +41,6 @@ msgstr ""
 
 #/16x9/Variables_Labels_Media.xml
 #/extras/templates/configs/configs_content_types.json
-msgctxt "#31000"
-msgid "List"
-msgstr ""
-
-#/16x9/Variables_Labels_Media.xml
-#/extras/templates/configs/configs_content_types.json
 #/extras/templates/configs/configs_widgets.json
 msgctxt "#31001"
 msgid "Billboard"
@@ -92,13 +86,6 @@ msgstr ""
 #/extras/templates/configs/configs_content_types.json
 #/extras/templates/configs/configs_copacetic1.json
 #/extras/templates/configs/configs_widgets.json
-msgctxt "#31007"
-msgid "Fanart"
-msgstr ""
-
-#/extras/templates/configs/configs_content_types.json
-#/extras/templates/configs/configs_copacetic1.json
-#/extras/templates/configs/configs_widgets.json
 msgctxt "#31008"
 msgid "Square"
 msgstr ""
@@ -130,16 +117,6 @@ msgstr ""
 #/16x9/Content_Viewtype_Options.xml
 msgctxt "#31014"
 msgid "Include"
-msgstr ""
-
-#/extras/templates/controls/controls_content_types.json
-msgctxt "#31016"
-msgid "Details"
-msgstr ""
-
-#/extras/templates/configs/configs_content_types.json
-msgctxt "#31017"
-msgid "Title"
 msgstr ""
 
 #/extras/templates/configs/configs_content_types.json
@@ -175,11 +152,6 @@ msgstr ""
 #/extras/templates/controls/controls_content_types.json
 msgctxt "#31024"
 msgid "Flags"
-msgstr ""
-
-#/extras/templates/configs/configs_content_types.json
-msgctxt "#31025"
-msgid "Studio"
 msgstr ""
 
 #/extras/templates/configs/configs_content_types.json
@@ -250,16 +222,6 @@ msgid "4K"
 msgstr ""
 
 #/16x9/Variables_Labels_Media.xml
-msgctxt "#31107"
-msgid "Dolby Vision"
-msgstr ""
-
-#/16x9/Variables_Labels_Media.xml
-msgctxt "#31108"
-msgid "HDR"
-msgstr ""
-
-#/16x9/Variables_Labels_Media.xml
 msgctxt "#31109"
 msgid "Ultra HD"
 msgstr ""
@@ -300,21 +262,11 @@ msgctxt "#31116"
 msgid "pic"
 msgstr ""
 
-#/16x9/Variables_Labels_Media.xml
-msgctxt "#31117"
-msgid "channels"
-msgstr ""
-
 #########################################################################################################
 
 #: 312XX  WIDGETS            Home rows and the info screens' rails
 
 #########################################################################################################
-
-#/extras/templates/mappings/mappings_widgets.json
-msgctxt "#31200"
-msgid "Continue watching"
-msgstr ""
 
 #/extras/templates/mappings/mappings_infoscreen.json
 #/extras/templates/mappings/mappings_widgets.json
@@ -348,11 +300,6 @@ msgid "Latest albums"
 msgstr ""
 
 #/extras/templates/mappings/mappings_widgets.json
-msgctxt "#31207"
-msgid "Recently played albums"
-msgstr ""
-
-#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31208"
 msgid "Random albums"
 msgstr ""
@@ -360,11 +307,6 @@ msgstr ""
 #/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31209"
 msgid "Liked songs"
-msgstr ""
-
-#/extras/templates/mappings/mappings_widgets.json
-msgctxt "#31210"
-msgid "Custom"
 msgstr ""
 
 #/extras/templates/mappings/mappings_infoscreen.json
@@ -444,16 +386,6 @@ msgctxt "#31303"
 msgid "Forward"
 msgstr ""
 
-#/16x9/Content_OSD.xml
-msgctxt "#31304"
-msgid "Rating"
-msgstr ""
-
-#/16x9/Content_OSD.xml
-msgctxt "#31305"
-msgid "Playlist"
-msgstr ""
-
 #/16x9/Notifications.xml
 msgctxt "#31306"
 msgid "Fullscreen"
@@ -474,19 +406,6 @@ msgstr ""
 #: 314XX  SETTINGS           Skin settings: categories, headings and rows
 
 #########################################################################################################
-
-#/16x9/Content_Settings.xml
-#/extras/templates/controls/controls_copacetic1.json
-#/extras/templates/mappings/mappings_copacetic1.json
-msgctxt "#31400"
-msgid "General"
-msgstr ""
-
-#/extras/templates/mappings/mappings_copacetic1.json
-#/extras/templates/mappings/mappings_shutdownmenu.json
-msgctxt "#31401"
-msgid "Home"
-msgstr ""
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -552,13 +471,6 @@ msgid "Home menu"
 msgstr ""
 
 #/16x9/Content_Settings.xml
-#/16x9/Variables_Labels_Windows.xml
-#/extras/templates/controls/controls_copacetic1.json
-msgctxt "#31418"
-msgid "Shutdown menu"
-msgstr ""
-
-#/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31422"
 msgid "Clear cache"
@@ -584,14 +496,6 @@ msgstr ""
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31429"
 msgid "Enable widgets on the home screen"
-msgstr ""
-
-#/16x9/Content_Settings.xml
-#/extras/templates/configs/configs_content_types.json
-#/extras/templates/controls/controls_copacetic1.json
-#/extras/templates/mappings/mappings_copacetic1.json
-msgctxt "#31432"
-msgid "Background"
 msgstr ""
 
 #/16x9/Content_Settings.xml
@@ -753,11 +657,6 @@ msgstr ""
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31473"
 msgid "Pause"
-msgstr ""
-
-#/16x9/Variables_Labels_Media.xml
-msgctxt "#31474"
-msgid "Auto-update"
 msgstr ""
 
 #/16x9/Content_Settings.xml
@@ -1086,34 +985,9 @@ msgctxt "#31603"
 msgid "Direction"
 msgstr ""
 
-#/16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31604"
-msgid "System"
-msgstr ""
-
-#/16x9/Content.xml
-msgctxt "#31605"
-msgid "Video codec"
-msgstr ""
-
-#/16x9/Content.xml
-msgctxt "#31606"
-msgid "Video resolution"
-msgstr ""
-
 #/16x9/Content.xml
 msgctxt "#31607"
 msgid "Video aspect ratio"
-msgstr ""
-
-#/16x9/Content.xml
-msgctxt "#31608"
-msgid "Audio codec"
-msgstr ""
-
-#/16x9/Content.xml
-msgctxt "#31609"
-msgid "Audio channels"
 msgstr ""
 
 #/16x9/Content.xml
@@ -1168,16 +1042,6 @@ msgctxt "#31619"
 msgid "PVR"
 msgstr ""
 
-#/16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31620"
-msgid "Media"
-msgstr ""
-
-#/16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31621"
-msgid "Player"
-msgstr ""
-
 #/16x9/FileManager.xml
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31622"
@@ -1195,16 +1059,6 @@ msgid "No items"
 msgstr ""
 
 #/16x9/Variables_Labels_Windows.xml
-msgctxt "#31626"
-msgid "songs"
-msgstr ""
-
-#/16x9/Variables_Labels_Windows.xml
-msgctxt "#31627"
-msgid "song"
-msgstr ""
-
-#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31628"
 msgid "No songs added"
 msgstr ""
@@ -1212,16 +1066,6 @@ msgstr ""
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31629"
 msgid "Muted"
-msgstr ""
-
-#/16x9/VideoOSDBookmarks.xml
-msgctxt "#31631"
-msgid "Add"
-msgstr ""
-
-#/16x9/VideoOSDBookmarks.xml
-msgctxt "#31632"
-msgid "Clear"
 msgstr ""
 
 #/16x9/VideoOSDBookmarks.xml
@@ -1310,11 +1154,6 @@ msgstr ""
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31724"
 msgid "Clock"
-msgstr ""
-
-#/extras/templates/configs/configs_copacetic1.json
-msgctxt "#31725"
-msgid "None"
 msgstr ""
 
 #/extras/templates/configs/configs_copacetic1.json

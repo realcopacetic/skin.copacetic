@@ -3,7 +3,7 @@
   "configs": {
     "{content_type}_layout": {
       "items": {
-        "list": "$LOCALIZE[31000]",
+        "list": "$LOCALIZE[535]",
         "billboard": "$LOCALIZE[31001]",
         "showcase": "$LOCALIZE[31002]",
         "strip": "$LOCALIZE[31003]",
@@ -30,7 +30,7 @@
     },
     "{layout}_display": {
       "items": {
-        "background": "$LOCALIZE[31432]",
+        "background": "$LOCALIZE[33068]",
         "thumbnails": "$LOCALIZE[31027]"
       },
       "filter_mode": "exclude",
@@ -49,7 +49,7 @@
     },
     "{layout}_details": {
       "items": {
-        "title": "$LOCALIZE[31017]",
+        "title": "$LOCALIZE[369]",
         "info": "$LOCALIZE[31018]"
       },
       "filter_mode": "exclude",
@@ -69,7 +69,7 @@
     },
     "billboard_details": {
       "items": {
-        "title": "$LOCALIZE[31017]",
+        "title": "$LOCALIZE[369]",
         "info": "$LOCALIZE[31018]",
         "plot": "$LOCALIZE[31019]",
         "bio": "$LOCALIZE[31020]",
@@ -109,7 +109,7 @@
     "grid_display": {
       "items": {
         "posters": "$LOCALIZE[31006]",
-        "fanart": "$LOCALIZE[31007]",
+        "fanart": "$LOCALIZE[20445]",
         "square": "$LOCALIZE[31008]"
       },
       "filter_mode": "exclude",
@@ -145,7 +145,7 @@
       "items": {
         "off": "$LOCALIZE[591]",
         "breadcrumb": "$LOCALIZE[31030]",
-        "title": "$LOCALIZE[31017]",
+        "title": "$LOCALIZE[369]",
         "info": "$LOCALIZE[31018]"
       },
       "filter_mode": "exclude",
@@ -188,9 +188,9 @@
     "showcase_details": {
       "items": {
         "off": "$LOCALIZE[591]",
-        "title_overlay": "$LOCALIZE[31017] ($LOCALIZE[31029])",
+        "title_overlay": "$LOCALIZE[369] ($LOCALIZE[31029])",
         "info_overlay": "$LOCALIZE[31018] ($LOCALIZE[31029])",
-        "title": "$LOCALIZE[31017] ($LOCALIZE[31028])",
+        "title": "$LOCALIZE[369] ($LOCALIZE[31028])",
         "info": "$LOCALIZE[31018] ($LOCALIZE[31028])",
         "plot": "$LOCALIZE[31019] ($LOCALIZE[31028])",
         "bio": "$LOCALIZE[31020] ($LOCALIZE[31028])",
@@ -234,7 +234,7 @@
     "strip_display": {
       "items": {
         "posters": "$LOCALIZE[31006]",
-        "fanart": "$LOCALIZE[31007]",
+        "fanart": "$LOCALIZE[20445]",
         "square": "$LOCALIZE[31008]"
       },
       "filter_mode": "exclude",
@@ -270,7 +270,7 @@
     "strip_details": {
       "items": {
         "off": "$LOCALIZE[591]",
-        "title": "$LOCALIZE[31017]",
+        "title": "$LOCALIZE[369]",
         "info": "$LOCALIZE[31018]",
         "plot": "$LOCALIZE[31019]",
         "bio": "$LOCALIZE[31020]",
@@ -321,7 +321,7 @@
     "{content_type}_flags": {
       "items": {
         "off": "$LOCALIZE[591]",
-        "studio": "$LOCALIZE[31025]",
+        "studio": "$LOCALIZE[572]",
         "rating": "$LOCALIZE[31026]",
         "all": "$LOCALIZE[593]"
       },

@@ -3,7 +3,7 @@
 
 	<!-- The helper sets current_mapping on Home while its editor is open -->
 	<variable name="menusettings_Title_Label">
-		<value condition="String.IsEqual(Window(home).Property(current_mapping),shutdownmenu)">$LOCALIZE[31418]</value>
+		<value condition="String.IsEqual(Window(home).Property(current_mapping),shutdownmenu)">$LOCALIZE[10111]</value>
 		<value>$LOCALIZE[31417]</value>
 	</variable>
 
@@ -28,8 +28,8 @@
 	</variable>
 	<variable name="musicplaylisteditor_Playlist_Label">
 		<!-- songs / song / No songs added -->
-		<value condition="Integer.IsGreater(Container(100).NumItems,1)">$INFO[Container(100).NumItems,, $LOCALIZE[31626]]</value>
-		<value condition="Integer.IsGreater(Container(100).NumItems,0)">$INFO[Container(100).NumItems,, $LOCALIZE[31627]]</value>
+		<value condition="Integer.IsGreater(Container(100).NumItems,1)">$INFO[Container(100).NumItems,, $LOCALIZE[36921]]</value>
+		<value condition="Integer.IsGreater(Container(100).NumItems,0)">$INFO[Container(100).NumItems,, $LOCALIZE[36920]]</value>
 		<value>$LOCALIZE[31628]</value>
 	</variable>
 

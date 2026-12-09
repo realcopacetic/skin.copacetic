@@ -107,7 +107,7 @@
 		<control type="button" id="1202">
 			<description>Shutdown menu</description>
 			<visible>$EXP[skinsettings_Category_Menus]</visible>
-			<label>$LOCALIZE[31418]</label>
+			<label>$LOCALIZE[10111]</label>
 		</control>
 
 		<!-- Background. A slider row is the helper's sliderex: {id} slider, {id}0 button, {id}1 group; its Up and Down name the
@@ -209,7 +209,7 @@
 			<description>Background</description>
 			<visible>$EXP[skinsettings_Category_Home]</visible>
 			<include content="skinsettings_Default_Label" />
-			<label>$LOCALIZE[31432]</label>
+			<label>$LOCALIZE[33068]</label>
 		</control>
 		<control type="radiobutton" id="1118">
 			<description>Override home menu backgrounds</description>
@@ -268,7 +268,7 @@
 			<description>General</description>
 			<visible>$EXP[skinsettings_Category_Home]</visible>
 			<include content="skinsettings_Default_Label" />
-			<label>$LOCALIZE[31400]</label>
+			<label>$LOCALIZE[128]</label>
 		</control>
 		<control type="radiobutton" id="1110">
 			<description>Enable screensaver</description>
@@ -298,7 +298,7 @@
 			<description>General</description>
 			<visible>$EXP[skinsettings_Category_Views]</visible>
 			<include content="skinsettings_Default_Label" />
-			<label>$LOCALIZE[31400]</label>
+			<label>$LOCALIZE[128]</label>
 		</control>
 		<control type="radiobutton" id="1351">
 			<description>Kiosk mode</description>

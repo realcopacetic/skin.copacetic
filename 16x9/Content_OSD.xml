@@ -111,7 +111,7 @@
 			<param name="id" value="5" />
 			<param name="description" value="Playlist" />
 			<param name="icon" value="discs" />
-			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[31305],home)</onfocus>
+			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[559],home)</onfocus>
 			<onclick>Dialog.Close(all, true)</onclick>
 			<onclick>ActivateWindow(musicplaylist)</onclick>
 			<onup>7</onup>
@@ -121,7 +121,7 @@
 			<param name="id" value="10" />
 			<param name="description" value="Rating" />
 			<param name="icon" value="star" />
-			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[31304],home)</onfocus>
+			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[563],home)</onfocus>
 			<onclick>Dialog.Close(all, true)</onclick>
 			<onclick>SetRating</onclick>
 			<onup>4</onup>

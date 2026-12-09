@@ -74,7 +74,7 @@
     },
     "Time_Widget": {
       "items": {
-        "None": "$LOCALIZE[31725]",
+        "None": "$LOCALIZE[231]",
         "Clock": "$LOCALIZE[31724]",
         "Date": "$LOCALIZE[31726]",
         "Weather": "$LOCALIZE[31727]"
@@ -110,7 +110,7 @@
       "defaults": { "*": "full" }
     },
     "script-upnext_Artwork": {
-      "items": { "Posters": "$LOCALIZE[31006]", "Fanart": "$LOCALIZE[31007]", "Square": "$LOCALIZE[31008]" },
+      "items": { "Posters": "$LOCALIZE[31006]", "Fanart": "$LOCALIZE[20445]", "Square": "$LOCALIZE[31008]" },
       "defaults": { "*": "Fanart" }
     },
     "visualisation_Layout": {

@@ -26,7 +26,7 @@
     "{widget_preset}_art": {
       "items": {
         "Posters": "$LOCALIZE[31006]",
-        "Fanart": "$LOCALIZE[31007]",
+        "Fanart": "$LOCALIZE[20445]",
         "Square": "$LOCALIZE[31008]",
         "Spotlight": "$LOCALIZE[31031]"
       },

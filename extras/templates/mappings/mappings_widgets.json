@@ -50,7 +50,7 @@
     },
     "metadata": {
       "in_progress": {
-        "label": "$LOCALIZE[31200]",
+        "label": "$LOCALIZE[13362]",
         "content": "plugin://script.copacetic.helper/?info=in_progress",
         "target": "videos",
         "sortby": "lastplayed",
@@ -173,7 +173,7 @@
         "click_action": "Home_Open_Album"
       },
       "recent_albums": {
-        "label": "$LOCALIZE[31207]",
+        "label": "$LOCALIZE[517]",
         "content": "musicdb://recentlyplayedalbums/",
         "target": "music",
         "sortby": "lastplayed",
@@ -242,7 +242,7 @@
         "click_action": "Blank"
       },
       "custom": {
-        "label": "$LOCALIZE[31210]",
+        "label": "$LOCALIZE[636]",
         "bypass_min_items": "true",
         "hidden_focus": "false",
         "use_custom_click": "false",

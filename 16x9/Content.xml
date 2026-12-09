@@ -190,14 +190,14 @@
 		<control type="button">
 			<description>Video codec</description>
 			<include content="playerprocessinfo_Button" />
-			<label>$LOCALIZE[31605]</label>
+			<label>$LOCALIZE[21445]</label>
 			<label2>$INFO[VideoPlayer.VideoCodec]</label2>
 			<visible>Player.HasVideo</visible>
 		</control>
 		<control type="button">
 			<description>Video resolution</description>
 			<include content="playerprocessinfo_Button" />
-			<label>$LOCALIZE[31606]</label>
+			<label>$LOCALIZE[21443]</label>
 			<label2>$INFO[VideoPlayer.VideoResolution]$INFO[Player.Process(VideoScanType)]</label2>
 			<visible>Player.HasVideo</visible>
 		</control>
@@ -211,14 +211,14 @@
 		<control type="button">
 			<description>Audio codec</description>
 			<include content="playerprocessinfo_Button" />
-			<label>$LOCALIZE[31608]</label>
+			<label>$LOCALIZE[21446]</label>
 			<label2>$INFO[VideoPlayer.AudioCodec]</label2>
 			<visible>Player.HasVideo</visible>
 		</control>
 		<control type="button">
 			<description>Audio channels</description>
 			<include content="playerprocessinfo_Button" />
-			<label>$LOCALIZE[31609]</label>
+			<label>$LOCALIZE[21444]</label>
 			<label2>$VAR[AudioChannels_Label]</label2>
 			<visible>Player.HasVideo</visible>
 		</control>

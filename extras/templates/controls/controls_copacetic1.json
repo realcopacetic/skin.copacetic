@@ -53,7 +53,7 @@
       "id": 1202,
       "control_type": "button",
       "visible": "equals({settings_category}, menus)",
-      "label": "$LOCALIZE[31418]",
+      "label": "$LOCALIZE[10111]",
       "description": "$LOCALIZE[31516]",
       "onclick": {
         "type": "custom",
@@ -183,7 +183,7 @@
       "id": 1117,
       "control_type": "label",
       "visible": "equals({settings_category}, home)",
-      "label": "$LOCALIZE[31432]"
+      "label": "$LOCALIZE[33068]"
     },
     "Home_Background_Override_Enabled": {
       "field": "Home_Background_Override_Enabled",
@@ -274,7 +274,7 @@
       "id": 1104,
       "control_type": "label",
       "visible": "equals({settings_category}, home)",
-      "label": "$LOCALIZE[31400]"
+      "label": "$LOCALIZE[128]"
     },
     "Home_Screensaver_Enabled": {
       "field": "Home_Screensaver_Enabled",
@@ -314,7 +314,7 @@
       "id": 1350,
       "control_type": "label",
       "visible": "equals({settings_category}, views)",
-      "label": "$LOCALIZE[31400]"
+      "label": "$LOCALIZE[128]"
     },
     "Kiosk_Mode": {
       "field": "Kiosk_Mode",

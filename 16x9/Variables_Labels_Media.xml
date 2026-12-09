@@ -87,13 +87,13 @@
 
 	<variable name="AudioChannels_Label2">
 		<!-- channels / channel -->
-		<value condition="Integer.IsGreater(VideoPlayer.AudioChannels,1)">$LOCALIZE[31117]</value>
-		<value>$LOCALIZE[31117]</value>
+		<value condition="Integer.IsGreater(VideoPlayer.AudioChannels,1)">$LOCALIZE[10127]</value>
+		<value>$LOCALIZE[10127]</value>
 	</variable>
 
 	<variable name="Auto_Update_Label">
-		<value condition="String.Contains(Skin.String(AutoUpdate),off)">$LOCALIZE[31474] $VAR[Copacetic_Divider] $LOCALIZE[351]</value>
-		<value>$LOCALIZE[31474] $VAR[Copacetic_Divider] $LOCALIZE[34222]</value>
+		<value condition="String.Contains(Skin.String(AutoUpdate),off)">$LOCALIZE[21340] $VAR[Copacetic_Divider] $LOCALIZE[351]</value>
+		<value>$LOCALIZE[21340] $VAR[Copacetic_Divider] $LOCALIZE[34222]</value>
 	</variable>
 
 	<variable name="Background_Label">
@@ -646,11 +646,11 @@
 
 	<variable name="Resolution_Label_FullscreenVideo">
 		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,8K) | String.Contains(Player.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="VideoPlayer.IsFullscreen + [String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(VideoPlayer.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(VideoPlayer.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="VideoPlayer.IsFullscreen + [String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(VideoPlayer.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(VideoPlayer.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(VideoPlayer.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + [String.Contains(Player.FilenameAndPath,DV) | String.Contains(Player.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(Player.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + [String.Contains(Player.FilenameAndPath,DV) | String.Contains(Player.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)] + String.Contains(Player.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,4K) | String.Contains(Player.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,1080) | String.Contains(Player.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(VideoPlayer.VideoResolution,720) | String.Contains(Player.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -663,11 +663,11 @@
 	<variable name="Container_Resolution_Label">
 		<!-- The focused container's item: an info rail's, read from its info line while it has focus -->
 		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,8K) | String.Contains(Container.ListItem.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + [String.Contains(Container.ListItem.FilenameAndPath,DV) | String.Contains(Container.ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + [String.Contains(Container.ListItem.FilenameAndPath,DV) | String.Contains(Container.ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)] + String.Contains(Container.ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,4K) | String.Contains(Container.ListItem.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,1080) | String.Contains(Container.ListItem.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(Container.ListItem.VideoResolution,720) | String.Contains(Container.ListItem.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -679,11 +679,11 @@
 	
 	<variable name="Resolution_Label_3100">
 		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,8K) | String.Contains(Container(3100).ListItem.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(3100).ListItem.FilenameAndPath,DV) | String.Contains(Container(3100).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(3100).ListItem.FilenameAndPath,DV) | String.Contains(Container(3100).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(3100).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,4K) | String.Contains(Container(3100).ListItem.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,1080) | String.Contains(Container(3100).ListItem.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(Container(3100).ListItem.VideoResolution,720) | String.Contains(Container(3100).ListItem.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -695,11 +695,11 @@
 
 	<variable name="Resolution_Label_6">
 		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,8K) | String.Contains(Container(6).ListItem.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(6).ListItem.FilenameAndPath,DV) | String.Contains(Container(6).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(6).ListItem.FilenameAndPath,DV) | String.Contains(Container(6).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(6).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,4K) | String.Contains(Container(6).ListItem.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,1080) | String.Contains(Container(6).ListItem.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(Container(6).ListItem.VideoResolution,720) | String.Contains(Container(6).ListItem.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -711,11 +711,11 @@
 
 	<variable name="Resolution_Label_50">
 		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,8K) | String.Contains(Container(50).ListItem.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(50).ListItem.FilenameAndPath,DV) | String.Contains(Container(50).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + [String.Contains(Container(50).ListItem.FilenameAndPath,DV) | String.Contains(Container(50).ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)] + String.Contains(Container(50).ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,4K) | String.Contains(Container(50).ListItem.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,1080) | String.Contains(Container(50).ListItem.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(Container(50).ListItem.VideoResolution,720) | String.Contains(Container(50).ListItem.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -727,11 +727,11 @@
 
 	<variable name="Resolution_Label">
 		<value condition="[String.StartsWith(ListItem.VideoResolution,8K) | String.Contains(ListItem.FileNameAndPath,4320p)]">$LOCALIZE[31105]</value>
-		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + [String.Contains(ListItem.FilenameAndPath,DV) | String.Contains(ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[31107]</value>
-		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.HDRType,dolbyvision)">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + [String.Contains(ListItem.FilenameAndPath,DV) | String.Contains(ListItem.FilenameAndPath,Dolby.Vision)]">$LOCALIZE[31106] $LOCALIZE[39200]</value>
+		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.HDRType,hdr10)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.HDRType,hlg)">$LOCALIZE[31106] $LOCALIZE[31113]</value>
-		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[31108]</value>
+		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)] + String.Contains(ListItem.FilenameAndPath,HDR)">$LOCALIZE[31106] $LOCALIZE[39191]</value>
 		<value condition="[String.StartsWith(ListItem.VideoResolution,4K) | String.Contains(ListItem.FileNameAndPath,2160p)]">$LOCALIZE[31106] $LOCALIZE[31109]</value>
 		<value condition="[String.StartsWith(ListItem.VideoResolution,1080) | String.Contains(ListItem.FileNameAndPath,1080p)]">$LOCALIZE[31110]</value>
 		<value condition="[String.StartsWith(ListItem.VideoResolution,720) | String.Contains(ListItem.FileNameAndPath,720p)]">$LOCALIZE[31111]</value>
@@ -910,7 +910,7 @@
 		<value condition="Control.IsVisible(502)">$LOCALIZE[31002]</value>
 		<value condition="Control.IsVisible(504)">$LOCALIZE[31003]</value>
 		<value condition="Control.IsVisible(505)">$LOCALIZE[31004]</value>
-		<value>$LOCALIZE[31000]</value>
+		<value>$LOCALIZE[535]</value>
 	</variable>
 
 	<variable name="Video_Decoder_Type_Label">

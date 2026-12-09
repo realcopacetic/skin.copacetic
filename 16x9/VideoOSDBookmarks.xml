@@ -26,10 +26,10 @@
 				<param name="show_labels" value="true" />
 				<param name="button1" value="true" />
 				<param name="button1_id" value="2" />
-				<param name="button1_label" value="$LOCALIZE[31631]" />
+				<param name="button1_label" value="$LOCALIZE[15019]" />
 				<param name="button2" value="true" />
 				<param name="button2_id" value="3" />
-				<param name="button2_label" value="$LOCALIZE[31632]" />
+				<param name="button2_label" value="$LOCALIZE[192]" />
 				<param name="button3" value="true" />
 				<param name="button3_id" value="4" />
 				<param name="button3_label" value="$LOCALIZE[31633]" />
