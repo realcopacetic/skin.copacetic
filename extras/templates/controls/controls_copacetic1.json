@@ -122,14 +122,14 @@
       "id": 1613,
       "control_type": "sliderex",
       "visible": "equals({settings_category}, background) + equals({slideshow2}, true)",
-      "label": "   - Slideshow 1 start time"
+      "label": "   - $LOCALIZE[31735]"
     },
     "slideshow2_start": {
       "field": "slideshow2_start",
       "id": 1614,
       "control_type": "sliderex",
       "visible": "equals({settings_category}, background) + equals({slideshow2}, true)",
-      "label": "   - Slideshow 2 start time"
+      "label": "   - $LOCALIZE[31736]"
     },
     "slideshow_interval": {
       "field": "slideshow_interval",
@@ -248,13 +248,15 @@
       "id": 205,
       "control_type": "cycle",
       "visible": "equals({settings_category}, home) + equals({GlobalSearch_Enabled}, true)",
-      "label": "- Optimise for"
+      "label": "- $LOCALIZE[31737]",
+      "description": "$LOCALIZE[31837]"
     },
     "keyboard_layout": {
       "id": 206,
       "control_type": "button",
       "visible": "equals({settings_category}, home) + equals({GlobalSearch_Enabled}, true) + equals({search_optimise}, remote)",
-      "label": "   - Onscreen keyboard layout",
+      "label": "   - $LOCALIZE[31738]",
+      "description": "$LOCALIZE[31838]",
       "onclick": {
         "type": "runtime_script",
         "action": "seed_keyboard_layout"
@@ -264,7 +266,8 @@
       "id": 207,
       "control_type": "button",
       "visible": "equals({settings_category}, home) + equals({GlobalSearch_Enabled}, true) + equals({search_optimise}, remote)",
-      "label": "   - Onscreen keyboard",
+      "label": "   - $LOCALIZE[31739]",
+      "description": "$LOCALIZE[31839]",
       "onclick": {
         "type": "custom",
         "action": "RunScript(script.copacetic.helper,action=dynamic_settings_window,name=keyboardsettings,mapping=keyboard)"
@@ -330,6 +333,7 @@
       "control_type": "button",
       "visible": "equals({settings_category}, views)",
       "label": "$LOCALIZE[14018]",
+      "description": "$LOCALIZE[31847]",
       "onclick": {
         "type": "custom",
         "action": "RunScript(script.copacetic.helper,action=dynamic_settings_window,name=viewsettings,mapping=content_types,optional_buttons=close)"
@@ -444,6 +448,7 @@
       "control_type": "button",
       "visible": "equals({settings_category}, customisations)",
       "label": "$LOCALIZE[286]",
+      "description": "$LOCALIZE[31849]",
       "onclick": {
         "type": "multiselect",
         "heading": "$LOCALIZE[286]",
@@ -455,7 +460,8 @@
       "id": 1422,
       "control_type": "cycle",
       "visible": "equals({settings_category}, customisations) + not equals({subtitle_language}, none)",
-      "label": "- Subtitle type"
+      "label": "- $LOCALIZE[31740]",
+      "description": "$LOCALIZE[31840]"
     },
     "Video_Breadcrumb_Disabled": {
       "field": "Video_Breadcrumb_Disabled",
@@ -479,21 +485,22 @@
       "id": 208,
       "control_type": "radiobutton",
       "visible": "equals({settings_category}, customisations)",
-      "label": "$LOCALIZE[10008]"
+      "label": "$LOCALIZE[10008]",
+      "description": "$LOCALIZE[31848]"
     },
     "playnext_lead": {
       "field": "playnext_lead",
       "id": 203,
       "control_type": "cycle",
       "visible": "equals({settings_category}, customisations) + equals({playnext_enabled}, true)",
-      "label": "- Show the card before the end"
+      "label": "- $LOCALIZE[31741]"
     },
     "still_watching": {
       "field": "still_watching",
       "id": 204,
       "control_type": "cycle",
       "visible": "equals({settings_category}, customisations) + equals({playnext_enabled}, true)",
-      "label": "- Still there?"
+      "label": "- $LOCALIZE[31742]"
     },
     "script-upnext_Artwork": {
       "field": "script-upnext_Artwork",

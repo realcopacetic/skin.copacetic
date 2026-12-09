@@ -34,7 +34,7 @@
 	</variable>
 
 	<variable name="script-upnext_Title_Label">
-		<value condition="$EXP[playnext_held]">Still there?</value>
+		<value condition="$EXP[playnext_held]">$LOCALIZE[31742]</value>
 		<value>$LOCALIZE[209]</value>
 	</variable>
 	<variable name="script-upnext_Label"> <!-- the queued episode -->
@@ -71,7 +71,8 @@
 	<variable name="skinsettings_Description_Label">
 		<!-- The hand rows' hints; every other row's description is in controls_copacetic1.json -->
 		<value condition="Control.HasFocus(1002)">$LOCALIZE[31507]</value>
-		<value condition="Control.HasFocus(1003) | Control.HasFocus(1004)">$LOCALIZE[31509]</value>
+		<value condition="Control.HasFocus(1003)">$LOCALIZE[31509]</value>
+		<value condition="Control.HasFocus(1004)">$LOCALIZE[31511]</value>
 	</variable>
 
 	<variable name="subtitlesearch_Label">
@@ -84,7 +85,7 @@
 	<variable name="videoosd_Subtitle_Toggle_Label">
 		<!-- LANG / No preferred / Disabled / Not available -->
 		<value condition="VideoPlayer.SubtitlesEnabled + VideoPlayer.HasSubtitles">[UPPERCASE]$INFO[VideoPlayer.SubtitlesLanguage][/UPPERCASE]</value>
-		<value condition="VideoPlayer.HasSubtitles + String.IsEqual(Window(home).Property(player_subtitle_kind),missing)">No preferred</value><!-- player_stream found none of the chosen languages and type; cleared at the next video's start. Short: the focused label stops at 300 -->
+		<value condition="VideoPlayer.HasSubtitles + String.IsEqual(Window(home).Property(player_subtitle_kind),missing)">$LOCALIZE[31310]</value><!-- player_stream found none of the chosen languages and type; cleared at the next video's start. Short: the focused label stops at 300 -->
 		<value condition="VideoPlayer.HasSubtitles">$LOCALIZE[1223]</value>
 		<value>$LOCALIZE[10005]</value>
 	</variable>

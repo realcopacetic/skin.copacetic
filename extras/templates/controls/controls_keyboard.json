@@ -10,7 +10,7 @@
       "field": "value",
       "id": 202,
       "control_type": "edit",
-      "label": "Value",
+      "label": "$LOCALIZE[31743]",
       "plain_text": true
     }
   }

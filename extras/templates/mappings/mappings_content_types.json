@@ -47,7 +47,7 @@
       "songs": { "window": "music", "condition": "Container.Content(songs)", "label": "$LOCALIZE[134]" },
       "addons": { "window": "addonbrowser", "condition": "!Window.IsVisible(programs) + $EXP[Container_Addons_NonRepo]", "label": "$LOCALIZE[24001]" },
       "program_addons": { "window": "programs", "condition": "Window.IsVisible(programs) + Container.Content(addons)", "label": "$LOCALIZE[1043]" },
-      "program_folders": { "window": "programs", "condition": "$EXP[Container_Programs_IsFolders]", "label": "$LOCALIZE[0] / $LOCALIZE[20334]" },
+      "program_folders": { "window": "programs", "condition": "$EXP[Container_Programs_IsFolders]", "label": "$LOCALIZE[0] / $LOCALIZE[31034]" },
       "program_files": { "window": "programs", "condition": "$EXP[Container_Programs_IsFiles]", "label": "$LOCALIZE[0] / $LOCALIZE[744]" },
       "images": { "window": "pictures", "condition": "Container.Content(images)", "label": "$LOCALIZE[1]" },
       "favourites": { "window": "favourites", "condition": "Container.Content(favourites)", "label": "$LOCALIZE[1036]" }

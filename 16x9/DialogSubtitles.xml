@@ -26,7 +26,7 @@
 				<param name="id" value="130" />
 				<param name="type" value="label" />
 				<param name="textcolor" value="light" />
-				<param name="label" value="$INFO[Player.Filename][CR][B]$LOCALIZE[31044][/B]" />
+				<param name="label" value="$INFO[Player.Filename][CR][B]$LOCALIZE[31638][/B]" />
 			</include>
 			<control type="label" id="140">
 				<left>660</left>

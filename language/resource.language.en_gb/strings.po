@@ -184,6 +184,11 @@ msgctxt "#31031"
 msgid "Spotlight"
 msgstr ""
 
+#/extras/templates/mappings/mappings_content_types.json
+msgctxt "#31034"
+msgid "Folders"
+msgstr ""
+
 #########################################################################################################
 
 #: 311XX  MEDIA              Details shown on items: units, resolutions, languages
@@ -260,6 +265,131 @@ msgstr ""
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31116"
 msgid "pic"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31119"
+msgid "English"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31120"
+msgid "French"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31121"
+msgid "German"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31122"
+msgid "Spanish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31123"
+msgid "Italian"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31124"
+msgid "Japanese"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31125"
+msgid "Korean"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31126"
+msgid "Chinese"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31127"
+msgid "Dutch"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31128"
+msgid "Portuguese"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31129"
+msgid "Russian"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31130"
+msgid "Swedish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31131"
+msgid "Norwegian"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31132"
+msgid "Danish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31133"
+msgid "Finnish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31134"
+msgid "Polish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31135"
+msgid "Czech"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31136"
+msgid "Hungarian"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31137"
+msgid "Greek"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31138"
+msgid "Turkish"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31139"
+msgid "Hebrew"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31140"
+msgid "Arabic"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31141"
+msgid "Hindi"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31142"
+msgid "Thai"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31143"
+msgid "Ukrainian"
 msgstr ""
 
 #########################################################################################################
@@ -399,6 +529,11 @@ msgstr ""
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31309"
 msgid "Jump to"
+msgstr ""
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31310"
+msgid "No preferred"
 msgstr ""
 
 #########################################################################################################
@@ -805,6 +940,11 @@ msgctxt "#31509"
 msgid "Personalise Copacetic with your own accent colour. Where info is displayed on top of this colour, such as the episodes count icon in Grid view, Copacetic will automatically select between white and black text to maximise contrast."
 msgstr ""
 
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31511"
+msgid "Return the accent colour to Copacetic's default."
+msgstr ""
+
 #/extras/templates/controls/controls_copacetic1.json
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31516"
@@ -1073,6 +1213,16 @@ msgctxt "#31635"
 msgid "Global search"
 msgstr ""
 
+#/16x9/DialogSubtitles.xml
+msgctxt "#31638"
+msgid "Local subtitles available"
+msgstr ""
+
+#/16x9/OnLoadUnload.xml
+msgctxt "#31639"
+msgid "Copacetic 3.0 has been rebuilt under the hood, so your menus, Home rows, views and skin settings start again from their defaults, and age rating flags from the UK's BBFC. Choose them again in Skin settings."
+msgstr ""
+
 #########################################################################################################
 
 #: 317XX  SETTINGS           Skin settings, continued
@@ -1187,6 +1337,73 @@ msgctxt "#31733"
 msgid "minutes"
 msgstr ""
 
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31735"
+msgid "First slideshow from"
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31736"
+msgid "Second slideshow from"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31737"
+msgid "Optimise for"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31738"
+msgid "Onscreen keyboard layout"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31739"
+msgid "Onscreen keyboard"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31740"
+msgid "Subtitle type"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31741"
+msgid "Show the card before the end"
+msgstr ""
+
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31742"
+msgid "Still there?"
+msgstr ""
+
+#/extras/templates/controls/controls_keyboard.json
+msgctxt "#31743"
+msgid "Value"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31744"
+msgid "Forced"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31745"
+msgid "Full"
+msgstr ""
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31746"
+msgid "Hearing impaired"
+msgstr ""
+
 #########################################################################################################
 
 #: 318XX  SETTINGS HINTS     The text under a 317XX row (its id + 100) and other rows
@@ -1223,6 +1440,46 @@ msgctxt "#31830"
 msgid "Small"
 msgstr ""
 
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31837"
+msgid "Remote shows the compact onscreen keyboard and focuses it when search opens. Keyboard hides it and focuses the text field for direct typing."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31838"
+msgid "Reseed all keys from a Kodi keyboard layout."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31839"
+msgid "Configure the compact search keyboard's keys and layout."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31840"
+msgid "Which of that language's subtitles the Subtitles button turns on. Forced shows only signs and foreign dialogue. When the file has no full subtitles it uses hearing impaired ones, and the other way round."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31847"
+msgid "Choose the view layout, artwork and details for each kind of content. View options is also in the options menu when browsing your media."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31848"
+msgid "Automatically queue the next episode during playback."
+msgstr ""
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31849"
+msgid "With languages set, the player's Subtitles button steps through their subtitles in this order, then off. With none, it steps through every subtitle, then off."
+msgstr ""
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31850"
+msgid "Select a search to configure."
+msgstr ""
+
 #########################################################################################################
 
 #: 319XX  LOGIN, AGE RATINGS The login screen, rating systems and what each rating means
@@ -1232,6 +1489,186 @@ msgstr ""
 #/16x9/LoginScreen.xml
 msgctxt "#31900"
 msgid "Who's watching?"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31915"
+msgid "restricted to 18 years and over"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31916"
+msgid "recommended for mature audiences"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31917"
+msgid "not suitable for people under 15"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31918"
+msgid "parental guidance recommended"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31919"
+msgid "general"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31920"
+msgid "exempt from classification"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31921"
+msgid "suitable for all"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31922"
+msgid "parental guidance"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31923"
+msgid "suitable for 12 years and over"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31924"
+msgid "suitable for 15 years and over"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31925"
+msgid "suitable only for adults"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31926"
+msgid "suitable for people 18 years of age or older"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31927"
+msgid "suitable for people 14 years of age or older"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31928"
+msgid "parental guidance advised"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31929"
+msgid "suitable for viewing by all ages"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31930"
+msgid "adults"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31931"
+msgid "over 14 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31932"
+msgid "children over 8 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31933"
+msgid "children"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31934"
+msgid "not recommended for ages under 18"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31935"
+msgid "not recommended for ages under 16"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31936"
+msgid "not recommended for ages under 14"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31937"
+msgid "not recommended for ages under 12"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31938"
+msgid "not recommended for ages under 10"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31939"
+msgid "general audiences"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31940"
+msgid "for persons aged 18 and above only"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31941"
+msgid "for persons aged 15 and above only"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31942"
+msgid "parental guidance requested for young people under 12 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31943"
+msgid "adults only"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31944"
+msgid "suitable for 16 years and over"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31945"
+msgid "suitable for those above 12"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31946"
+msgid "no children younger than 6 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31947"
+msgid "no age restriction"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31948"
+msgid "not allowed for children younger than 18 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31949"
+msgid "not allowed for children younger than 16 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31950"
+msgid "not recommended for children younger than 14 years"
 msgstr ""
 
 #/extras/templates/configs/configs_copacetic1.json
@@ -1272,4 +1709,64 @@ msgstr ""
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31959"
 msgid "KIJKWIJZER (Luxembourg / Netherlands)"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31960"
+msgid "not recommended for children younger than 12 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31961"
+msgid "not recommended for children younger than 9 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31962"
+msgid "not recommended for children younger than 6 years"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31963"
+msgid "suitable for all ages"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31964"
+msgid "mature audience only"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31965"
+msgid "parents strongly cautioned"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31966"
+msgid "parental guidance suggested"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31967"
+msgid "directed to older children"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31968"
+msgid "all children"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31969"
+msgid "adults only, no one 17 and under admitted"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31970"
+msgid "general audiences, all ages admitted"
+msgstr ""
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31971"
+msgid "restricted"
 msgstr ""

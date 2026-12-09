@@ -92,21 +92,21 @@
     "subtitle_language": {
       "items": {
         "none": "$LOCALIZE[231]",
-        "eng": "English", "fre": "French", "ger": "German",
-        "spa": "Spanish", "ita": "Italian", "jpn": "Japanese",
-        "kor": "Korean", "chi": "Chinese", "dut": "Dutch",
-        "por": "Portuguese", "rus": "Russian", "swe": "Swedish",
-        "nor": "Norwegian", "dan": "Danish", "fin": "Finnish",
-        "pol": "Polish", "cze": "Czech", "hun": "Hungarian",
-        "gre": "Greek", "tur": "Turkish", "heb": "Hebrew",
-        "ara": "Arabic", "hin": "Hindi", "tha": "Thai",
-        "ukr": "Ukrainian"
+        "eng": "$LOCALIZE[31119]", "fre": "$LOCALIZE[31120]", "ger": "$LOCALIZE[31121]",
+        "spa": "$LOCALIZE[31122]", "ita": "$LOCALIZE[31123]", "jpn": "$LOCALIZE[31124]",
+        "kor": "$LOCALIZE[31125]", "chi": "$LOCALIZE[31126]", "dut": "$LOCALIZE[31127]",
+        "por": "$LOCALIZE[31128]", "rus": "$LOCALIZE[31129]", "swe": "$LOCALIZE[31130]",
+        "nor": "$LOCALIZE[31131]", "dan": "$LOCALIZE[31132]", "fin": "$LOCALIZE[31133]",
+        "pol": "$LOCALIZE[31134]", "cze": "$LOCALIZE[31135]", "hun": "$LOCALIZE[31136]",
+        "gre": "$LOCALIZE[31137]", "tur": "$LOCALIZE[31138]", "heb": "$LOCALIZE[31139]",
+        "ara": "$LOCALIZE[31140]", "hin": "$LOCALIZE[31141]", "tha": "$LOCALIZE[31142]",
+        "ukr": "$LOCALIZE[31143]"
       },
       "separator": "|",
       "defaults": { "*": "none" }
     },
     "subtitle_kind": {
-      "items": { "forced": "Forced", "full": "Full", "impaired": "Hearing impaired" },
+      "items": { "forced": "$LOCALIZE[31744]", "full": "$LOCALIZE[31745]", "impaired": "$LOCALIZE[31746]" },
       "defaults": { "*": "full" }
     },
     "script-upnext_Artwork": {

@@ -252,17 +252,17 @@
 		<control type="button" id="205">
 			<description>Search input: remote or keyboard</description>
 			<visible>$EXP[skinsettings_Category_Home]</visible>
-			<label>- Optimise for</label>
+			<label>- $LOCALIZE[31737]</label>
 		</control>
 		<control type="button" id="206">
 			<description>Keypad layout</description>
 			<visible>$EXP[skinsettings_Category_Home]</visible>
-			<label>   - Onscreen keyboard layout</label>
+			<label>   - $LOCALIZE[31738]</label>
 		</control>
 		<control type="button" id="207">
 			<description>Keypad's keys</description>
 			<visible>$EXP[skinsettings_Category_Home]</visible>
-			<label>   - Onscreen keyboard</label>
+			<label>   - $LOCALIZE[31739]</label>
 		</control>
 		<control type="label" id="1104">
 			<description>General</description>
@@ -412,7 +412,7 @@
 		<control type="button" id="1422">
 			<description>Preferred subtitle type</description>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
-			<label>- Subtitle type</label>
+			<label>- $LOCALIZE[31740]</label>
 		</control>
 		<control type="radiobutton" id="1424">
 			<description>Disable video information label during playback</description>
@@ -434,12 +434,12 @@
 		<control type="button" id="203">
 			<description>Play next card's time before the end</description>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
-			<label>- Show the card before the end</label>
+			<label>- $LOCALIZE[31741]</label>
 		</control>
 		<control type="button" id="204">
 			<description>Still there?</description>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
-			<label>- Still there?</label>
+			<label>- $LOCALIZE[31742]</label>
 		</control>
 		<include content="viewsettings_Slider_Row">
 			<param name="id" value="1410" />

@@ -198,10 +198,10 @@ STRINGS
 313XX         OSD
 314XX         Settings
 315XX         Settings descriptions (setting id + 100)
-316XX         Other labels: system info, search, counts (31600-31635)
+316XX         Other labels: system info, search, counts, dialogs (31600-31639)
 317XX         Settings, continued
 318XX         Settings descriptions (setting id + 100)
-319XX         Login screen heading (31900), age rating systems (31951-31959)
+319XX         Login screen heading (31900), what each age rating means (31915-31950, 31960-31971), age rating systems (31951-31959)
 
 
 TEMPFIXES

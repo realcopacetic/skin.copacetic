@@ -3,7 +3,8 @@
   "controls": {
     "search_{index}": {
       "control_type": "listitem",
-      "label": "{label}"
+      "label": "{label}",
+      "description": "$LOCALIZE[31850]"
     },
     "search_type": {
       "role": "item_picker",
