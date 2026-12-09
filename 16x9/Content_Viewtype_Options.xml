@@ -270,7 +270,7 @@
 		<item>
 			<onclick condition="$EXP[trailer_playing] | $EXP[trailer_zombie]">PlayerControl(Stop)</onclick>
 			<onclick>SetFocus(50)</onclick>
-			<onclick>RunScript(script.copacetic.helper,action=dynamic_settings_window,name=viewsettings,mapping=content_types,focus_item=$VAR[label_viewmenu_focus_item])</onclick>
+			<onclick>RunScript(script.copacetic.helper,action=dynamic_settings_window,name=viewsettings,mapping=content_types,focus_item=$VAR[label_viewmenu_focus_item],optional_buttons=close)</onclick>
 			<label>$LOCALIZE[14018]</label>
 			<label2>$LOCALIZE[14018]</label2>
 		</item>
