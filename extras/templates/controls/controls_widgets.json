@@ -28,6 +28,9 @@
       "onclick": {
         "type": "browse_content",
         "heading": "$LOCALIZE[573]",
+        "hide_playlists": [
+          "special://skin/extras/playlists/empty.xsp"
+        ],
         "mode": "widget",
         "sibling_fields": {
           "label": "widget_label",

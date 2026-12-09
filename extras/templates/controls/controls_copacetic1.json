@@ -78,6 +78,9 @@
         "type": "browse_content",
         "clearable": true,
         "heading": "$LOCALIZE[31439]",
+        "hide_playlists": [
+          "special://skin/extras/playlists/empty.xsp"
+        ],
         "mode": "widget",
         "pictures": true
       }
@@ -107,6 +110,9 @@
         "type": "browse_content",
         "clearable": true,
         "heading": "$LOCALIZE[31439]",
+        "hide_playlists": [
+          "special://skin/extras/playlists/empty.xsp"
+        ],
         "mode": "widget",
         "pictures": true
       }
