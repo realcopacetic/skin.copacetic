@@ -332,7 +332,7 @@
       "label": "$LOCALIZE[14018]",
       "onclick": {
         "type": "custom",
-        "action": "RunScript(script.copacetic.helper,action=dynamic_settings_window,name=viewsettings,mapping=content_types)"
+        "action": "RunScript(script.copacetic.helper,action=dynamic_settings_window,name=viewsettings,mapping=content_types,optional_buttons=close)"
       }
     },
     "List_Ken_Burns_Effect": {

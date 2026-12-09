@@ -5,7 +5,7 @@
 		settings window, where neither it nor the editor fades in; from anywhere else the editor's own fade brings the panel -->
 	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + [Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]">ClearProperty(editor_shown,skinsettings)</onload>
 	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + ![Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]">SetProperty(editor_shown,true,skinsettings)</onload>
-	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name))">RunScript(script.copacetic.helper,action=dynamic_settings_window,host=skinsettings,host_focus=3001,mapping=copacetic1,name=copaceticsettings)</onload>
+	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name))">RunScript(script.copacetic.helper,action=dynamic_settings_window,host=skinsettings,host_focus=3001,mapping=copacetic1,name=copaceticsettings,optional_buttons=none)</onload>
 	<onunload>ClearProperty(settings_Passthrough,home)</onunload>
 	<backgroundcolor>dark</backgroundcolor>
 	<controls>
