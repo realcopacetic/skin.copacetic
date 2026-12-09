@@ -457,7 +457,7 @@
 		<control type="label" id="1413">
 			<description>Music Player</description>
 			<include content="skinsettings_Default_Label" />
-			<label>$LOCALIZE[31479]</label>
+			<label>$LOCALIZE[250]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
 		</control>
 		<control type="radiobutton" id="1414">

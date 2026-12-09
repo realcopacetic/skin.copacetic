@@ -562,7 +562,7 @@ msgstr ""
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31449"
-msgid "Dim artwork for watched items or disabled add-ons"
+msgid "Dim artwork for watched items"
 msgstr ""
 
 #/16x9/Content_Settings.xml
@@ -685,12 +685,6 @@ msgstr ""
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
-msgctxt "#31479"
-msgid "Music player"
-msgstr ""
-
-#/16x9/Content_Settings.xml
-#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31480"
 msgid "Enable background fanart"
 msgstr ""
@@ -736,7 +730,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31491"
-msgid "Choose artwork type to display in Up Next widget"
+msgid "Artwork on the play next card"
 msgstr ""
 
 #/16x9/Content_Settings.xml
@@ -773,7 +767,7 @@ msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31500"
-msgid "Configure your Copacetic theme, menus and background artwork service."
+msgid "Choose your theme and accent colour, colourise media flags and clear the artwork cache."
 msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
@@ -783,12 +777,12 @@ msgstr ""
 
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31502"
-msgid "Build out your home screen with up to nine fully customisable widgets."
+msgid "Build out your home screen with fully customisable widgets."
 msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31503"
-msgid "Choose which views to enable for different parts of Kodi. Views can be customised for each individual content type from the options menu when browsing your media."
+msgid "Choose how views look and behave. Set the view for each kind of content in View options, here or from the options menu when browsing your media."
 msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
@@ -798,7 +792,7 @@ msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31505"
-msgid "Configure exclusive Copacetic features including embedded lists, the music player widget, in-view multiart slideshows and automatic trailer playback."
+msgid "Configure exclusive Copacetic features including embedded lists, the music player widget and in-view multiart slideshows."
 msgstr ""
 
 #/16x9/Variables_Labels_Windows.xml
@@ -824,12 +818,12 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31522"
-msgid "This will delete the cropped clearlogo cache. To prevent cropped clearlogos from being cached, make sure to disable the clearlogo cropping background service above."
+msgid "Delete the artwork Copacetic has processed, such as cropped clearlogos and blurred backgrounds, and its saved lookups. It is processed again as you browse."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31523"
-msgid "Media flags are colourised using the dominant colour from the processed clearlogo. The dominant colour will be used as long as there is enough contrast with the current background colour. You can adjust the contrast thresholds for dark and light backgrounds below."
+msgid "With the Night theme, media flags in Showcase and Strip views take their colour from the item's clearlogo, at a brightness that reads on the artwork. A logo with little colour leaves the flags as they are."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -844,7 +838,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31529"
-msgid "Add widgets to your homescreen. To configure, go to the Widgets tab in the left menu. Choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the view and display type you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
+msgid "Show widgets on the home screen. Use 'Configure widgets' below to choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the layout and artwork you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
 msgstr ""
 
 #/extras/templates/mappings/mappings_copacetic1.json
@@ -854,7 +848,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31533"
-msgid "Use the selected global slideshow on the homescreen instead of local or skin.shortcuts slideshows"
+msgid "Use the global background slideshow on the home screen instead of each menu item's own background."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -869,7 +863,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31542"
-msgid "After 10 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
+msgid "After 15 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -924,12 +918,12 @@ msgstr ""
 
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31567"
-msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget. Set delay in seconds before trailer playback starts under Extras > Trailer autoplay"
+msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31575"
-msgid "When kiosk mode is enabled, all view customisation options in the hidden menu will be removed so no further changes can be made."
+msgid "When kiosk mode is enabled, View options is removed from the options menu in media windows, so views can only be changed from Skin settings."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -939,24 +933,24 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31591"
-msgid "Choose between different layout options for the Up Next widget that will appear on the screen as an episode concludes."
+msgid "Choose the show artwork the play next card shows for the next episode: posters, fanart or square. Fanart is used when the chosen art is missing."
 msgstr ""
 
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31596"
-msgid "Widget will move forward one place every 10 seconds while system is idle. When combined with trailer autoplay option below to allow for each item's trailer to be played automatically as soon as the previous trailer is finished while system is idle."
+msgid "Widget will move forward one place every 8 seconds while system is idle. Combined with the trailer autoplay option below, it moves on 4 seconds after each item's trailer finishes, so every trailer in the widget plays in turn."
 msgstr ""
 
 #/extras/templates/controls/controls_content_types.json
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31598"
-msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
+msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
 msgstr ""
 
 #/extras/templates/controls/controls_content_types.json
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31599"
-msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
+msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
 msgstr ""
 
 #########################################################################################################
@@ -1206,7 +1200,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31815"
-msgid "Choose how big you wish items to be presented in Grid panel views and whether you wish to scroll vertically or horizontally. For Fanart views, 'Horizontal large' displays 3 items per row and 'Horizontal small' displays 4. For Poster and Square views, 'Horizontal large' displays 5 items per row and 'Horizontal small' displays 7. 'Vertical' displays two rows at all times."
+msgid "Choose the size of items in Grid view and the way it scrolls. 'Vertical large' shows 3 fanart or 5 poster or square items per row and 'Vertical small' shows 4 or 7; both scroll down. 'Horizontal' scrolls sideways in two rows, or three for fanart."
 msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -1216,7 +1210,7 @@ msgstr ""
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31822"
-msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 25%"
+msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 50%"
 msgstr ""
 
 #/extras/templates/configs/configs_copacetic1.json
