@@ -455,7 +455,7 @@
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
 		</control>
 		<control type="label" id="1413">
-			<description>Music Player</description>
+			<description>Visualisation</description>
 			<include content="skinsettings_Default_Label" />
 			<label>$LOCALIZE[250]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>

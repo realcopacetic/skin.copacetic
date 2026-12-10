@@ -1028,7 +1028,7 @@ msgstr "Affichez le nombre total d'épisodes non visionnés d'une émission ou d
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classification system is not present, please request it on the forum."
 msgstr "Choisissez le système de classification à utiliser pour afficher les classifications par âge. Si votre système de classification préféré n'est pas présent, veuillez en faire la demande sur le forum."
 
 #/extras/templates/controls/controls_copacetic1.json
@@ -1074,7 +1074,7 @@ msgstr "Lorsque le mode kiosque est activé, Options de vue est retiré du menu 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31587"
 msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
-msgstr "Permet de régler l'opacité des panneaux d'arrière-plan qui apparaissent au-dessus des œuvres d'art. Valeur par défaut : 75"
+msgstr "Permet de régler l'opacité des panneaux d'arrière-plan qui apparaissent au-dessus des œuvres d'art. Valeur par défaut : 75 %"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31591"

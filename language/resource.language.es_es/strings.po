@@ -1028,7 +1028,7 @@ msgstr "Muestra el número total de episodios no vistos de una serie o temporada
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classification system is not present, please request it on the forum."
 msgstr "Elige el sistema de clasificación que se utilizará al mostrar los indicadores de clasificación por edades. Si tu sistema de clasificación preferido no está presente, solicítalo en el foro."
 
 #/extras/templates/controls/controls_copacetic1.json

@@ -999,7 +999,7 @@ msgstr "在主屏幕上使用全局背景幻灯片，而不是各菜单项自己
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31540"
 msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr "选择主屏幕和其他窗口（如 \"设置 \"和 \"附加组件\"）上显示的背景亮度。默认值：33"
+msgstr "选择主屏幕和其他窗口（如 \"设置 \"和 \"附加组件\"）上显示的背景亮度。默认值：33%"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31541"
@@ -1028,7 +1028,7 @@ msgstr "在进度条顶部显示电视节目或剧集未观看的剧集总数。
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classification system is not present, please request it on the forum."
 msgstr "选择显示年龄分级标志时要使用的分类系统。 如果您喜欢的分类系统不存在，请在论坛上请求。"
 
 #/extras/templates/controls/controls_copacetic1.json

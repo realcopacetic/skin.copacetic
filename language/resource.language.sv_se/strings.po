@@ -1028,7 +1028,7 @@ msgstr "Visa det totala antalet otittade avsnitt för ett tv-program eller en s�
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classification system is not present, please request it on the forum."
 msgstr "Välj det klassificeringssystem som ska användas vid visning av flaggor för åldersklassificering. Om det klassificeringssystem som du föredrar inte finns, kan du begära det på forumet."
 
 #/extras/templates/controls/controls_copacetic1.json
