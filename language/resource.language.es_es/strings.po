@@ -23,2036 +23,1755 @@ msgctxt "Addon Description"
 msgid "Clear away the clutter with a minimal skin designed to bring maximum impact to the artwork that you curate for your favourite movies, shows and music. Copacetic is a labour of love more than five years in the making. I hope you enjoy it."
 msgstr "Despeja el desorden con un skin minimalista diseñado para dar el máximo impacto a las ilustraciones que seleccionas para tus películas, series y música favoritas. Copacetic es un trabajo realizado con amor durante más de cinco años. Espero que lo disfrutes."
 
-# ########################################################################################################
-# ########################################################################################################
-# ########################################################################################################
-# Common
-msgctxt "#31000"
-msgid "List"
-msgstr "Lista"
+#########################################################################################################
 
-# Common
+#: Contents
+
+#: 310XX  VIEWS              Layouts, art types and the view options
+#: 311XX  MEDIA              Details shown on items: units, resolutions, languages
+#: 312XX  WIDGETS            Home rows and the info screens' rails
+#: 313XX  OSD                Player controls and labels
+#: 314XX  SETTINGS           Skin settings: categories, headings and rows
+#: 315XX  SETTINGS HINTS     The text under a 314XX row (its id + 100)
+#: 316XX  WINDOWS/DIALOGS    System info, player process info, counts, dialogs
+#: 317XX  SETTINGS           Skin settings, continued
+#: 318XX  SETTINGS HINTS     The text under a 317XX row (its id + 100) and other rows
+#: 319XX  LOGIN, AGE RATINGS The login screen, rating systems and what each rating means
+
+#########################################################################################################
+
+#: 310XX  VIEWS              Layouts, art types and the view options
+
+#########################################################################################################
+
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31001"
 msgid "Billboard"
 msgstr "Cartelera"
 
-# Common
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31002"
 msgid "Showcase"
 msgstr "Escaparate"
 
-# Common
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31003"
 msgid "Strip"
 msgstr "Tira"
 
-# Common
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31004"
 msgid "Grid"
 msgstr "Parrilla"
 
-# Common
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
 msgctxt "#31005"
 msgid "Layout"
 msgstr "Disposición"
 
-# Common
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_copacetic1.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31006"
 msgid "Posters"
 msgstr "Pósters"
 
-# Common
-msgctxt "#31007"
-msgid "Fanart"
-msgstr "Fanart"
-
-# Common
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_copacetic1.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31008"
 msgid "Square"
 msgstr "Cuadrado"
 
-# Common
-msgctxt "#31031"
-msgid "Spotlight"
-msgstr "Destacado"
-
-# Common
-msgctxt "#31032"
-msgid "Simple"
-msgstr "Simple"
-
-# Common
-msgctxt "#31033"
-msgid "Detailed"
-msgstr "Detallado"
-
-# /16x9/Templates_Dialogs.xml, /16x9/Notifications.xml
+#/16x9/Notifications.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31009"
 msgid "Like song"
 msgstr "Me gusta la canción"
 
-# /16x9/Templates_Dialogs.xml, /16x9/Notifications.xml
+#/16x9/Notifications.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31010"
 msgid "Unlike song"
 msgstr "No me gusta la canción"
 
-# /16x9/Templates_Dialogs.xml, /16x9/Content_Infoscreens.xml
-msgctxt "#31011"
-msgid "Create radio station"
-msgstr "Crear emisora de radio"
-
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content_Viewtype_Options.xml
 msgctxt "#31012"
 msgid "Sort"
 msgstr "Ordenar"
 
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content.xml
+#/16x9/Content_Viewtype_Options.xml
+#/extras/templates/controls/controls_widgets.json
 msgctxt "#31013"
 msgid "Order"
 msgstr "Orden"
 
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content_Viewtype_Options.xml
 msgctxt "#31014"
 msgid "Include"
 msgstr "Incluir"
 
-# /16x9/Content_Viewtype_Options.xml
-msgctxt "#31015"
-msgid "Trailers"
-msgstr "Tráilers"
-
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31016"
-msgid "Details"
-msgstr "Detalles"
-
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31017"
-msgid "Title"
-msgstr "Título"
-
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31018"
 msgid "Title and Info"
 msgstr "Título e Información"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31019"
 msgid "Title and Plot"
 msgstr "Título y Trama"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31020"
 msgid "Title and Biography"
 msgstr "Título y Biografía"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31021"
 msgid "Title and Review"
 msgstr "Título y Crítica"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31022"
 msgid "Title and Description"
 msgstr "Título y Descripción"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31023"
 msgid "Clearlogos"
 msgstr "Clearlogos"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31024"
 msgid "Flags"
 msgstr "Banderas"
 
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31025"
-msgid "Studio"
-msgstr "Estudio"
-
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31026"
 msgid "Age rating"
 msgstr "Clasificación de edad"
 
-# /16x9/Content_Viewtype_Options_List.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31027"
 msgid "Thumbnails"
 msgstr "Miniaturas"
 
-# /16x9/Content_Viewtype_Options_Showcase.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31028"
 msgid "Side"
 msgstr "Lateral"
 
-# /16x9/Content_Viewtype_Options_Showcase.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31029"
 msgid "Overlay"
 msgstr "Cubierta"
 
-# /16x9/Content_Viewtype_Options_Grid.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31030"
 msgid "Breadcrumb"
 msgstr "Miga de pan"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_widgets.json
+msgctxt "#31031"
+msgid "Spotlight"
+msgstr "Destacado"
+
+#/extras/templates/mappings/mappings_content_types.json
+msgctxt "#31034"
+msgid "Folders"
+msgstr "Carpetas"
+
+#########################################################################################################
+
+#: 311XX  MEDIA              Details shown on items: units, resolutions, languages
+
+#########################################################################################################
+
+#/16x9/Templates_Dialogs.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31100"
 msgid "Ends"
 msgstr "Termina"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31101"
-msgid "Rating"
-msgstr "Clasificación"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31102"
 msgid "Credit"
 msgstr "Crédito"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31103"
 msgid "for"
 msgstr "para"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31104"
 msgid "including"
 msgstr "incluyendo"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31105"
 msgid "8K"
 msgstr "8K"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31106"
 msgid "4K"
 msgstr "4K"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31107"
-msgid "Dolby Vision"
-msgstr "Dolby Vision"
-
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31108"
-msgid "HDR"
-msgstr "HDR"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31109"
 msgid "Ultra HD"
 msgstr "UltraHD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31110"
 msgid "Full HD"
 msgstr "FullHD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31111"
 msgid "HD"
 msgstr "HD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31112"
 msgid "SD"
 msgstr "SD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31113"
 msgid "HLG"
 msgstr "HLG"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/variables/variables_infoscreen.json
 msgctxt "#31114"
 msgid "mins"
 msgstr "mins"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31115"
 msgid "pics"
 msgstr "fotos"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31116"
 msgid "pic"
 msgstr "foto"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31117"
-msgid "channels"
-msgstr "canales"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31119"
+msgid "English"
+msgstr "Inglés"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31118"
-msgid "channel"
-msgstr "canal"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31120"
+msgid "French"
+msgstr "Francés"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31200"
-msgid "Continue watching"
-msgstr "Continuar viendo"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31121"
+msgid "German"
+msgstr "Alemán"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31122"
+msgid "Spanish"
+msgstr "Español"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31123"
+msgid "Italian"
+msgstr "Italiano"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31124"
+msgid "Japanese"
+msgstr "Japonés"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31125"
+msgid "Korean"
+msgstr "Coreano"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31126"
+msgid "Chinese"
+msgstr "Chino"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31127"
+msgid "Dutch"
+msgstr "Neerlandés"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31128"
+msgid "Portuguese"
+msgstr "Portugués"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31129"
+msgid "Russian"
+msgstr "Ruso"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31130"
+msgid "Swedish"
+msgstr "Sueco"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31131"
+msgid "Norwegian"
+msgstr "Noruego"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31132"
+msgid "Danish"
+msgstr "Danés"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31133"
+msgid "Finnish"
+msgstr "Finés"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31134"
+msgid "Polish"
+msgstr "Polaco"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31135"
+msgid "Czech"
+msgstr "Checo"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31136"
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31137"
+msgid "Greek"
+msgstr "Griego"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31138"
+msgid "Turkish"
+msgstr "Turco"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31139"
+msgid "Hebrew"
+msgstr "Hebreo"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31140"
+msgid "Arabic"
+msgstr "Árabe"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31141"
+msgid "Hindi"
+msgstr "Hindi"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31142"
+msgid "Thai"
+msgstr "Tailandés"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31143"
+msgid "Ukrainian"
+msgstr "Ucraniano"
+
+#########################################################################################################
+
+#: 312XX  WIDGETS            Home rows and the info screens' rails
+
+#########################################################################################################
+
+#/extras/templates/mappings/mappings_infoscreen.json
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31201"
 msgid "Next up"
 msgstr "Siguiente"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31202"
 msgid "Latest movies"
 msgstr "Últimas películas"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31203"
 msgid "Latest TV shows"
 msgstr "Últimas series"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31204"
 msgid "Random movies"
 msgstr "Películas aleatorias"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31205"
 msgid "Random TV shows"
 msgstr "Series Al Azar"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31206"
 msgid "Latest albums"
 msgstr "Últimos álbumes"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31207"
-msgid "Recently played albums"
-msgstr "Álbumes reproducidos recientemente"
-
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31208"
 msgid "Random albums"
 msgstr "Álbumes aleatorios"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31209"
 msgid "Liked songs"
 msgstr "Canciones que te gustan"
 
-# /16x9/Components_Settings.xml, 16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31210"
-msgid "Custom"
-msgstr "Personalizado"
-
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31211"
 msgid "More"
 msgstr "Más"
 
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31212"
 msgid "Most played"
 msgstr "Más reproducidas"
 
-# /16x9/Templates_Widgets.xml
-msgctxt "#31213"
-msgid "Similar"
-msgstr "Similares"
-
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31214"
 msgid "Similar artists"
 msgstr "Intérpretes similares"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31215"
 msgid "Similar songs"
 msgstr "Canciones similares"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31216"
 msgid "More from Season"
 msgstr "Más de la temporada"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31217"
 msgid "Episodes from Season"
 msgstr "Episodios de la temporada"
 
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31218"
-msgid "More"
-msgstr "Más"
-
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31219"
 msgid "More from"
 msgstr "Más desde"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31220"
 msgid "More soundtracks"
 msgstr "Más bandas sonoras"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31221"
 msgid "Similar albums"
 msgstr "Álbumes similares"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31222"
 msgid "Featuring"
 msgstr "Presentando"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Components_OSD.xml
+#########################################################################################################
+
+#: 313XX  OSD                Player controls and labels
+
+#########################################################################################################
+
+#/16x9/Components_OSD.xml
 msgctxt "#31300"
 msgid "Rated"
 msgstr "Puntuados"
 
-# /16x9/Content_OSD.xml
-# /16x9/Notifications.xml
+#/16x9/Content_OSD.xml
+#/16x9/Notifications.xml
 msgctxt "#31301"
 msgid "Stop"
 msgstr "Detener"
 
-# /16x9/Content_OSD.xml
+#/16x9/Content_OSD.xml
 msgctxt "#31302"
 msgid "Rewind"
 msgstr "Rebobinar"
 
-# /16x9/Content_OSD.xml
+#/16x9/Content_OSD.xml
 msgctxt "#31303"
 msgid "Forward"
 msgstr "Adelante"
 
-# /16x9/Content_OSD.xml
-msgctxt "#31304"
-msgid "Rating"
-msgstr "Clasificación"
-
-# /16x9/Content_OSD.xml
-msgctxt "#31305"
-msgid "Playlist"
-msgstr "Lista de reproducción"
-
-# /16x9/Notifications.xml
+#/16x9/Notifications.xml
 msgctxt "#31306"
 msgid "Fullscreen"
 msgstr "Pantalla Completa"
 
-# /16x9/Templates_MyPVR.xml
-msgctxt "#31307"
-msgid "Go to"
-msgstr "Ir a"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31308"
 msgid "Timeshift"
 msgstr "Timeshift"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31309"
 msgid "Jump to"
 msgstr "Saltar a"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content_Settings.xml
-msgctxt "#31400"
-msgid "General"
-msgstr "General"
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31310"
+msgid "No preferred"
+msgstr "Sin preferidos"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31500"
-msgid "Configure your Copacetic theme, menus and background artwork service."
-msgstr "Configurar el tema, los menús y el servicio de ilustraciones de fondo de Copacetic."
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-msgctxt "#31416"
-msgid "Menus"
-msgstr "Menúes"
+#: 314XX  SETTINGS           Skin settings: categories, headings and rows
 
-# /16x9/Content_Settings.xml
-msgctxt "#31516"
-msgid "Choose the shortcuts you wish to add to your home and shutdown menus"
-msgstr "Escoge los atajos a añadir a los menús de inicio y apagado"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31432"
-msgid "Background"
-msgstr "Fondo"
-
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31532"
-msgid "Customise background slideshows, brightness and panel opacity"
-msgstr "Personalice las presentaciones de fondo, el brillo y la opacidad del panel"
-
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31401"
-msgid "Home"
-msgstr "Inicio"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31501"
-msgid "Get your home screen looking just the way you want it."
-msgstr "Consigue que tu pantalla de inicio tenga el aspecto que deseas."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31402"
 msgid "Widgets"
 msgstr "Widgets"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31502"
-msgid "Build out your home screen with up to nine fully customisable widgets."
-msgstr "Crea tu pantalla de inicio con hasta nueve widgets totalmente personalizables."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31403"
 msgid "Views"
 msgstr "Vistas"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31503"
-msgid "Choose which views to enable for different parts of Kodi. Views can be customised for each individual content type from the options menu when browsing your media."
-msgstr "Elige qué vistas activar para las distintas partes de Kodi. Las vistas se pueden personalizar para cada tipo de contenido individual desde el menú de opciones cuando se navega por el contenido multimedia."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31404"
 msgid "Customisations"
 msgstr "Personalizaciones"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31504"
-msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
-msgstr "Adapta Copacetic a tu gusto con ajustes que cambian la funcionalidad de la piel."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31405"
 msgid "Extras"
 msgstr "Extras"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31505"
-msgid "Configure exclusive Copacetic features including embedded lists, the music player widget, in-view multiart slideshows and automatic trailer playback."
-msgstr "Configura las funciones exclusivas de Copacetic, como las listas incrustadas, el widget del reproductor de música, los pases de diapositivas con varias imágenes a la vista y la reproducción automática de tráilers."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31406"
-msgid "Experiments"
-msgstr "Experimentos"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31506"
-msgid "New features being tested or those requested by users that don't necessarily meet the desisgn ethos of the rest of Copacetic. It's recommended to leave these off for optimal user experience."
-msgstr "Nuevas funciones en fase de prueba o solicitadas por los usuarios que no se ajustan necesariamente al diseño del resto de Copacetic. Se recomienda dejarlas desactivadas para optimizar la experiencia del usuario."
-
-# General
-# /16x9/Content.xml
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31407"
 msgid "Night"
 msgstr "Noche"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31507"
-msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
-msgstr "Seleccionar tema 'Oscuro' o 'Claro'. Cambia de tema sobre la marcha a través del menú de apagado."
-
-# /16x9/Content.xml
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31408"
 msgid "Light"
 msgstr "Claro"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31409"
 msgid "Accent colour"
 msgstr "Color de acento"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31509"
-msgid "Personalise Copacetic with your own accent colour. Where info is displayed on top of this colour, such as the episodes count icon in Grid view, Copacetic will automatically select between white and black text to maximise contrast."
-msgstr "Personalice Copacetic con su propio color de acento. Cuando se muestre información sobre este color, como el icono de recuento de episodios en la vista de cuadrícula, Copacetic seleccionará automáticamente entre texto blanco y negro para maximizar el contraste."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31410"
 msgid "Choose accent colour"
 msgstr "Elegir color de acento"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31411"
 msgid "Reset accent colour"
 msgstr "Restablecer color de acento"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31720"
-msgid "Speed up animations and window transitions [BETA]"
-msgstr "Acelerar animaciones y transiciones de ventanas [BETA]"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31415"
+msgid "Horizontal"
+msgstr "Horizontal"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31820"
-msgid "Reduces the default animation times for transitioning between windows and visibility fades. Removes delays on certain animations and disabled others entirely."
-msgstr "Reduce el tiempo por defecto de las animaciones y las transiciones entre ventanas. Elimina retardo en algunas animaciones y otras se desactivan completamente."
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31416"
+msgid "Menus"
+msgstr "Menúes"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31721"
-msgid "Disable all viewtype scroll animations [BETA]"
-msgstr "Desactivar todas las animaciones de desplazamiento [BETA]"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31821"
-msgid "Further speeds up browsing by setting the scrolltime for views to 0, removing the transitionary animations when navigating between listitems."
-msgstr "Acelera la navegación ajustando el tiempo de desplazamiento para las vistas a 0, eliminando las animaciones de transicion cuando se cambia entre elementos de las listas."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31412"
-msgid "Recommended Kodi settings for Copacetic"
-msgstr "Ajustes de Kodi recomendados para Copacetic"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31512"
-msgid "Highlights the Kodi settings recommended to change for optimal Copacetic user experience. Toggle each proposed change on/off to your liking, then accept the changes you wish to keep."
-msgstr "Destaca los ajustes de Kodi que se recomienda cambiar para una experiencia de usuario óptima de Copacetic. Activa/desactiva cada cambio propuesto a tu gusto y, a continuación, acepta los cambios que desees mantener."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31413"
-msgid "Copacetic recommends changing the following Kodi settings for optimal user experience. Disable settings if you wish to keep their current value. Faded settings are disabled and show the current value."
-msgstr "Copacetic recomienda cambiar los siguientes ajustes de Kodi para una experiencia de usuario óptima. Desactiva los ajustes si deseas mantener su valor actual. Los ajustes deshabilitados muestran el valor actual."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31414"
-msgid "These will not be changed."
-msgstr "Estos no se modificarán."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31421"
-msgid "Enable clearlogo cropper"
-msgstr "Activar recorte clearlogo"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31521"
-msgid "Clearlogos cached in Kodi's texture library will be cropped as they are required. Cropped versions are saved to a separate cache. Once a cropped clearlogo is cached, performance impact should be minimal. No changes are made to the original artwork. This process is run by Copacetic as a background service. Disable to improve performance."
-msgstr "Los Clearlogos almacenados en caché en la librería de texturas de Kodi se recortarán a medida que se necesiten. Las versiones recortadas se guardan en una caché independiente. Una vez que el clearlogo recortado se guarda en la caché, el impacto en el rendimiento debería ser mínimo. No se realiza ningún cambio en el diseño original. Copacetic ejecuta este proceso como un servicio en segundo plano. Desactívalo para mejorar el rendimiento."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31422"
-msgid "Clear cache"
-msgstr "Borrar caché"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31522"
-msgid "This will delete the cropped clearlogo cache. To prevent cropped clearlogos from being cached, make sure to disable the clearlogo cropping background service above."
-msgstr "Esto borrará la caché de clearlogo recortado. Para evitar que los clearlogos recortados se almacenen en caché, asegúrate de desactivar el servicio en segundo plano de recorte de clearlogo anterior."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31423"
-msgid "Colourise media flags"
-msgstr "Colorear los indicadores multimedia"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31523"
-msgid "Media flags are colourised using the dominant colour from the processed clearlogo. The dominant colour will be used as long as there is enough contrast with the current background colour. You can adjust the contrast thresholds for dark and light backgrounds below."
-msgstr "Los indicadores multimedia se colorean utilizando el color dominante del clearlogo procesado. El color dominante se utilizará siempre que haya suficiente contraste con el color de fondo actual. A continuación puedes ajustar los umbrales de contraste para fondos claros y oscuros."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31424"
-msgid "Adjust colour contrast thresholds"
-msgstr "Ajustar umbrales de contraste de color"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31524"
-msgid "Adjust the amount of contrast required between the background and the flag colour. Raising the bottom threshold means only lighter colours will be accepted on dark backgrounds. Lowering the top threshold means only darker colours can be used on light backgrounds. Avoids dark flags on dark backgrounds or light flags on light backgrounds. Default range: 65 - 440."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31428"
-msgid "Prefer keyart for poster views on info screens and dialogs"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31700"
-msgid "Prefer landscape art for fanart views on info screens and dialogs"
-msgstr ""
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31417"
 msgid "Home menu"
 msgstr "Menú de inicio"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31517"
-msgid "Configure your home menu shortcuts. For each shortcut, you can select an optional background to override the default slideshows."
-msgstr "Configurar los accesos directos del menú de inicio. Para cada acceso directo, puedes seleccionar un fondo opcional que sustituya a los pases de diapositivas predeterminados."
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31422"
+msgid "Clear cache"
+msgstr "Borrar caché"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31418"
-msgid "Shutdown menu"
-msgstr "Menú de apagado"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31423"
+msgid "Colourise media flags"
+msgstr "Colorear los indicadores multimedia"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31518"
-msgid "Configure your shutdown menu shortcuts. Context-dependent 'Home', 'Theme' and 'Settings' shortcuts cannot be removed."
-msgstr "Configurar los accesos directos del menú de apagado. Los accesos directos de 'Inicio', 'Tema' y 'Configuración' dependientes del contexto no se pueden eliminar."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31492"
-msgid "Enable home shortcut in Shutdown menu"
-msgstr "Activar atajo Inicio en el menú Apagar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31493"
-msgid "Enable theme switcher shortcut in Shutdown menu"
-msgstr "Activar el atajo de cambiador de tema en el menú Apagar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31494"
-msgid "Enable LibreELEC menu shortcut in Shutdown menu"
-msgstr "Activar el atajo de menú LibreELEC en el menú Apagar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31419"
-msgid "Reset all menus"
-msgstr "Restablecer todos los menús"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31425"
-msgid "Global"
-msgstr "Global"
-
-# /16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31426"
 msgid "Limit background slideshow artwork to..."
 msgstr "Limitar el fondo de presentación de diapositivas a..."
 
-# /16x9/Content_Settings.xml
-msgctxt "#31526"
-msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path, playlist or folder of images."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31436"
-msgid "Movies / TV shows / Artists"
-msgstr "Películas / Series / Artistas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31437"
-msgid "Movies / TV shows"
-msgstr "Películas / Series"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31438"
-msgid "Custom source"
-msgstr "Fuente personalizada"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31439"
-msgid "Choose path or playlist..."
-msgstr "Elegir ruta o lista de reproducción..."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31427"
 msgid "Background slideshow speed"
-msgstr ""
+msgstr "Velocidad de la presentación de fondo"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31732"
-msgid "seconds"
-msgstr ""
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31429"
+msgid "Enable widgets on the home screen"
+msgstr "Activar widgets en la pantalla de inicio"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31733"
-msgid "minutes"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31527"
-msgid "Choose how quickly artwork in the slideshow should be refreshed. Default: 10 seconds"
-msgstr "Elija la rapidez con la que deben actualizarse las ilustraciones de la presentación de diapositivas. Por defecto: 10 segundos"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31440"
-msgid "Background slideshow artwork brightness (%)"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31540"
-msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31487"
-msgid "Opacity of background panels (%)"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31587"
-msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
-msgstr "Ajuste de la opacidad de los paneles de fondo que aparecen encima de las ilustraciones. Por defecto: 75%"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31722"
-msgid "Info screen background artwork brightness (%)"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31822"
-msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 25%"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31723"
-msgid "Library/Playback"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31719"
-msgid "OSD background brightness during video playback (%)"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31819"
-msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31495"
-msgid "Show the name of the current displayed background"
-msgstr "Mostrar el nombre del fondo mostrado actualmente"
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31433"
 msgid "Override home background with global slideshow"
 msgstr "Sustituir el fondo de la página de inicio por un pase de diapositivas global"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31533"
-msgid "Use the selected global slideshow on the homescreen instead of local or skin.shortcuts slideshows"
-msgstr "Utilizar la presentación global seleccionada en la pantalla de inicio en lugar de las presentaciones locales o de los accesos directos del skin"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31436"
+msgid "Movies / TV shows / Artists"
+msgstr "Películas / Series / Artistas"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31429"
-msgid "Enable widgets on the home screen"
-msgstr ""
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31437"
+msgid "Movies / TV shows"
+msgstr "Películas / Series"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31529"
-msgid "Add widgets to your homescreen. To configure, go to the Widgets tab in the left menu. Choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the view and display type you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
-msgstr "Añade widgets a tu pantalla de inicio. Para configurarlos, ve a la pestaña Widgets del menú de la izquierda. Elige entre los widgets predefinidos, como \"Seguir viendo\", \"Siguiente\" y \"Canciones favoritas\", o configura los tuyos propios utilizando cualquier fuente de complemento. A continuación, seleccione la vista y el tipo de visualización que desea utilizar para cada widget. Para los widgets personalizados, también puedes establecer el nombre, el método de ordenación y el límite."
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31438"
+msgid "Custom source"
+msgstr "Fuente personalizada"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31430"
-msgid "Reset home screen widgets"
-msgstr "Restablecer los widgets de la pantalla de inicio"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31439"
+msgid "Choose path or playlist..."
+msgstr "Elegir ruta o lista de reproducción..."
 
-# /16x9/Content_Settings.xml
-msgctxt "#31530"
-msgid "Reset home widgets to Copacetic defaults: 1. Continue watching 2. Next up 3. Latest movies 4. Latest TV shows"
-msgstr "Restablecer los widgets de inicio a los valores predeterminados de Copacetic: 1. Seguir viendo 2. Siguiente 3. Últimas películas 4. Últimas series"
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31440"
+msgid "Background slideshow artwork brightness (%)"
+msgstr "Brillo de la presentación de fondo (%)"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31431"
-msgid "Are you sure you want to reset all home widgets back to default?"
-msgstr "¿Estás seguro de que quieres restablecer todos los widgets de inicio a los valores predeterminados?"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31704"
-msgid "Enable global search on the home screen"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31705"
-msgid "Configure global search"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31706"
-msgid "Enable global search for this media type"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31707"
-msgid "Include 'plot' field in this search"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31708"
-msgid "Include 'tag' field in this search"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31709"
-msgid "Include 'biography' field in this search"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31710"
-msgid "Include 'review' field in this search"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31442"
-msgid "Enable screensaver"
-msgstr "Activar salvapantallas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31542"
-msgid "After 10 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
-msgstr "Tras 10 segundos de inactividad, el menú de inicio se ocultará, permitiendo que el pase de diapositivas de ilustraciones en segundo plano funcione como salvapantallas."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31443"
-msgid "Show clearlogos"
-msgstr "Mostrar clearlogos"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31543"
-msgid "Clearlogos will be displayed as part of the screensaver when they are available."
-msgstr "Clearlogos se mostrará como parte del salvapantallas cuando esté disponible."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31444"
-msgid "Furniture to include"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31544"
-msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31724"
-msgid "Clock"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31725"
-msgid "None"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31726"
-msgid "Clock and date"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31727"
-msgid "Clock, date and weather"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31728"
-msgid "Make persistent across entire home screen, including widgets"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31729"
-msgid "Enable second background slideshow"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31730"
-msgid "Limit second background slideshow to..."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31731"
-msgid "Start times"
-msgstr ""
-
-# Widgets
-# /16x9/Content_Settings.xml
-msgctxt "#31445"
-msgid "Widget"
-msgstr "Widget"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31489"
-msgid "Configure widgets"
-msgstr "Configurar widgets"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31701"
-msgid "Movement"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31496"
-msgid "Spotlight content with auto scroll"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31596"
-msgid "Widget will move forward one place every 10 seconds while system is idle. When combined with trailer autoplay option below to allow for each item's trailer to be played automatically as soon as the previous trailer is finished while system is idle."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31467"
-msgid "Automatically play trailers for movies or tv shows in this widget"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31567"
-msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget. Set delay in seconds before trailer playback starts under Extras > Trailer autoplay"
-msgstr ""
-
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31476"
-msgid "Enable clearlogos"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31498"
-msgid "Prefer keyart for poster views"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31598"
-msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31499"
-msgid "Prefer landscape art for fanart views"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31599"
-msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr "Recuerda que 'apaisado' es un tipo de arte personalizado. Para asegurarse que se obtiene localmente o remotamente por los scrapers, asegúrate de que el tipo 'apaisado' está incluido en la lista de tipos admitidos para películas o series de tv. Pueds hacerlo escogiendo 'Ajustes Recomendados de Kodi' en Copacetic > General, o en Ajustes > Contenido > Vídeos > Arte."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31477"
-msgid "Prefer thumbnails for episodes instead of tv show fanart"
-msgstr "Preferir miniaturas para episodios en lugar de fanart de series de tv"
-
-# Views
-# /16x9/Content_Settings.xml
-msgctxt "#31475"
-msgid "Kiosk mode"
-msgstr "Modo quiosco"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31575"
-msgid "When kiosk mode is enabled, all view customisation options in the hidden menu will be removed so no further changes can be made."
-msgstr "Cuando se activa el modo quiosco, se eliminan todas las opciones de personalización de la vista del menú oculto, por lo que no se pueden realizar más cambios."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31486"
-msgid "Disable hidden options menu"
-msgstr "Desactivar el menú de opciones ocultas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31586"
-msgid "With koisk mode enabled, you have the option to completely disable the hidden options menu. Warning: This will limit your ability to switch between views, change sort method, filter or search."
-msgstr "Con el modo quiosco activado, tienes la opción de desactivar completamente el menú de opciones ocultas. Advertencia: Esto limitará la capacidad de cambiar entre vistas, cambiar el método de ordenación, filtrar o buscar."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31488"
-msgid "Add shutdown menu shortcut to hidden views menu"
-msgstr "Añadir acceso directo del menú de apagado al menú de vistas ocultas"
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31441"
 msgid "Add movement to fullscreen artwork"
 msgstr "Añadir movimiento a las ilustraciones a pantalla completa"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31541"
-msgid "Adds a subtle 'Ken Burns effect'-style pan and zoom to the fullscreen background artwork."
-msgstr "Añade una sutil panorámica y zoom al estilo del \"efecto Ken Burns\" a las ilustraciones de fondo en pantalla completa."
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31442"
+msgid "Enable screensaver"
+msgstr "Activar salvapantallas"
 
-# Views
-# /16x9/Content_Settings.xml
-msgctxt "#31446"
-msgid "Enable view for video and music windows"
-msgstr "Activar la vista para ventanas de vídeo y música"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31443"
+msgid "Show clearlogos"
+msgstr "Mostrar clearlogos"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31546"
-msgid "Choose which windows to enable for each of the four additional Copacetic views. Keep any views you don't use disabled to speed up loading when a new media window is opened in Kodi."
-msgstr "Elegir qué ventanas habilitar para cada una de las cuatro vistas adicionales de Copacetic. Mantén deshabilitadas las vistas que no utilices para acelerar la carga cuando se abra una nueva ventana multimedia en Kodi."
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31444"
+msgid "Furniture to include"
+msgstr "Elementos a incluir"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31717"
-msgid "Enable scrolling on long titles instead of truncation (...)"
-msgstr "Activar desplazamiento en títulos largos en lugar de truncarlos (...)"
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31445"
+msgid "Widget"
+msgstr "Widget"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31447"
-msgid "Enable view for add-on and program windows"
-msgstr "Activar la vista de ventanas de add-on y programas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31734"
-msgid "Enable view for favourites browser"
-msgstr "Activar vista para los favoritos del navegador"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31448"
-msgid "Enable view for pictures window"
-msgstr "Activar la vista para la ventana de imágenes"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31715"
-msgid "Item artwork size and orientation"
-msgstr "Tamaño y orientación de los elementos de arte"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31815"
-msgid "Choose how big you wish items to be presented in Grid panel views and whether you wish to scroll vertically or horizontally. For Fanart views, 'Horizontal large' displays 3 items per row and 'Horizontal small' displays 4. For Poster and Square views, 'Horizontal large' displays 5 items per row and 'Horizontal small' displays 7. 'Vertical' displays two rows at all times."
-msgstr "Escoge cuán grandes se presentarán los elementos en las vistas de Parrilla y si se desplazan horizontal o verticalmente. Para las vistas Fanart, 'Horizontal grande' muestra 3 elementos por fila y 'Horizontal pequeño' 4. Para las vistas Cartel y Cuadrado, 'Horizontal grande' muestra 5 elementos por fila y 'Horizontal pequeño' 7. 'Vertical' muestra 2 filas siempre."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31449"
-msgid "Dim artwork for watched items or disabled add-ons"
-msgstr "Atenuar las ilustraciones de los elementos supervisados o los complementos desactivados"
+msgid "Dim artwork for watched items"
+msgstr "Atenuar ilustraciones de elementos vistos"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31450"
 msgid "Checkmarks for watched items or enabled add-ons"
 msgstr "Marcas de verificación de elementos supervisados o complementos activados"
 
-# Customisations
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31451"
 msgid "Show unwatched episodes count"
 msgstr "Mostrar recuento de episodios no vistos"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31551"
-msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
-msgstr "Muestra el número total de episodios no vistos de una serie o temporada en la parte superior de la barra de progreso."
-
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31452"
 msgid "Preferred classification ratings"
 msgstr "Clasificación preferente"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
-msgstr "Elige el sistema de clasificación que se utilizará al mostrar los indicadores de clasificación por edades. Si tu sistema de clasificación preferido no está presente, solicítalo en el foro."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31453"
 msgid "Scroll by sort letter"
 msgstr "Desplazarse por letra de clasificación"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31553"
-msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
-msgstr "Cuando está activada, pulsa hacia abajo en las barras de desplazamiento horizontales y hacia la derecha en las barras de desplazamiento verticales para desplazarte por letra/número de ordenación. Esto depende del método de ordenación seleccionado. Puede desplazarse por Nombre, archivo, artista, artista/año, álbum, título, título original, clasificación, clasificación de usuario, número de reproducciones, número de discos, duración, apariciones."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31454"
 msgid "Liked song rating threshold"
 msgstr "Umbral de valoración de la canción Me gusta"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31716"
-msgid "Prefer white to grey text colour for plot in Showcase and Strip views"
-msgstr "Preferir gris claro para el color del texto del argumento en las vistas Escaparate y Banda"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31554"
-msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Superponer un sistema binario de valoración de usuarios (me gusta o no me gusta) sobre las valoraciones estándar de usuarios de canciones. Las valoraciones de usuario iguales o superiores a este umbral son \"me gusta\". Puedes \"gustar\" (establecer una valoración de usuario equivalente al umbral) o \"no gustar\" (borrar la valoración de usuario) una canción a través del menú contextual, o del reproductor de música integrado si está habilitado en Extras. El umbral también será utilizado por el widget \"Canciones que han gustado\". Para desactivarlo, selecciona \"Desactivado\"."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31484"
-msgid "Info screens"
-msgstr "Pantallas informativas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31703"
-msgid "Use TMDbHelper for info screen widgets instead of library content"
-msgstr "Usar TMDbHelper para la información en lugar del contenido de la colección"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31803"
-msgid "As long as this plugin is enabled on your system, it will be used to populate info screen widgets including actor and director credits, similar movies/shows and more."
-msgstr "Al activar este plugin en el sistema, se usará para recoger la información de reparto, dirección, películas similares y demás."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31485"
-msgid "Disable star ratings"
-msgstr "Desactivar puntuación con estrellas"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31478"
-msgid "Video player"
-msgstr "Reproductor de vídeo"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31711"
-msgid "Limit quick subtitle switcher in video OSD to a preferred language"
-msgstr "Limitar el conmutador rápido de subtítulos al idioma preferido"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31811"
-msgid "Enter the three-letter code of your preferred language, e.g. 'eng' for English. If subtitles in this language are available for the currently playing video, the quick subtitle switcher will toggle on/off for the first subtitle stream in this language, ignoring other streams. If the language is not available, it will toggle between all streams as normal."
-msgstr "Define el código de tres letras del idioma preferido, p.ej. 'spa' for Español. Si hay subtítulos disponibles para el vídeo que se está reproduciendo, el conmutador rápido de subtítilos encenderá o apagará la primera pista de subtítulos de ese idioma, ignorando el resto. Si ese idioma no está disponible, conmutará entre todas las pistas disponibles."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31713"
-msgid "Disable video information being displayed at the start of playback"
-msgstr "Desactivar mostrar la información del vídeo al empezar la reproducción"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31718"
-msgid "Prefer time remaining to video duration in player seek bar"
-msgstr "Preferir tiempo restante de duración del vídeo en la barra de búsqueda"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31813"
-msgid "This disables the label that appears upon video playback showing information about the video including end time, resolution and age rating."
-msgstr "Esto desactiva la etiqueta que aparece al reproducir un vídeo mostrando la información como hora de finalización, resolución y clasificación por edad."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31490"
-msgid "Enable Up Next widget during playback"
-msgstr "Activar el widget Up Next durante la reproducción"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31590"
-msgid "Up Next is a third-party addon that enabled Netflix-style autoplay of the next episode with an 'Are you still watching' prompt. Selecting this option will install and enable the addon, which can be configured under Add-ons."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31491"
-msgid "Choose artwork type to display in Up Next widget"
-msgstr "Elige el tipo de obra que se mostrará en el widget Up Next"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31591"
-msgid "Choose between different layout options for the Up Next widget that will appear on the screen as an episode concludes."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31455"
-msgid "Instantly hide progress bar on pause screen"
-msgstr "Oculta inmediatamente la barra de progreso en la pantalla de pausa"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31555"
-msgid "Subtitles will not be obscured when video playback is paused."
-msgstr "Los subtítulos no se oscurecerán cuando se ponga en pausa la reproducción del vídeo."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31456"
 msgid "Show info on pause screen"
 msgstr "Mostrar información en la pantalla de pausa"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31556"
-msgid "Video information, which can be displayed during fullscreen video playback by pressing <i>, will also be displayed automatically when the video is paused."
-msgstr "La información del vídeo, que puede mostrarse durante la reproducción de vídeo a pantalla completa pulsando <i>, también se mostrará automáticamente cuando el vídeo esté en pausa."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31479"
-msgid "Music player"
-msgstr "Reproductor de música"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31480"
-msgid "Enable background fanart"
-msgstr "Activar fanart de fondo"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31481"
-msgid "Visualisation screen album cover"
-msgstr "Pantalla de visualización portada del álbum"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31829"
-msgid "Large"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31830"
-msgid "Small"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31482"
-msgid "Vertical small"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31483"
-msgid "Vertical large"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31415"
-msgid "Horizontal"
-msgstr ""
-
-# Experiments
-# /16x9/Content_Settings.xml
-msgctxt "#31470"
-msgid "Use unwatched count in info details"
-msgstr "Usar el recuento de no vistos en la información detallada"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31570"
-msgid "Replaced 'A/B watched' with 'X/Y unwatched' in all info lines. This information duplicates the unwatched episode count indicator, which can be enabled under Customisations and is integrated into the progress bar."
-msgstr "Se ha sustituido \"A/B vistos\" por \"X/Y no vistos\" en todas las líneas de información. Esta información duplica el indicador de episodios no vistos, que puede activarse en Personalizaciones y está integrado en la barra de progreso."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31471"
-msgid "Enable 'Fanart' display layout for Grid view in Pictures window"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31571"
-msgid "Enables Grid view fanart layout for the pictures window. Because pictures can take any aspect ratio, it is recommended to stick to square layouts for the optimal experience. Keep disabled to improve performance."
-msgstr "Activa la vista de cuadrícula para la ventana de imágenes. Debido a que las imágenes pueden tomar cualquier relación de aspecto, se recomienda atenerse a diseños cuadrados para una experiencia óptima. Mantenlo desactivado para mejorar el rendimiento."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31714"
-msgid "Enable landscape art for List and Billboard view backgrounds"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31712"
-msgid "Prefer landscape art to fanart for backgrounds in List and Billboard views"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31812"
-msgid "Will allow landscape artwork to be displayed instead of fanarts if landscape art is preferred - even on these two views where logos on the landscape artwork may interfere with readability of the details presented in these views."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31702"
-msgid "Move to parent directory automatically if container is empty"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31802"
-msgid "If the current focused container is empty--for example because your filter is set to unwatched episodes and you have no unwatched episodes to view--enabling this will cause Kodi to automatically move to the parent directory."
-msgstr ""
-
-# Extras
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31457"
 msgid "Embedded lists"
 msgstr "Listas incrustadas"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
 msgstr "Activar listas incrustadas para sagas, series y artistas"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31558"
-msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "Enriquece las vistas de vídeo y música habilitando listas secundarias incrustadas que te permitan desplazarte por las películas de una saga, las temporadas de una serie de televisión y los álbumes de un artista sin hacer clic en un elemento. En su lugar, basta con pulsar hacia abajo en un elemento de la lista en las vistas horizontales o hacia la izquierda en las verticales para navegar por la lista secundaria."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31459"
 msgid "Music player"
 msgstr "Reproductor de música"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31460"
 msgid "Enable embedded music player"
 msgstr "Activar el reproductor de música integrado"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31560"
-msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visualiza y controla la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista única de Copacetic. Si has establecido un \"umbral de clasificación de canciones que te gustan\" en Personalizaciones, también podrás marcar canciones como \"Me gusta\" directamente desde el widget o saltar directamente a una vista del artista que se esté reproduciendo en ese momento."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31461"
 msgid "Multiart"
 msgstr "Multiart"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31462"
 msgid "Enable multiart slideshows"
 msgstr "Habilitar presentaciones de diapositivas multiart"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31562"
-msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
-msgstr "Disfruta de más obras de arte con los pases de diapositivas multiart, integrados directamente en cada vista. Copacetic reproducirá un pase de diapositivas de todas las ilustraciones disponibles en tu biblioteca para un determinado elemento de la lista y tipo de ilustración. Para añadir multiart, simplemente añada ilustraciones adicionales a la misma carpeta que su ilustración principal con un número añadido al final y luego vuelva a escanear el elemento, por ejemplo keyart.jpg, keyart1.jpg, keyart2.jpg o filename-poster.jpg, filename-poster1.jpg."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31563"
-msgid "Choose how long to display each artwork in the slideshow."
-msgstr "Elige cuánto tiempo quieres que aparezca cada ilustración en el pase de diapositivas."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31464"
-msgid "Trailer autoplay"
-msgstr "Reproducción automática del tráiler"
-
-# /16x9/Content_Settings.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31465"
 msgid "Enable trailers to autoplay"
 msgstr "Activar la reproducción automática de tráilers"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31565"
-msgid "Automatically start fullscreen playback of trailers after a short delay, which you can set below. Stop playback by pressing any direction button. In horizontal views, up/down ends playback with no further action until you scroll. Left/right ends playback and scrolls to the previous/next item, meaning the next trailer will begin automatically after the set delay. Directions are switched in vertical views."
-msgstr "Inicia automáticamente la reproducción a pantalla completa de los tráilers tras un breve retardo, que puedes configurar a continuación. Detener la reproducción pulsando cualquier botón de dirección. En las vistas horizontales, arriba/abajo finaliza la reproducción sin más acciones hasta que te desplaces. Izquierda/derecha finaliza la reproducción y se desplaza al elemento anterior/siguiente, lo que significa que el siguiente tráiler comenzará automáticamente tras el retardo establecido. Las direcciones se cambian en las vistas verticales."
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31467"
+msgid "Automatically play trailers for movies or tv shows in this widget"
+msgstr "Reproducir automáticamente tráilers de películas o series en este widget"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31466"
-msgid "Delay before playback starts (seconds)"
-msgstr "Retardo antes de que comience la reproducción (segundos)"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31566"
-msgid "Choose how long you must wait on a selected movie or tv show before playback of the trailer starts."
-msgstr "Elige cuánto tiempo debes esperar en una película o serie de televisión seleccionada antes de que comience la reproducción del tráiler."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31468"
-msgid "Autoplay trailers for movies in video library"
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31568"
-msgid "Autoplay can be quickly toggled on/off from the options menu within the video library."
-msgstr ""
-
-# /16x9/Content_Settings.xml
-msgctxt "#31469"
-msgid "Autoplay trailers for tv shows in video library"
-msgstr ""
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/SkinSettings.xml
+#/16x9/Variables_Labels_Media.xml
+#/16x9/copaceticsettings.xml
 msgctxt "#31472"
 msgid "Copacetic"
 msgstr "Copacetic"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31473"
 msgid "Pause"
 msgstr "Pausar"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31474"
-msgid "Auto-update"
-msgstr "Actualización automática"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31475"
+msgid "Kiosk mode"
+msgstr "Modo quiosco"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content.xml
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31476"
+msgid "Enable clearlogos"
+msgstr "Activar clearlogos"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31477"
+msgid "Prefer thumbnails for episodes instead of tv show fanart"
+msgstr "Preferir miniaturas para episodios en lugar de fanart de series de tv"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31478"
+msgid "Video player"
+msgstr "Reproductor de vídeo"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31480"
+msgid "Enable background fanart"
+msgstr "Activar fanart de fondo"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31481"
+msgid "Visualisation screen album cover"
+msgstr "Pantalla de visualización portada del álbum"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31482"
+msgid "Vertical small"
+msgstr "Vertical pequeño"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31483"
+msgid "Vertical large"
+msgstr "Vertical grande"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31484"
+msgid "Info screens"
+msgstr "Pantallas informativas"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31485"
+msgid "Disable star ratings"
+msgstr "Desactivar puntuación con estrellas"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31487"
+msgid "Opacity of background panels (%)"
+msgstr "Opacidad de los paneles de fondo (%)"
+
+#/16x9/Content_Settings.xml
+#/16x9/widgetsettings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31489"
+msgid "Configure widgets"
+msgstr "Configurar widgets"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31491"
+msgid "Artwork on the play next card"
+msgstr "Ilustración de la tarjeta"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31495"
+msgid "Show the name of the current displayed background"
+msgstr "Mostrar el nombre del fondo mostrado actualmente"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31496"
+msgid "Spotlight content with auto scroll"
+msgstr "Destacar contenido con desplazamiento automático"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31498"
+msgid "Prefer keyart for poster views"
+msgstr "Preferir keyart en las vistas de póster"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31499"
+msgid "Prefer landscape art for fanart views"
+msgstr "Preferir landscape en las vistas fanart"
+
+#########################################################################################################
+
+#: 315XX  SETTINGS HINTS     The text under a 314XX row (its id + 100)
+
+#########################################################################################################
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31500"
+msgid "Choose your theme and accent colour, colourise media flags and clear the artwork cache."
+msgstr "Elige el tema y el color de acento, colorea los indicadores multimedia y borra la caché de ilustraciones."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31501"
+msgid "Get your home screen looking just the way you want it."
+msgstr "Consigue que tu pantalla de inicio tenga el aspecto que deseas."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31502"
+msgid "Build out your home screen with fully customisable widgets."
+msgstr "Crea tu pantalla de inicio con widgets totalmente personalizables."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31503"
+msgid "Choose how views look and behave. Set the view for each kind of content in View options, here or from the options menu when browsing your media."
+msgstr "Elige el aspecto y el comportamiento de las vistas. Define la vista de cada tipo de contenido en Vista, aquí o desde el menú de opciones al navegar por tu contenido multimedia."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31504"
+msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
+msgstr "Adapta Copacetic a tu gusto con ajustes que cambian la funcionalidad de la piel."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31505"
+msgid "Configure exclusive Copacetic features including embedded lists, the music player widget and in-view multiart slideshows."
+msgstr "Configura las funciones exclusivas de Copacetic, como las listas incrustadas, el widget del reproductor de música y los pases de diapositivas multiart en las vistas."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31507"
+msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
+msgstr "Seleccionar tema 'Oscuro' o 'Claro'. Cambia de tema sobre la marcha a través del menú de apagado."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31509"
+msgid "Personalise Copacetic with your own accent colour. Where info is displayed on top of this colour, such as the episodes count icon in Grid view, Copacetic will automatically select between white and black text to maximise contrast."
+msgstr "Personalice Copacetic con su propio color de acento. Cuando se muestre información sobre este color, como el icono de recuento de episodios en la vista de cuadrícula, Copacetic seleccionará automáticamente entre texto blanco y negro para maximizar el contraste."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31511"
+msgid "Return the accent colour to Copacetic's default."
+msgstr "Devuelve el color de acento al predeterminado de Copacetic."
+
+#/extras/templates/controls/controls_copacetic1.json
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31516"
+msgid "Choose the shortcuts you wish to add to your home and shutdown menus"
+msgstr "Escoge los atajos a añadir a los menús de inicio y apagado"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31517"
+msgid "Configure your home menu shortcuts. For each shortcut, you can select an optional background to override the default slideshows."
+msgstr "Configurar los accesos directos del menú de inicio. Para cada acceso directo, puedes seleccionar un fondo opcional que sustituya a los pases de diapositivas predeterminados."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31522"
+msgid "Delete the artwork Copacetic has processed, such as cropped clearlogos and blurred backgrounds, and its saved lookups. It is processed again as you browse."
+msgstr "Elimina las ilustraciones que Copacetic ha procesado, como clearlogos recortados y fondos desenfocados, y sus búsquedas guardadas. Se vuelven a procesar mientras navegas."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31523"
+msgid "With the Night theme, media flags in Showcase and Strip views take their colour from the item's clearlogo, at a brightness that reads on the artwork. A logo with little colour leaves the flags as they are."
+msgstr "Con el tema Noche, los indicadores multimedia de las vistas Escaparate y Tira toman el color del clearlogo del elemento, con un brillo legible sobre las ilustraciones. Un logo con poco color deja los indicadores como están."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31526"
+msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path, playlist or folder of images."
+msgstr "Elige incluir en la presentación de fondo solo los fanarts de las secciones seleccionadas de tu biblioteca, o selecciona una ruta personalizada, una lista de reproducción o una carpeta de imágenes."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31527"
+msgid "Choose how quickly artwork in the slideshow should be refreshed. Default: 10 seconds"
+msgstr "Elija la rapidez con la que deben actualizarse las ilustraciones de la presentación de diapositivas. Por defecto: 10 segundos"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31529"
+msgid "Show widgets on the home screen. Use 'Configure widgets' below to choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the layout and artwork you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
+msgstr "Muestra widgets en la pantalla de inicio. Usa \"Configurar widgets\" abajo para elegir entre widgets predefinidos, como \"Seguir viendo\", \"Siguiente\" y \"Canciones que te gustan\", o configura los tuyos con cualquier fuente de complemento. Después selecciona la disposición y las ilustraciones que quieres usar en cada widget. En los widgets personalizados también puedes definir el nombre, el método de ordenación y el límite."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31532"
+msgid "Customise background slideshows, brightness and panel opacity"
+msgstr "Personalice las presentaciones de fondo, el brillo y la opacidad del panel"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31533"
+msgid "Use the global background slideshow on the home screen instead of each menu item's own background."
+msgstr "Usa la presentación de fondo global en la pantalla de inicio en lugar del fondo propio de cada elemento del menú."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31540"
+msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
+msgstr "Elige el brillo de los fondos mostrados en la pantalla de inicio y en otras ventanas como Ajustes y Add-ons. Por defecto: 33%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31541"
+msgid "Adds a subtle 'Ken Burns effect'-style pan and zoom to the fullscreen background artwork."
+msgstr "Añade una sutil panorámica y zoom al estilo del \"efecto Ken Burns\" a las ilustraciones de fondo en pantalla completa."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31542"
+msgid "After 15 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
+msgstr "Tras 15 segundos de inactividad, el menú de inicio se ocultará, permitiendo que el pase de diapositivas de ilustraciones en segundo plano funcione como salvapantallas."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31543"
+msgid "Clearlogos will be displayed as part of the screensaver when they are available."
+msgstr "Clearlogos se mostrará como parte del salvapantallas cuando esté disponible."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31544"
+msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
+msgstr "Elige los elementos que quieres mostrar en la esquina superior derecha de la pantalla de inicio. Para incluir información meteorológica, primero debes instalar un complemento del tiempo y asegurarte de que está activado en Ajustes > Servicios > Meteorología."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31551"
+msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
+msgstr "Muestra el número total de episodios no vistos de una serie o temporada en la parte superior de la barra de progreso."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31552"
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgstr "Elige el sistema de clasificación que se utilizará al mostrar los indicadores de clasificación por edades. Si tu sistema de clasificación preferido no está presente, solicítalo en el foro."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31553"
+msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
+msgstr "Cuando está activada, pulsa hacia abajo en las barras de desplazamiento horizontales y hacia la derecha en las barras de desplazamiento verticales para desplazarte por letra/número de ordenación. Esto depende del método de ordenación seleccionado. Puede desplazarse por Nombre, archivo, artista, artista/año, álbum, título, título original, clasificación, clasificación de usuario, número de reproducciones, número de discos, duración, apariciones."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31554"
+msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
+msgstr "Superponer un sistema binario de valoración de usuarios (me gusta o no me gusta) sobre las valoraciones estándar de usuarios de canciones. Las valoraciones de usuario iguales o superiores a este umbral son \"me gusta\". Puedes \"gustar\" (establecer una valoración de usuario equivalente al umbral) o \"no gustar\" (borrar la valoración de usuario) una canción a través del menú contextual, o del reproductor de música integrado si está habilitado en Extras. El umbral también será utilizado por el widget \"Canciones que han gustado\". Para desactivarlo, selecciona \"Desactivado\"."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31556"
+msgid "Video information, which can be displayed during fullscreen video playback by pressing <i>, will also be displayed automatically when the video is paused."
+msgstr "La información del vídeo, que puede mostrarse durante la reproducción de vídeo a pantalla completa pulsando <i>, también se mostrará automáticamente cuando el vídeo esté en pausa."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31558"
+msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
+msgstr "Enriquece las vistas de vídeo y música habilitando listas secundarias incrustadas que te permitan desplazarte por las películas de una saga, las temporadas de una serie de televisión y los álbumes de un artista sin hacer clic en un elemento. En su lugar, basta con pulsar hacia abajo en un elemento de la lista en las vistas horizontales o hacia la izquierda en las verticales para navegar por la lista secundaria."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31560"
+msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
+msgstr "Visualiza y controla la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista única de Copacetic. Si has establecido un \"umbral de clasificación de canciones que te gustan\" en Personalizaciones, también podrás marcar canciones como \"Me gusta\" directamente desde el widget o saltar directamente a una vista del artista que se esté reproduciendo en ese momento."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31562"
+msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
+msgstr "Disfruta de más obras de arte con los pases de diapositivas multiart, integrados directamente en cada vista. Copacetic reproducirá un pase de diapositivas de todas las ilustraciones disponibles en tu biblioteca para un determinado elemento de la lista y tipo de ilustración. Para añadir multiart, simplemente añada ilustraciones adicionales a la misma carpeta que su ilustración principal con un número añadido al final y luego vuelva a escanear el elemento, por ejemplo keyart.jpg, keyart1.jpg, keyart2.jpg o filename-poster.jpg, filename-poster1.jpg."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31567"
+msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget."
+msgstr "Los tráilers se reproducirán automáticamente desde cualquier widget que muestre películas o series. Activa arriba la opción \"Destacar contenido con desplazamiento automático\" para crear una lista de reproducción dinámica con los tráilers de todos los elementos del widget."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31575"
+msgid "When kiosk mode is enabled, View options is removed from the options menu in media windows, so views can only be changed from Skin settings."
+msgstr "Con el modo quiosco activado, Vista se elimina del menú de opciones de las ventanas multimedia, por lo que las vistas solo se pueden cambiar desde Ajustes de skin."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31587"
+msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
+msgstr "Ajuste de la opacidad de los paneles de fondo que aparecen encima de las ilustraciones. Por defecto: 75%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31591"
+msgid "Choose the show artwork the play next card shows for the next episode: posters, fanart or square. Fanart is used when the chosen art is missing."
+msgstr "Elige qué ilustración de la serie muestra la tarjeta de Reproducir siguiente para el próximo episodio: pósters, fanart o cuadrada. Si falta la ilustración elegida, se usa el fanart."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31596"
+msgid "Widget will move forward one place every 8 seconds while system is idle. Combined with the trailer autoplay option below, it moves on 4 seconds after each item's trailer finishes, so every trailer in the widget plays in turn."
+msgstr "El widget avanzará una posición cada 8 segundos mientras el sistema esté inactivo. Combinado con la opción de reproducción automática de tráilers de abajo, avanza 4 segundos después de que termine el tráiler de cada elemento, de modo que todos los tráilers del widget se reproducen por turno."
+
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31598"
+msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
+msgstr "Recuerda que \"keyart\" es un tipo de arte personalizado. Para asegurarte de que los scrapers lo obtengan local o remotamente, comprueba que \"keyart\" está incluido en tus listas de tipos de arte admitidos para películas y / o series, en Ajustes > Contenidos > Vídeos > Ilustración."
+
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31599"
+msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
+msgstr "Recuerda que \"landscape\" es un tipo de arte personalizado. Para asegurarte de que los scrapers lo obtengan local o remotamente, comprueba que \"landscape\" está incluido en tus listas de tipos de arte admitidos para películas y / o series, en Ajustes > Contenidos > Vídeos > Ilustración."
+
+#########################################################################################################
+
+#: 316XX  WINDOWS/DIALOGS    System info, player process info, counts, dialogs
+
+#########################################################################################################
+
+#/16x9/Content.xml
 msgctxt "#31600"
 msgid "Match"
 msgstr "Coincidir"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31601"
 msgid "Limit"
 msgstr "Límite"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31602"
 msgid "Sort"
 msgstr "Ordenar"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31603"
 msgid "Direction"
 msgstr "Dirección"
 
-# /16x9/Content.xml
-msgctxt "#31604"
-msgid "System"
-msgstr "Sistema"
-
-# /16x9/Content.xml
-msgctxt "#31605"
-msgid "Video codec"
-msgstr "Códec de vídeo"
-
-# /16x9/Content.xml
-msgctxt "#31606"
-msgid "Video resolution"
-msgstr "Resolución de Vídeo"
-
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31607"
 msgid "Video aspect ratio"
 msgstr "Relación de aspecto del vídeo"
 
-# /16x9/Content.xml
-msgctxt "#31608"
-msgid "Audio codec"
-msgstr "Códec de audio"
-
-# /16x9/Content.xml
-msgctxt "#31609"
-msgid "Audio channels"
-msgstr "Canales de audio"
-
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31610"
 msgid "Audio bitrate"
 msgstr "Tasa de bits de audio"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31611"
 msgid "Memory"
 msgstr "Memoria"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31612"
 msgid "CPU"
 msgstr "CPU"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31613"
 msgid "Video decoder"
 msgstr "Decodificador de vídeo"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31614"
 msgid "Pixel format"
 msgstr "Formato de Píxel"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31615"
 msgid "Screen resolution"
 msgstr "Resolución de pantalla"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31616"
 msgid "System rendering speed"
 msgstr "Velocidad de renderizado del sistema"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
+#/16x9/SettingsSystemInfo.xml
 msgctxt "#31617"
 msgid "System memory usage"
 msgstr "Uso de memoria del sistema"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
+#/16x9/SettingsSystemInfo.xml
 msgctxt "#31618"
 msgid "System CPU usage"
 msgstr "Uso de CPU del sistema"
 
-# /16x9/DialogPlayerProcessInfo.xml
+#/16x9/DialogPlayerProcessInfo.xml
 msgctxt "#31619"
 msgid "PVR"
 msgstr "PVR"
 
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31620"
-msgid "Media"
-msgstr "Contenido"
-
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31621"
-msgid "Player"
-msgstr "Reproductor"
-
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31637"
-msgid "channels in"
-msgstr "canales en"
-
-# /16x9/MyPVRChannels.xml
-msgctxt "#31634"
-msgid "Now playing channel"
-msgstr "Reproduciendo canal"
-
-# /16x9/Navigation.xml
-msgctxt "#31635"
-msgid "Global search"
-msgstr "Búsqueda global"
-
-# /16x9/Navigation.xml
-msgctxt "#31636"
-msgid "Sorry no results found!"
-msgstr "¡Lo siento, no se han encontrado resultados!"
-
-# /16x9/FileManager.xml
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/FileManager.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31622"
 msgid "items"
 msgstr "elementos"
 
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31623"
 msgid "item"
 msgstr "elemento"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31624"
-msgid "Choose preferred classification ratings..."
-msgstr "Elija el sistema de clasificación preferido..."
-
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31625"
 msgid "No items"
 msgstr "Sin elementos"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31626"
-msgid "songs"
-msgstr "canciones"
-
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31627"
-msgid "song"
-msgstr "canción"
-
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31628"
 msgid "No songs added"
 msgstr "No se han añadido canciones"
 
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31629"
 msgid "Muted"
 msgstr "Silenciado"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31630"
-msgid "On first entry"
-msgstr "En la primera entrada"
-
-# /16x9/VideoOSDBookmarks.xml
-msgctxt "#31631"
-msgid "Add"
-msgstr "Añadir"
-
-# /16x9/VideoOSDBookmarks.xml
-msgctxt "#31632"
-msgid "Clear"
-msgstr "Limpiar"
-
-# /16x9/VideoOSDBookmarks.xml
+#/16x9/VideoOSDBookmarks.xml
 msgctxt "#31633"
 msgid "Use selected as episode thumb"
 msgstr "Usar seleccionado como miniatura del episodio"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31951"
-msgid "BBFC (UK)"
-msgstr "BBFC (Reino Unido)"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31635"
+msgid "Global search"
+msgstr "Búsqueda global"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31952"
-msgid "MPAA / TV-PG (US / others)"
-msgstr "MPAA / TV-PG (EEUU / otros)"
+#/16x9/DialogSubtitles.xml
+msgctxt "#31638"
+msgid "Local subtitles available"
+msgstr "Subtítulos locales disponibles"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31953"
-msgid "ACB (Australia)"
-msgstr "ACB (Australia)"
+#/16x9/OnLoadUnload.xml
+msgctxt "#31639"
+msgid "Copacetic 3.0 has been rebuilt under the hood, so your menus, Home rows, views and skin settings start again from their defaults, and age rating flags from the UK's BBFC. Choose them again in Skin settings."
+msgstr "Copacetic 3.0 se ha reconstruido por dentro, así que tus menús, filas de Inicio, vistas y ajustes de skin vuelven a sus valores predeterminados, y los indicadores de clasificación por edad a los de la BBFC del Reino Unido. Vuelve a elegirlos en Ajustes de skin."
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31954"
-msgid "CHVRS / CBSC (Canada)"
-msgstr "CHVRS / CBSC (Canadá)"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31955"
-msgid "DJCTQ (Brazil)"
-msgstr "DJCTQ (Brasil)"
+#: 317XX  SETTINGS           Skin settings, continued
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31956"
-msgid "EIRIN (Japan)"
-msgstr "EIRIN (Japón)"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31957"
-msgid "FSK (Austria / Germany / Switzerland)"
-msgstr "FSK (Austria / Alemania / Suiza)"
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31701"
+msgid "Movement"
+msgstr "Movimiento"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31958"
-msgid "IFCO (Ireland)"
-msgstr "IFCO (Irlanda)"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31704"
+msgid "Enable global search on the home screen"
+msgstr "Activar la búsqueda global en la pantalla de inicio"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31959"
-msgid "KIJKWIJZER (Luxembourg / Netherlands)"
-msgstr "KIJKWIJZER (Luxemburgo / Holanda)"
+#/16x9/Content_Settings.xml
+#/16x9/searchsettings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31705"
+msgid "Configure global search"
+msgstr "Configurar la búsqueda global"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_search.json
+msgctxt "#31707"
+msgid "Include 'plot' field in this search"
+msgstr "Incluir el campo \"trama\" en esta búsqueda"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31708"
+msgid "Include 'tag' field in this search"
+msgstr "Incluir el campo \"etiqueta\" en esta búsqueda"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31709"
+msgid "Include 'biography' field in this search"
+msgstr "Incluir el campo \"biografía\" en esta búsqueda"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31710"
+msgid "Include 'review' field in this search"
+msgstr "Incluir el campo \"crítica\" en esta búsqueda"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31713"
+msgid "Disable video information being displayed at the start of playback"
+msgstr "Desactivar mostrar la información del vídeo al empezar la reproducción"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31715"
+msgid "Item artwork size and orientation"
+msgstr "Tamaño y orientación de los elementos de arte"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31718"
+msgid "Prefer time remaining to video duration in player seek bar"
+msgstr "Preferir tiempo restante de duración del vídeo en la barra de búsqueda"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31719"
+msgid "OSD background brightness during video playback (%)"
+msgstr "Brillo del fondo del OSD durante la reproducción de vídeo (%)"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31722"
+msgid "Info screen background artwork brightness (%)"
+msgstr "Brillo de las ilustraciones de fondo de la pantalla de información (%)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31724"
+msgid "Clock"
+msgstr "Reloj"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31726"
+msgid "Clock and date"
+msgstr "Reloj y fecha"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31727"
+msgid "Clock, date and weather"
+msgstr "Reloj, fecha y tiempo"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31728"
+msgid "Make persistent across entire home screen, including widgets"
+msgstr "Mantener en toda la pantalla de inicio, incluidos los widgets"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31729"
+msgid "Enable second background slideshow"
+msgstr "Activar una segunda presentación de fondo"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31730"
+msgid "Limit second background slideshow to..."
+msgstr "Limitar la segunda presentación de fondo a..."
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31732"
+msgid "seconds"
+msgstr "segundos"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31733"
+msgid "minutes"
+msgstr "minutos"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31735"
+msgid "First slideshow from"
+msgstr "Primera presentación desde"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31736"
+msgid "Second slideshow from"
+msgstr "Segunda presentación desde"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31737"
+msgid "Optimise for"
+msgstr "Optimizar para"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31738"
+msgid "Onscreen keyboard layout"
+msgstr "Distribución del teclado en pantalla"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31739"
+msgid "Onscreen keyboard"
+msgstr "Teclado en pantalla"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31740"
+msgid "Subtitle type"
+msgstr "Tipo de subtítulos"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31741"
+msgid "Show the card before the end"
+msgstr "Mostrar la tarjeta antes del final"
+
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31742"
+msgid "Still there?"
+msgstr "¿Sigues ahí?"
+
+#/extras/templates/controls/controls_keyboard.json
+msgctxt "#31743"
+msgid "Value"
+msgstr "Valor"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31744"
+msgid "Forced"
+msgstr "Forzados"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31745"
+msgid "Full"
+msgstr "Completos"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31746"
+msgid "Hearing impaired"
+msgstr "Para sordos"
+
+#########################################################################################################
+
+#: 318XX  SETTINGS HINTS     The text under a 317XX row (its id + 100) and other rows
+
+#########################################################################################################
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31813"
+msgid "This disables the label that appears upon video playback showing information about the video including end time, resolution and age rating."
+msgstr "Esto desactiva la etiqueta que aparece al reproducir un vídeo mostrando la información como hora de finalización, resolución y clasificación por edad."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31815"
+msgid "Choose the size of items in Grid view and the way it scrolls. 'Vertical large' shows 3 fanart or 5 poster or square items per row and 'Vertical small' shows 4 or 7; both scroll down. 'Horizontal' scrolls sideways in two rows, or three for fanart."
+msgstr "Elige el tamaño de los elementos en la vista Parrilla y cómo se desplaza. \"Vertical grande\" muestra 3 elementos fanart o 5 de póster o cuadrados por fila y \"Vertical pequeño\" muestra 4 o 7; ambos se desplazan hacia abajo. \"Horizontal\" se desplaza lateralmente en dos filas, o tres para fanart."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31819"
+msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
+msgstr "Ajusta el brillo de los vídeos cuando los controles del OSD o las pantallas de ajustes están visibles encima. Por defecto: 25%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31822"
+msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 50%"
+msgstr "Elige el brillo de las ilustraciones de fondo que se muestran al abrir la información de un elemento de la lista. Por defecto: 50%"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31829"
+msgid "Large"
+msgstr "Grande"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31830"
+msgid "Small"
+msgstr "Pequeño"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31837"
+msgid "Remote shows the compact onscreen keyboard and focuses it when search opens. Keyboard hides it and focuses the text field for direct typing."
+msgstr "Control remoto muestra el teclado compacto en pantalla y lo enfoca al abrir la búsqueda. Teclado lo oculta y enfoca el campo de texto para escribir directamente."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31838"
+msgid "Reseed all keys from a Kodi keyboard layout."
+msgstr "Restablece todas las teclas a partir de una distribución de teclado de Kodi."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31839"
+msgid "Configure the compact search keyboard's keys and layout."
+msgstr "Configura las teclas y la distribución del teclado de búsqueda compacto."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31840"
+msgid "Which of that language's subtitles the Subtitles button turns on. Forced shows only signs and foreign dialogue. When the file has no full subtitles it uses hearing impaired ones, and the other way round."
+msgstr "Qué subtítulos de ese idioma activa el botón Subtítulos. Forzados muestra solo carteles y diálogos en otro idioma. Si el archivo no tiene subtítulos completos, usa los subtítulos para sordos, y viceversa."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31847"
+msgid "Choose the view layout, artwork and details for each kind of content. View options is also in the options menu when browsing your media."
+msgstr "Elige la disposición de la vista, las ilustraciones y los detalles para cada tipo de contenido. Vista también está disponible en el menú de opciones al navegar por tu contenido multimedia."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31848"
+msgid "Automatically queue the next episode during playback."
+msgstr "Pone automáticamente en cola el siguiente episodio durante la reproducción."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31849"
+msgid "With languages set, the player's Subtitles button steps through their subtitles in this order, then off. With none, it steps through every subtitle, then off."
+msgstr "Con idiomas definidos, el botón Subtítulos del reproductor recorre sus subtítulos en este orden y después los desactiva. Sin ninguno, recorre todos los subtítulos y después los desactiva."
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31850"
+msgid "Select a search to configure."
+msgstr "Selecciona una búsqueda para configurarla."
+
+#########################################################################################################
+
+#: 319XX  LOGIN, AGE RATINGS The login screen, rating systems and what each rating means
+
+#########################################################################################################
+
+#/16x9/LoginScreen.xml
 msgctxt "#31900"
 msgid "Who's watching?"
 msgstr "¿Quién lo está viendo?"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31901"
-msgid "Good evening"
-msgstr "Buenas noches"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31915"
+msgid "restricted to 18 years and over"
+msgstr "restringido a mayores de 18 años"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31902"
-msgid "Good afternoon"
-msgstr "Buenas tardes"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31916"
+msgid "recommended for mature audiences"
+msgstr "recomendado para público adulto"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31903"
-msgid "Good morning"
-msgstr "Buenos días"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31917"
+msgid "not suitable for people under 15"
+msgstr "no apto para menores de 15 años"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31904"
-msgid "Happy New Year"
-msgstr "Feliz Año Nuevo"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31918"
+msgid "parental guidance recommended"
+msgstr "se recomienda supervisión parental"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31905"
-msgid "Happy National Popcorn Day"
-msgstr "Feliz día nacional de las palomitas"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31919"
+msgid "general"
+msgstr "general"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31906"
-msgid "Happy Global Movie Day"
-msgstr "Feliz día internacional del cine"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31920"
+msgid "exempt from classification"
+msgstr "exento de clasificación"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31907"
-msgid "Happy Baftas Day"
-msgstr "Feliz día de los Baftas"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31921"
+msgid "suitable for all"
+msgstr "apto para todos los públicos"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31908"
-msgid "Happy International Women's Day"
-msgstr "Feliz día internacional de la mujer"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31922"
+msgid "parental guidance"
+msgstr "supervisión parental"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31909"
-msgid "Happy Razzies Day"
-msgstr "Feliz día de los Razzies"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31923"
+msgid "suitable for 12 years and over"
+msgstr "apto para mayores de 12 años"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31910"
-msgid "Happy Oscars Day"
-msgstr "Feliz día de los Óscar"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31924"
+msgid "suitable for 15 years and over"
+msgstr "apto para mayores de 15 años"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31911"
-msgid "Happy Xmas"
-msgstr "Feliz Navidad"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31925"
+msgid "suitable only for adults"
+msgstr "apto solo para adultos"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31912"
-msgid "Ramadan Mubarak"
-msgstr "Ramadan Mubarak"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31926"
+msgid "suitable for people 18 years of age or older"
+msgstr "apto para personas de 18 años o más"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31913"
-msgid "Eid Mubarak"
-msgstr "Eid Mubarak"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31927"
+msgid "suitable for people 14 years of age or older"
+msgstr "apto para personas de 14 años o más"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31914"
-msgid "Happy Earth Day"
-msgstr "Feliz día de la Tierra"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31928"
+msgid "parental guidance advised"
+msgstr "se aconseja supervisión parental"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31524"
-#~ msgid "Adjust the amount of contrast required between the background and the flag colour. Raising the bottom threshold means only lighter colours will be accepted on dark backgrounds. Lowering the top threshold means only darker colours can be used on light backgrounds. Avoids dark flags on dark backgrounds or light flags on light backgrounds. Default range: 65 - 460."
-#~ msgstr "Ajuste la cantidad de contraste necesaria entre el fondo y el color del indicador. Aumentar el umbral inferior significa que sólo se aceptarán colores más claros sobre fondos oscuros. Bajar el umbral superior significa que sólo se aceptarán colores más oscuros sobre fondos claros. Evita los indicadores oscuros sobre fondos oscuros o los indicadores claros sobre fondos claros. Rango predeterminado: 65 - 460."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31929"
+msgid "suitable for viewing by all ages"
+msgstr "apto para todas las edades"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31427"
-#~ msgid "Background slideshow speed (seconds)"
-#~ msgstr "Velocidad de presentación del fondo (segundos)"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31930"
+msgid "adults"
+msgstr "adultos"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31496"
-#~ msgid "Enable view for favourites browser"
-#~ msgstr "Activar vista para navegador de favoritos"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31931"
+msgid "over 14 years"
+msgstr "mayores de 14 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31469"
-#~ msgid "Play trailers for tv shows in video library"
-#~ msgstr "Reproducir tráilers de series de televisión en la biblioteca de vídeos"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31932"
+msgid "children over 8 years"
+msgstr "niños mayores de 8 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31487"
-#~ msgid "Background panel opacity (%)"
-#~ msgstr "Opacidad del panel de fondo (%)"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31933"
+msgid "children"
+msgstr "niños"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31420"
-#~ msgid "Background service"
-#~ msgstr "Servicio en segundo plano"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31934"
+msgid "not recommended for ages under 18"
+msgstr "no recomendado para menores de 18 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31526"
-#~ msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path or playlist."
-#~ msgstr "Elige si deseas incluir en el pase de diapositivas de fondo sólo fanarts de las secciones seleccionadas de tu biblioteca, o selecciona una ruta o lista de reproducción personalizada."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31935"
+msgid "not recommended for ages under 16"
+msgstr "no recomendado para menores de 16 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31428"
-#~ msgid "Prefer keyart for poster views"
-#~ msgstr "Preferir keyart para las vistas de póster"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31936"
+msgid "not recommended for ages under 14"
+msgstr "no recomendado para menores de 14 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31528"
-#~ msgid "Keyart is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' at the top of this menu, or by navigating to Settings > Media > Videos > Artwork."
-#~ msgstr "Keyart es un tipo de arte personalizado. Para asegurarte de que es obtenido local o remotamente por los scrapers, asegúrate de que 'keyart' está incluido en tu lista blanca de tipos de arte para películas y/o programas de televisión. Para ello, selecciona \"Configuración recomendada de Kodi\" en la parte superior de este menú, o ve a Configuración > Media > Vídeos > Imágenes."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31937"
+msgid "not recommended for ages under 12"
+msgstr "no recomendado para menores de 12 años"
 
-# Home
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31429"
-#~ msgid "Enable home screen widgets"
-#~ msgstr "Activar widgets de la pantalla de inicio"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31938"
+msgid "not recommended for ages under 10"
+msgstr "no recomendado para menores de 10 años"
 
-# /16x9/Variables_Labels_Media.xml
-#~ msgctxt "#31476"
-#~ msgid "Enable clearlogos for home screen widgets"
-#~ msgstr "Activar clearlogos para los widgets de la pantalla de inicio"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31939"
+msgid "general audiences"
+msgstr "público general"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31440"
-#~ msgid "Set brightness of background artwork (%)"
-#~ msgstr "Ajustar el brillo de la ilustración en segundo plano (%)"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31940"
+msgid "for persons aged 18 and above only"
+msgstr "solo para mayores de 18 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31444"
-#~ msgid "Hide clock"
-#~ msgstr "Ocultar reloj"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31941"
+msgid "for persons aged 15 and above only"
+msgstr "solo para mayores de 15 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31545"
-#~ msgid "Click on a widget to expand it, use the arrows to reposition it, or select the cross to remove it. Empty widgets can be reset to skin defaults by clicking the reset button."
-#~ msgstr "Haz clic en un widget para ampliarlo, utiliza las flechas para cambiarlo de posición o selecciona la cruz para eliminarlo. Los widgets vacíos pueden restaurarse a los valores predeterminados haciendo clic en el botón de restaurar."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31942"
+msgid "parental guidance requested for young people under 12 years"
+msgstr "se pide supervisión parental para menores de 12 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31477"
-#~ msgid "Prefer thumbnails for episodes instead of show fanart"
-#~ msgstr "Prefiero miniaturas de episodios en lugar de fanart del programa"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31943"
+msgid "adults only"
+msgstr "solo adultos"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31482"
-#~ msgid "Small"
-#~ msgstr "Pequeño"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31944"
+msgid "suitable for 16 years and over"
+msgstr "apto para mayores de 16 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31483"
-#~ msgid "Large"
-#~ msgstr "Amplio"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31945"
+msgid "suitable for those above 12"
+msgstr "apto para los mayores de 12"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31467"
-#~ msgid "Play trailers for home widget movies and tv shows"
-#~ msgstr "Reproducir tráilers de películas y series de televisión con el widget de inicio"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31946"
+msgid "no children younger than 6 years"
+msgstr "prohibido a niños menores de 6 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31567"
-#~ msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Trailers cannot be played back from episodes currently."
-#~ msgstr "Los tráilers se reproducirán automáticamente desde cualquier widget que muestre películas o series de televisión. Actualmente no se pueden reproducir tráilers de episodios."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31947"
+msgid "no age restriction"
+msgstr "sin restricción de edad"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31468"
-#~ msgid "Play trailers for movies in video library"
-#~ msgstr "Reproducir tráilers de películas en la biblioteca de vídeos"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31948"
+msgid "not allowed for children younger than 18 years"
+msgstr "prohibido a menores de 18 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31568"
-#~ msgid "Trailer autoplay can be quickly toggled on/off from the options menu within the video library."
-#~ msgstr "La reproducción automática del tráiler puede activarse y desactivarse rápidamente desde el menú de opciones de la biblioteca de vídeos."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31949"
+msgid "not allowed for children younger than 16 years"
+msgstr "prohibido a menores de 16 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31471"
-#~ msgid "Enable fanart display for Grid view in pictures window"
-#~ msgstr "Activar la visualización de fanart para la vista de cuadrícula en la ventana de imágenes"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31950"
+msgid "not recommended for children younger than 14 years"
+msgstr "no recomendado para niños menores de 14 años"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31701"
-#~ msgid "BBFC (UK)"
-#~ msgstr "BBFC (UK)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31951"
+msgid "BBFC (UK)"
+msgstr "BBFC (Reino Unido)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31702"
-#~ msgid "MPAA / TV-PG (US / others)"
-#~ msgstr "MPAA / TV-PG (EE.UU. / otros)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31952"
+msgid "MPAA / TV-PG (US / others)"
+msgstr "MPAA / TV-PG (EEUU / otros)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31703"
-#~ msgid "ACB (Australia)"
-#~ msgstr "ACB (Australia)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31953"
+msgid "ACB (Australia)"
+msgstr "ACB (Australia)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31704"
-#~ msgid "CHVRS / CBSC (Canada)"
-#~ msgstr "CHVRS / CBSC (Canadá)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31954"
+msgid "CHVRS / CBSC (Canada)"
+msgstr "CHVRS / CBSC (Canadá)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31705"
-#~ msgid "DJCTQ (Brazil)"
-#~ msgstr "DJCTQ (Brasil)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31955"
+msgid "DJCTQ (Brazil)"
+msgstr "DJCTQ (Brasil)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31706"
-#~ msgid "EIRIN (Japan)"
-#~ msgstr "EIRIN (Japón)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31956"
+msgid "EIRIN (Japan)"
+msgstr "EIRIN (Japón)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31707"
-#~ msgid "FSK (Austria / Germany / Switzerland)"
-#~ msgstr "FSK (Austria / Alemania / Suiza)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31957"
+msgid "FSK (Austria / Germany / Switzerland)"
+msgstr "FSK (Austria / Alemania / Suiza)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31708"
-#~ msgid "IFCO (Ireland)"
-#~ msgstr "IFCO (Irlanda)"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31959"
+msgid "KIJKWIJZER (Luxembourg / Netherlands)"
+msgstr "KIJKWIJZER (Luxemburgo / Holanda)"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-#~ msgctxt "#31709"
-#~ msgid "KIJKWIJZER (Luxembourg / Netherlands)"
-#~ msgstr "KIJKWIJZER (Luxemburgo / Países Bajos)"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31960"
+msgid "not recommended for children younger than 12 years"
+msgstr "no recomendado para niños menores de 12 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31449"
-#~ msgid "Dim artwork for watched items"
-#~ msgstr "Atenuar las ilustraciones de los elementos visualizados"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31961"
+msgid "not recommended for children younger than 9 years"
+msgstr "no recomendado para niños menores de 9 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31450"
-#~ msgid "Checkmarks for watched items"
-#~ msgstr "Marcas de verificación de los elementos visualizados"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31962"
+msgid "not recommended for children younger than 6 years"
+msgstr "no recomendado para niños menores de 6 años"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31441"
-#~ msgid "Add movement"
-#~ msgstr "Añadir movimiento"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31963"
+msgid "suitable for all ages"
+msgstr "apto para todas las edades"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31500"
-#~ msgid "Configure your Copacetic theme, menus and the background art service."
-#~ msgstr "Configura tu tema Copacetic, los menús y el servicio de arte de fondo."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31964"
+msgid "mature audience only"
+msgstr "solo público adulto"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31525"
-#~ msgid "Fanarts are fetched from your library and displayed in a slideshow by Copacetic as a background service. The service only runs when the slideshow is visible. Disable to improve performance."
-#~ msgstr "Copacetic obtiene los Fanarts de tu biblioteca y los muestra en un pase de diapositivas en segundo plano. El servicio sólo se ejecuta cuando el pase de diapositivas está visible. Desactívalo para mejorar el rendimiento."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31965"
+msgid "parents strongly cautioned"
+msgstr "se advierte seriamente a los padres"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31526"
-#~ msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow."
-#~ msgstr "Elige incluir sólo fanarts de secciones elegidas de tu biblioteca en el pase de diapositivas en segundo plano."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31966"
+msgid "parental guidance suggested"
+msgstr "se sugiere supervisión parental"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31535"
-#~ msgid "Choose from one of the slideshows run by Copacetic as a background service, or select your own custom path/playlist."
-#~ msgstr "Elija una de las presentaciones de diapositivas ejecutadas por Copacetic como servicio en segundo plano, o seleccione su propia ruta/lista de reproducción personalizada."
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31967"
+msgid "directed to older children"
+msgstr "dirigido a niños mayores"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31487"
-#~ msgid "Background panel opacity"
-#~ msgstr "Opacidad del panel de fondo"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31968"
+msgid "all children"
+msgstr "todos los niños"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31412"
-#~ msgid "Recommended Kodi settings"
-#~ msgstr "Ajustes recomendados de Kodi"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31969"
+msgid "adults only, no one 17 and under admitted"
+msgstr "solo adultos, prohibida la entrada a menores de 18"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31425"
-#~ msgid "Enable background slideshows"
-#~ msgstr "Activar pases de diapositivas en segundo plano"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31970"
+msgid "general audiences, all ages admitted"
+msgstr "público general, se admiten todas las edades"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31433"
-#~ msgid "Override home menu backgrounds"
-#~ msgstr "Anular los fondos del menú de inicio"
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31533"
-#~ msgid "Set a global override for all default home menu shortcut slideshows or any backgrounds you configured for individual shortcuts in 'Home menu' settings under General > Menus. Choose from the preselected or custom global overrides below."
-#~ msgstr "Establezca una modificación global para todas las presentaciones de acceso directo predeterminadas del menú de inicio o para cualquier en segundo plano que haya configurado para accesos directos individuales en los ajustes del \"Menú de inicio\" en General > Menús. Elige entre las siguientes opciones globales preseleccionadas o personalizadas."
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31534"
-#~ msgid "Make sure to enable background slideshows in General > Background Service for more slideshow options to choose from, or select your own custom path/playlist below."
-#~ msgstr "Asegúrate de activar las proyecciones de diapositivas en segundo plano en General > Servicio en segundo plano para tener más opciones de proyección de diapositivas entre las que elegir, o selecciona tu propia ruta/lista de reproducción personalizada a continuación."
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31541"
-#~ msgid "Adds a subtle Ken Burns effect pan and zoom to the background artwork slideshow."
-#~ msgstr "Añadir un sutil efecto panorámico de Ken Burns y zoom a la presentación de diapositivas de ilustraciones en segundo plano."
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31482"
-#~ msgid "Large"
-#~ msgstr "Amplio"
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31483"
-#~ msgid "Small"
-#~ msgstr "Pequeño"
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31426"
-#~ msgid "Limit artwork to..."
-#~ msgstr "Limitar las obras de arte a..."
-
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31427"
-#~ msgid "Slideshow speed (seconds)"
-#~ msgstr "Velocidad del pase de diapositivas (segundos)"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31971"
+msgid "restricted"
+msgstr "restringido"

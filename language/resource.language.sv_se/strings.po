@@ -23,1869 +23,1755 @@ msgctxt "Addon Description"
 msgid "Clear away the clutter with a minimal skin designed to bring maximum impact to the artwork that you curate for your favourite movies, shows and music. Copacetic is a labour of love more than five years in the making. I hope you enjoy it."
 msgstr "Rensa bort röran med ett minimalt skal som är utformat för att ge maximal effekt åt de omslag som du skapar för dina favoritfilmer, tv-serier och musik. Copacetic är ett arbete av kärlek som har pågått i mer än fem år. Jag hoppas att du kommer att tycka om det."
 
-# ########################################################################################################
-# ########################################################################################################
-# ########################################################################################################
-# Common
-msgctxt "#31000"
-msgid "List"
-msgstr "Lista"
+#########################################################################################################
 
-# Common
+#: Contents
+
+#: 310XX  VIEWS              Layouts, art types and the view options
+#: 311XX  MEDIA              Details shown on items: units, resolutions, languages
+#: 312XX  WIDGETS            Home rows and the info screens' rails
+#: 313XX  OSD                Player controls and labels
+#: 314XX  SETTINGS           Skin settings: categories, headings and rows
+#: 315XX  SETTINGS HINTS     The text under a 314XX row (its id + 100)
+#: 316XX  WINDOWS/DIALOGS    System info, player process info, counts, dialogs
+#: 317XX  SETTINGS           Skin settings, continued
+#: 318XX  SETTINGS HINTS     The text under a 317XX row (its id + 100) and other rows
+#: 319XX  LOGIN, AGE RATINGS The login screen, rating systems and what each rating means
+
+#########################################################################################################
+
+#: 310XX  VIEWS              Layouts, art types and the view options
+
+#########################################################################################################
+
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31001"
 msgid "Billboard"
 msgstr "Affischtavla"
 
-# Common
-#, fuzzy
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31002"
 msgid "Showcase"
 msgstr "Visningsfönster"
 
-# Common
-#, fuzzy
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31003"
 msgid "Strip"
 msgstr "Band"
 
-# Common
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_widgets.json
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31004"
 msgid "Grid"
 msgstr "Rutnät"
 
-# Common
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
 msgctxt "#31005"
 msgid "Layout"
 msgstr "Layout"
 
-# Common
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_copacetic1.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31006"
 msgid "Posters"
 msgstr "Poster"
 
-# Common
-msgctxt "#31007"
-msgid "Fanart"
-msgstr "Fanart"
-
-# Common
+#/extras/templates/configs/configs_content_types.json
+#/extras/templates/configs/configs_copacetic1.json
+#/extras/templates/configs/configs_widgets.json
 msgctxt "#31008"
 msgid "Square"
 msgstr "Fyrkant"
 
-# Common
-#, fuzzy
-msgctxt "#31031"
-msgid "Spotlight"
-msgstr "Strålkastare"
-
-# Common
-msgctxt "#31032"
-msgid "Simple"
-msgstr "Enkel"
-
-# Common
-msgctxt "#31033"
-msgid "Detailed"
-msgstr "Detaljer"
-
-# /16x9/Templates_Dialogs.xml, /16x9/Notifications.xml
+#/16x9/Notifications.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31009"
 msgid "Like song"
 msgstr "Gilla låt"
 
-# /16x9/Templates_Dialogs.xml, /16x9/Notifications.xml
+#/16x9/Notifications.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31010"
 msgid "Unlike song"
 msgstr "Gilla inte låt"
 
-# /16x9/Templates_Dialogs.xml, /16x9/Content_Infoscreens.xml
-msgctxt "#31011"
-msgid "Create radio station"
-msgstr "Skapa radiostation"
-
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content_Viewtype_Options.xml
 msgctxt "#31012"
 msgid "Sort"
 msgstr "Sortera"
 
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content.xml
+#/16x9/Content_Viewtype_Options.xml
+#/extras/templates/controls/controls_widgets.json
 msgctxt "#31013"
 msgid "Order"
 msgstr "Sortera"
 
-# /16x9/Content_Viewtype_Options.xml
+#/16x9/Content_Viewtype_Options.xml
 msgctxt "#31014"
 msgid "Include"
 msgstr "Inkludera"
 
-# /16x9/Content_Viewtype_Options.xml
-msgctxt "#31015"
-msgid "Trailers"
-msgstr "Trailers"
-
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31016"
-msgid "Details"
-msgstr "Detaljer"
-
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31017"
-msgid "Title"
-msgstr "Titel"
-
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31018"
 msgid "Title and Info"
 msgstr "Titel och information"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31019"
 msgid "Title and Plot"
 msgstr "Titel och handling"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31020"
 msgid "Title and Biography"
 msgstr "Titel och biografi"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31021"
 msgid "Title and Review"
 msgstr "Titel och recension"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31022"
 msgid "Title and Description"
 msgstr "Titel och beskrivning"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31023"
 msgid "Clearlogos"
 msgstr "Clearlogos"
 
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31024"
 msgid "Flags"
 msgstr "Flaggor"
 
-# /16x9/Content_Viewtype_Options_XX.xml
-msgctxt "#31025"
-msgid "Studio"
-msgstr "Studio"
-
-# /16x9/Content_Viewtype_Options_XX.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31026"
 msgid "Age rating"
 msgstr "Åldersklassificering"
 
-# /16x9/Content_Viewtype_Options_List.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31027"
 msgid "Thumbnails"
 msgstr "Miniatyrbilder"
 
-# /16x9/Content_Viewtype_Options_Showcase.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31028"
 msgid "Side"
 msgstr "Sida"
 
-# /16x9/Content_Viewtype_Options_Showcase.xml
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31029"
 msgid "Overlay"
 msgstr "Överlägg"
 
-# /16x9/Content_Viewtype_Options_Grid.xml
-#, fuzzy
+#/extras/templates/configs/configs_content_types.json
 msgctxt "#31030"
 msgid "Breadcrumb"
 msgstr "Brödsmulor"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Variables_Labels_Media.xml
+#/extras/templates/configs/configs_widgets.json
+msgctxt "#31031"
+msgid "Spotlight"
+msgstr "Strålkastare"
+
+#/extras/templates/mappings/mappings_content_types.json
+msgctxt "#31034"
+msgid "Folders"
+msgstr "Mappar"
+
+#########################################################################################################
+
+#: 311XX  MEDIA              Details shown on items: units, resolutions, languages
+
+#########################################################################################################
+
+#/16x9/Templates_Dialogs.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31100"
 msgid "Ends"
 msgstr "Slutar"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31101"
-msgid "Rating"
-msgstr "Betyg"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31102"
 msgid "Credit"
 msgstr "Tack till"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31103"
 msgid "for"
 msgstr "för"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31104"
 msgid "including"
 msgstr "inkluderar"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31105"
 msgid "8K"
 msgstr "8K"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31106"
 msgid "4K"
 msgstr "4K"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31107"
-msgid "Dolby Vision"
-msgstr "Dolby Vision"
-
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31108"
-msgid "HDR"
-msgstr "HDR"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31109"
 msgid "Ultra HD"
 msgstr "Ultra HD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31110"
 msgid "Full HD"
 msgstr "Full HD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31111"
 msgid "HD"
 msgstr "HD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31112"
 msgid "SD"
 msgstr "SD"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31113"
 msgid "HLG"
 msgstr "HLG"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
+#/extras/templates/variables/variables_infoscreen.json
 msgctxt "#31114"
 msgid "mins"
 msgstr "min"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31115"
 msgid "pics"
 msgstr "bilder"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31116"
 msgid "pic"
 msgstr "bild"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31117"
-msgid "channels"
-msgstr "kanaler"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31119"
+msgid "English"
+msgstr "Engelska"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31118"
-msgid "channel"
-msgstr "kanal"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31120"
+msgid "French"
+msgstr "Franska"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31200"
-msgid "Continue watching"
-msgstr "Fortsätt titta"
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31121"
+msgid "German"
+msgstr "Tyska"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31122"
+msgid "Spanish"
+msgstr "Spanska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31123"
+msgid "Italian"
+msgstr "Italienska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31124"
+msgid "Japanese"
+msgstr "Japanska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31125"
+msgid "Korean"
+msgstr "Koreanska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31126"
+msgid "Chinese"
+msgstr "Kinesiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31127"
+msgid "Dutch"
+msgstr "Nederländska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31128"
+msgid "Portuguese"
+msgstr "Portugisiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31129"
+msgid "Russian"
+msgstr "Ryska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31130"
+msgid "Swedish"
+msgstr "Svenska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31131"
+msgid "Norwegian"
+msgstr "Norska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31132"
+msgid "Danish"
+msgstr "Danska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31133"
+msgid "Finnish"
+msgstr "Finska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31134"
+msgid "Polish"
+msgstr "Polska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31135"
+msgid "Czech"
+msgstr "Tjeckiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31136"
+msgid "Hungarian"
+msgstr "Ungerska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31137"
+msgid "Greek"
+msgstr "Grekiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31138"
+msgid "Turkish"
+msgstr "Turkiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31139"
+msgid "Hebrew"
+msgstr "Hebreiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31140"
+msgid "Arabic"
+msgstr "Arabiska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31141"
+msgid "Hindi"
+msgstr "Hindi"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31142"
+msgid "Thai"
+msgstr "Thailändska"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31143"
+msgid "Ukrainian"
+msgstr "Ukrainska"
+
+#########################################################################################################
+
+#: 312XX  WIDGETS            Home rows and the info screens' rails
+
+#########################################################################################################
+
+#/extras/templates/mappings/mappings_infoscreen.json
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31201"
 msgid "Next up"
 msgstr "Next up"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31202"
 msgid "Latest movies"
 msgstr "Senaste filmerna"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31203"
 msgid "Latest TV shows"
 msgstr "Senaste TV-serierna"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31204"
 msgid "Random movies"
 msgstr "Slumpvis utvalda filmer"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31205"
 msgid "Random TV shows"
 msgstr "Slumpmässiga TV-serier"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31206"
 msgid "Latest albums"
 msgstr "Senaste albumen"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31207"
-msgid "Recently played albums"
-msgstr "Nyligen spelade album"
-
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31208"
 msgid "Random albums"
 msgstr "Slumpvis utvalda album"
 
-# /16x9/Components_Settings.xml
-# /16x9/Templates_Widgets.xml
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31209"
 msgid "Liked songs"
 msgstr "Gillade låtar"
 
-# /16x9/Components_Settings.xml, 16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31210"
-msgid "Custom"
-msgstr "Anpassad"
-
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31211"
 msgid "More"
 msgstr "Mer"
 
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31212"
 msgid "Most played"
 msgstr "Mest spelade"
 
-# /16x9/Templates_Widgets.xml
-msgctxt "#31213"
-msgid "Similar"
-msgstr "Liknande"
-
-# /16x9/Templates_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31214"
 msgid "Similar artists"
 msgstr "Liknande artister"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31215"
 msgid "Similar songs"
 msgstr "Liknande låtar"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31216"
 msgid "More from Season"
 msgstr "Mer från säsong"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31217"
 msgid "Episodes from Season"
 msgstr "Avsnitt från säsong"
 
-# /16x9/Variables_Labels_Widgets.xml
-msgctxt "#31218"
-msgid "More"
-msgstr "Mer"
-
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31219"
 msgid "More from"
 msgstr "Mer från"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31220"
 msgid "More soundtracks"
 msgstr "Fler ledmotiv"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31221"
 msgid "Similar albums"
 msgstr "Liknande album"
 
-# /16x9/Variables_Labels_Widgets.xml
+#/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31222"
 msgid "Featuring"
 msgstr "Med"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Components_OSD.xml
+#########################################################################################################
+
+#: 313XX  OSD                Player controls and labels
+
+#########################################################################################################
+
+#/16x9/Components_OSD.xml
 msgctxt "#31300"
 msgid "Rated"
 msgstr "Betygsatt"
 
-# /16x9/Content_OSD.xml
-# /16x9/Notifications.xml
+#/16x9/Content_OSD.xml
+#/16x9/Notifications.xml
 msgctxt "#31301"
 msgid "Stop"
 msgstr "Stoppa"
 
-# /16x9/Content_OSD.xml
+#/16x9/Content_OSD.xml
 msgctxt "#31302"
 msgid "Rewind"
 msgstr "Spolar bakåt"
 
-# /16x9/Content_OSD.xml
+#/16x9/Content_OSD.xml
 msgctxt "#31303"
 msgid "Forward"
 msgstr "Framåt"
 
-# /16x9/Content_OSD.xml
-msgctxt "#31304"
-msgid "Rating"
-msgstr "Betyg"
-
-# /16x9/Content_OSD.xml
-msgctxt "#31305"
-msgid "Playlist"
-msgstr "Spellista"
-
-# /16x9/Notifications.xml
+#/16x9/Notifications.xml
 msgctxt "#31306"
 msgid "Fullscreen"
 msgstr "Helskärm"
 
-# /16x9/Templates_MyPVR.xml
-msgctxt "#31307"
-msgid "Go to"
-msgstr "Gå till"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31308"
 msgid "Timeshift"
 msgstr "Tidsförskjutning"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31309"
 msgid "Jump to"
 msgstr "Hoppa till"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content_Settings.xml
-msgctxt "#31400"
-msgid "General"
-msgstr "Allmänt"
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31310"
+msgid "No preferred"
+msgstr "Inga föredragna"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31500"
-msgid "Configure your Copacetic theme, menus and background artwork service."
-msgstr "Konfigurera ditt Copacetic-tema, dina menyer och dina bakgrundsbilder."
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-msgctxt "#31416"
-msgid "Menus"
-msgstr "Menyer"
+#: 314XX  SETTINGS           Skin settings: categories, headings and rows
 
-# /16x9/Content_Settings.xml
-msgctxt "#31516"
-msgid "Choose the shortcuts you wish to add to your home and shutdown menus"
-msgstr "Välj de genvägar som du vill lägga till i start- och avstängningsmenyerna"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31432"
-msgid "Background"
-msgstr "Bakgrund"
-
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31532"
-msgid "Customise background slideshows, brightness and panel opacity"
-msgstr "Anpassa bakgrundsbildspel, ljusstyrka och panelopacitet"
-
-# /16x9/Content_Settings.xml
-# /16x9/Content.xml
-msgctxt "#31401"
-msgid "Home"
-msgstr "Hem"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31501"
-msgid "Get your home screen looking just the way you want it."
-msgstr "Få din hemskärm att se ut precis som du vill ha den."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31402"
 msgid "Widgets"
 msgstr "Widgetar"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31502"
-msgid "Build out your home screen with up to nine fully customisable widgets."
-msgstr "Bygg ut din hemskärm med upp till nio helt anpassningsbara widgetar."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31403"
 msgid "Views"
 msgstr "Vyer"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31503"
-msgid "Choose which views to enable for different parts of Kodi. Views can be customised for each individual content type from the options menu when browsing your media."
-msgstr "Välj vilka vyer som ska aktiveras för olika delar av Kodi. Vyer kan anpassas för varje enskild innehållstyp från alternativmenyn när du bläddrar bland dina medier."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31404"
 msgid "Customisations"
 msgstr "Anpassningar"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31504"
-msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
-msgstr "Gör Copacetic till din egen med finjusteringar som ändrar funktionaliteten i skalet."
-
-# /16x9/Content_Settings.xml
+#/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31405"
 msgid "Extras"
 msgstr "Extra"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31505"
-msgid "Configure exclusive Copacetic features including embedded lists, the music player widget, in-view multiart slideshows and automatic trailer playback."
-msgstr "Konfigurera exklusiva Copacetic-funktioner som inbäddade listor, widgeten för musikspelare, bildspel med flera bilder och automatisk uppspelning av trailers."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31406"
-msgid "Experiments"
-msgstr "Experiment"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31506"
-msgid "New features being tested or those requested by users that don't necessarily meet the desisgn ethos of the rest of Copacetic. It's recommended to leave these off for optimal user experience."
-msgstr "Nya funktioner som testas eller som efterfrågas av användare som inte nödvändigtvis uppfyller designprinciperna för resten av Copacetic. Vi rekommenderar att du inaktiverar dessa för att få en optimal användarupplevelse."
-
-# General
-# /16x9/Content.xml
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31407"
 msgid "Night"
 msgstr "Natt"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31507"
-msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
-msgstr "Välj temat \"Natt\" eller \"Ljus\". Växla mellan teman direkt via avstängningsmenyn."
-
-# /16x9/Content.xml
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31408"
 msgid "Light"
 msgstr "Ljus"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31409"
 msgid "Accent colour"
 msgstr "Accentfärg"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31509"
-msgid "Personalise Copacetic with your own accent colour. Where info is displayed on top of this colour, such as the episodes count icon in Grid view, Copacetic will automatically select between white and black text to maximise contrast."
-msgstr "Anpassa Copacetic med din egen accentfärg. När information visas ovanpå den här färgen, t.ex. ikonen för antal avsnitt i rutnätsvyn, väljer Copacetic automatiskt mellan vit och svart text för att maximera kontrasten."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31410"
 msgid "Choose accent colour"
 msgstr "Välj accentfärg"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
 msgctxt "#31411"
 msgid "Reset accent colour"
 msgstr "Återställ accentfärgen"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31720"
-msgid "Speed up animations and window transitions [BETA]"
-msgstr "Snabbare animationer och fönsterövergångar [BETA]"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31820"
-msgid "Reduces the default animation times for transitioning between windows and visibility fades. Removes delays on certain animations and disabled others entirely."
-msgstr "Minskar standardanimeringstiderna för övergång mellan fönster och synlighetstoningar. Tar bort fördröjningar på vissa animationer och inaktiverar andra helt."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31721"
-msgid "Disable all viewtype scroll animations [BETA]"
-msgstr "Inaktivera alla rullanimationer för vytyper [BETA]"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31821"
-msgid "Further speeds up browsing by setting the scrolltime for views to 0, removing the transitionary animations when navigating between listitems."
-msgstr "Snabbar upp bläddringen ytterligare genom att ställa in rullningstiden för vyer till 0, vilket tar bort övergångsanimationerna när du navigerar mellan listobjekt."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31412"
-msgid "Recommended Kodi settings for Copacetic"
-msgstr "Rekommenderade Kodi-inställningar för Copacetic"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31512"
-msgid "Highlights the Kodi settings recommended to change for optimal Copacetic user experience. Toggle each proposed change on/off to your liking, then accept the changes you wish to keep."
-msgstr "Markerar de Kodi-inställningar som rekommenderas att ändra för optimal användarupplevelse i Copacetic. Växla varje föreslagen ändring på/av efter eget tycke och acceptera sedan de ändringar du vill behålla."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31413"
-msgid "Copacetic recommends changing the following Kodi settings for optimal user experience. Disable settings if you wish to keep their current value. Faded settings are disabled and show the current value."
-msgstr "Copacetic rekommenderar att du ändrar följande Kodi-inställningar för optimal användarupplevelse. Inaktivera inställningar om du vill behålla deras nuvarande värde. Uttonade inställningar är inaktiverade och visar det aktuella värdet."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31414"
-msgid "These will not be changed."
-msgstr "Dessa kommer inte att ändras."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31421"
-msgid "Enable clearlogo cropper"
-msgstr "Aktivera clearlogo-beskärare"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31521"
-msgid "Clearlogos cached in Kodi's texture library will be cropped as they are required. Cropped versions are saved to a separate cache. Once a cropped clearlogo is cached, performance impact should be minimal. No changes are made to the original artwork. This process is run by Copacetic as a background service. Disable to improve performance."
-msgstr "Clearlogos som sparats i Kodis texturbibliotek beskärs när de behövs. Beskurna versioner sparas i en separat cache. När en beskuren clearlogo har cachelagrats bör prestandapåverkan vara minimal. Inga ändringar görs i det ursprungliga konstverket. Denna process körs av Copacetic som en bakgrundstjänst. Inaktivera för att förbättra prestandan."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31422"
-msgid "Clear cache"
-msgstr "Rensa cache"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31522"
-msgid "This will delete the cropped clearlogo cache. To prevent cropped clearlogos from being cached, make sure to disable the clearlogo cropping background service above."
-msgstr "Detta kommer att radera den beskurna clearlogo-cachen. För att förhindra att beskurna clearlogos cachelagras, se till att inaktivera bakgrundstjänsten för beskärning av clearlogo ovan."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31423"
-msgid "Colourise media flags"
-msgstr "Färglägg medieflaggor"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31523"
-msgid "Media flags are colourised using the dominant colour from the processed clearlogo. The dominant colour will be used as long as there is enough contrast with the current background colour. You can adjust the contrast thresholds for dark and light backgrounds below."
-msgstr "Mediaflaggorna färgläggs med hjälp av den dominerande färgen från den bearbetade clearlogon. Den dominerande färgen används så länge det finns tillräckligt med kontrast mot den aktuella bakgrundsfärgen. Du kan justera tröskelvärdena för kontrast för mörka och ljusa bakgrunder nedan."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31424"
-msgid "Adjust colour contrast thresholds"
-msgstr "Justera tröskelvärdena för färgkontrast"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31524"
-msgid "Adjust the amount of contrast required between the background and the flag colour. Raising the bottom threshold means only lighter colours will be accepted on dark backgrounds. Lowering the top threshold means only darker colours can be used on light backgrounds. Avoids dark flags on dark backgrounds or light flags on light backgrounds. Default range: 65 - 440."
-msgstr "Justera hur stor kontrast som krävs mellan bakgrunden och flaggans färg. Om du höjer den nedre tröskeln accepteras endast ljusare färger på mörka bakgrunder. Om du sänker den övre tröskeln kan endast mörkare färger användas på ljusa bakgrunder. Undviker mörka flaggor på mörka bakgrunder eller ljusa flaggor på ljusa bakgrunder. Standardintervall: 65 - 440."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31428"
-msgid "Prefer keyart for poster views on info screens and dialogs"
-msgstr "Föredra keyart för affischvisning på informationsskärmar och i dialogrutor"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31700"
-msgid "Prefer landscape art for fanart views on info screens and dialogs"
-msgstr "Föredra liggande bilder för fanart-vyer på informationsskärmar och dialoger"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31417"
-msgid "Home menu"
-msgstr "Hemmeny"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31517"
-msgid "Configure your home menu shortcuts. For each shortcut, you can select an optional background to override the default slideshows."
-msgstr "Konfigurera genvägarna i hemmenyn. För varje genväg kan du välja en valfri bakgrund för att åsidosätta standardbildspelen."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31418"
-msgid "Shutdown menu"
-msgstr "Avstängningsmeny"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31518"
-msgid "Configure your shutdown menu shortcuts. Context-dependent 'Home', 'Theme' and 'Settings' shortcuts cannot be removed."
-msgstr "Konfigurera genvägarna i avstängningsmenyn. Kontextberoende genvägar till \"Hem\", \"Tema\" och \"Inställningar\" kan inte tas bort."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31492"
-msgid "Enable home shortcut in Shutdown menu"
-msgstr "Aktivera genväg till hemmeny i avstängningsmenyn"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31493"
-msgid "Enable theme switcher shortcut in Shutdown menu"
-msgstr "Aktivera genväg till temaväxlare i avstängningsmenyn"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31494"
-msgid "Enable LibreELEC menu shortcut in Shutdown menu"
-msgstr "Aktivera genväg till LibreELEC-menyn i menyn Avstängning"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31419"
-msgid "Reset all menus"
-msgstr "Återställ alla menyer"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31425"
-msgid "Global"
-msgstr "Global"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31426"
-msgid "Limit background slideshow artwork to..."
-msgstr "Begränsa bakgrundsbilderna i bildspelet till..."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31526"
-msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path, playlist or folder of images."
-msgstr "Välj att bara inkludera fanarts från de valda delarna av ditt bibliotek i bakgrundsbildspelet, eller välj en anpassad sökväg, spellista eller mapp med bilder."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31436"
-msgid "Movies / TV shows / Artists"
-msgstr "Filmer / TV-serier / Artister"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31437"
-msgid "Movies / TV shows"
-msgstr "Filmer / TV-serier"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31438"
-msgid "Custom source"
-msgstr "Anpassad källa"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31439"
-msgid "Choose path or playlist..."
-msgstr "Välj sökväg eller spellista..."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31427"
-msgid "Background slideshow speed"
-msgstr "Hastighet för bakgrundsbildspel"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31732"
-msgid "seconds"
-msgstr "sekunder"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31733"
-msgid "minutes"
-msgstr "minuter"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31527"
-msgid "Choose how quickly artwork in the slideshow should be refreshed. Default: 10 seconds"
-msgstr "Välj hur snabbt bilderna i bildspelet ska uppdateras. Standard: 10 sekunder"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31440"
-msgid "Background slideshow artwork brightness (%)"
-msgstr "Ljusstyrka för bakgrundsbildspel (%)"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31540"
-msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr "Välj ljusstyrka för bakgrunder som visas på hemskärmen och i andra fönster, t.ex. Inställningar och Tillägg. Standard: 33%"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31487"
-msgid "Opacity of background panels (%)"
-msgstr "Bakgrundspanelernas opacitet (%)"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31587"
-msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
-msgstr "Justera opaciteten för bakgrundspaneler som visas ovanpå bilder. Standard: 75%"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31722"
-msgid "Info screen background artwork brightness (%)"
-msgstr "Ljusstyrka för bakgrundsbilder på infoskärmen (%)"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31822"
-msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 25%"
-msgstr "Välj ljusstyrkan på bakgrundsbilderna som visas när du tar fram information om ett listobjekt. Standard: 25%"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31723"
-msgid "Library/Playback"
-msgstr "Bibliotek/uppspelning"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31719"
-msgid "OSD background brightness during video playback (%)"
-msgstr "Ljusstyrka för OSD-bakgrund under videouppspelning (%)"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31819"
-msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
-msgstr "Justera ljusstyrkan på videoklipp när OSD-kontroller eller inställningsskärmar är synliga ovanpå. Standard: 25%"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31495"
-msgid "Show the name of the current displayed background"
-msgstr "Visa namnet på den bakgrund som visas för tillfället"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31433"
-msgid "Override home background with global slideshow"
-msgstr "Åsidosätt hemmabakgrund med globalt bildspel"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31533"
-msgid "Use the selected global slideshow on the homescreen instead of local or skin.shortcuts slideshows"
-msgstr "Använd det valda globala bildspelet på hemskärmen i stället för lokala eller skin.shortcuts-bildspel"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31429"
-msgid "Enable widgets on the home screen"
-msgstr "Aktivera widgetar på hemskärmen"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31529"
-msgid "Add widgets to your homescreen. To configure, go to the Widgets tab in the left menu. Choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the view and display type you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
-msgstr "Lägg till widgetar på din startskärm. För att konfigurera, gå till fliken Widgets i menyn till vänster. Välj bland förinställda widgetar, som \"Fortsätt titta\", \"Nästa\" och \"Gillade låtar\", eller konfigurera dina egna med hjälp av en plugin-källa. Välj sedan den vy och visningstyp som du vill använda för varje widget. För anpassade widgetar kan du också ange namn, sorteringsmetod och gräns."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31430"
-msgid "Reset home screen widgets"
-msgstr "Återställ widgetar på startskärmen"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31530"
-msgid "Reset home widgets to Copacetic defaults: 1. Continue watching 2. Next up 3. Latest movies 4. Latest TV shows"
-msgstr "Återställ hemwidgets till Copacetic-standardvärden: 1. Fortsätt titta 2. Nästa 3. Senaste filmer 4. Senaste TV-programmen"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31431"
-msgid "Are you sure you want to reset all home widgets back to default?"
-msgstr "Är du säker på att du vill återställa alla hemwidgetar till standardinställningarna?"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31704"
-msgid "Enable global search on the home screen"
-msgstr "Aktivera global sökning på hemskärmen"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31705"
-msgid "Configure global search"
-msgstr "Konfigurera global sökning"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31706"
-msgid "Enable global search for this media type"
-msgstr "Aktivera global sökning för denna medietyp"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31707"
-msgid "Include 'plot' field in this search"
-msgstr "Inkludera fältet \"plot\" i denna sökning"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31708"
-msgid "Include 'tag' field in this search"
-msgstr "Inkludera fältet \"tagg\" i denna sökning"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31709"
-msgid "Include 'biography' field in this search"
-msgstr "Inkludera fältet \"biography\" i denna sökning"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31710"
-msgid "Include 'review' field in this search"
-msgstr "Inkludera fältet \"review\" i denna sökning"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31442"
-msgid "Enable screensaver"
-msgstr "Aktivera skärmsläckare"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31542"
-msgid "After 10 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
-msgstr "Efter 10 sekunders inaktivitet döljs hemmenyn och bildspelet med bakgrundsbilder kan köras som skärmsläckare."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31443"
-msgid "Show clearlogos"
-msgstr "Visa clearlogos"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31543"
-msgid "Clearlogos will be displayed as part of the screensaver when they are available."
-msgstr "Clearlogos kommer att visas som en del av skärmsläckaren när de är tillgängliga."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31444"
-msgid "Furniture to include"
-msgstr "Möblerna ska omfatta"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31544"
-msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
-msgstr "Välj den möbel som du vill visa i det övre högra hörnet på startskärmen. Observera att för att väderinformation ska inkluderas måste du först installera ett vädertillägg och se till att det är aktiverat under Inställningar > Tjänster > Väder."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31724"
-msgid "Clock"
-msgstr "Klocka"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31725"
-msgid "None"
-msgstr "Ingen"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31726"
-msgid "Clock and date"
-msgstr "Klocka och datum"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31727"
-msgid "Clock, date and weather"
-msgstr "Klocka, datum och väder"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31728"
-msgid "Make persistent across entire home screen, including widgets"
-msgstr "Gör den beständig över hela startskärmen, inklusive widgetar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31729"
-msgid "Enable second background slideshow"
-msgstr "Aktivera andra bakgrundsbildspel"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31730"
-msgid "Limit second background slideshow to..."
-msgstr "Begränsa andra bakgrundsbildspelet till..."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31731"
-msgid "Start times"
-msgstr "Starttider"
-
-# Widgets
-# /16x9/Content_Settings.xml
-msgctxt "#31445"
-msgid "Widget"
-msgstr "Widget"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31489"
-msgid "Configure widgets"
-msgstr "Konfigurera widgetar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31701"
-msgid "Movement"
-msgstr "Rörelse"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31496"
-msgid "Spotlight content with auto scroll"
-msgstr "Spotlight-innehåll med automatisk scrollning"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31596"
-msgid "Widget will move forward one place every 10 seconds while system is idle. When combined with trailer autoplay option below to allow for each item's trailer to be played automatically as soon as the previous trailer is finished while system is idle."
-msgstr "Widgeten flyttas framåt en plats var 10:e sekund när systemet är inaktivt. I kombination med alternativet för automatisk uppspelning av trailer nedan kan varje artikels trailer spelas upp automatiskt så snart den föregående trailern är klar medan systemet är inaktivt."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31467"
-msgid "Automatically play trailers for movies or tv shows in this widget"
-msgstr "Spela automatiskt upp trailers för filmer eller tv-serier i denna widget"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31567"
-msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget. Set delay in seconds before trailer playback starts under Extras > Trailer autoplay"
-msgstr "Trailers kommer att spelas upp automatiskt från alla widgets som visar filmer eller tv-program. Aktivera alternativet \"Spotlight content with auto scroll\" ovan för att skapa en dynamisk spellista med trailers för alla objekt i widgeten. Ställ in fördröjning i sekunder innan trailern börjar spelas upp under Extras > Trailer autoplay"
-
-# /16x9/Variables_Labels_Media.xml
-#, fuzzy
-msgctxt "#31476"
-msgid "Enable clearlogos"
-msgstr "Aktivera clearlogos"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31498"
-msgid "Prefer keyart for poster views"
-msgstr "Föredrar keyart för affischvisningar"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31598"
-msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr "Kom ihåg att \"keyart\" är en anpassad konsttyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"keyart\" ingår i dina vitlistor för konsttyper för filmer och / eller tv-program. Du kan göra detta genom att välja \"Rekommenderade Kodi-inställningar\" under Copacetic > Allmänt, eller genom att navigera till Inställningar > Media > Videor > Konstverk."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31499"
-msgid "Prefer landscape art for fanart views"
-msgstr "Föredrar landskapskonst för fanart-vyer"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31599"
-msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr "Kom ihåg att \"landscape\" är en anpassad konsttyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"landscape\" ingår i dina vitlistor för konsttyper för filmer och / eller tv-program. Du kan göra detta genom att välja \"Rekommenderade Kodi-inställningar\" under Copacetic > Allmänt, eller genom att navigera till Inställningar > Media > Videor > Konstverk."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31477"
-msgid "Prefer thumbnails for episodes instead of tv show fanart"
-msgstr "Föredrar miniatyrbilder för avsnitt istället för tv-serie fanart"
-
-# Views
-# /16x9/Content_Settings.xml
-msgctxt "#31475"
-msgid "Kiosk mode"
-msgstr "Kioskläge"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31575"
-msgid "When kiosk mode is enabled, all view customisation options in the hidden menu will be removed so no further changes can be made."
-msgstr "När kioskläget är aktiverat kommer alla alternativ för anpassning av vyn i den dolda menyn att tas bort så att inga ytterligare ändringar kan göras."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31486"
-msgid "Disable hidden options menu"
-msgstr "Inaktivera menyn för dolda alternativ"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31586"
-msgid "With koisk mode enabled, you have the option to completely disable the hidden options menu. Warning: This will limit your ability to switch between views, change sort method, filter or search."
-msgstr "När koisk-läget är aktiverat har du möjlighet att helt inaktivera menyn med dolda alternativ. Varning för detta: Detta begränsar dina möjligheter att växla mellan vyer, ändra sorteringsmetod, filtrera eller söka."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31488"
-msgid "Add shutdown menu shortcut to hidden views menu"
-msgstr "Lägg till genväg till avstängningsmenyn i menyn för dolda vyer"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31441"
-msgid "Add movement to fullscreen artwork"
-msgstr "Lägg till rörelse i bakgrundsbilder i helskärm"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31541"
-msgid "Adds a subtle 'Ken Burns effect'-style pan and zoom to the fullscreen background artwork."
-msgstr "Lägger till en subtil panorering och zoomning i stil med \"Ken Burns-effekten\" till bakgrundsbilderna i helskärmsläge."
-
-# Views
-# /16x9/Content_Settings.xml
-msgctxt "#31446"
-msgid "Enable view for video and music windows"
-msgstr "Aktivera vy för video- och musikfönster"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31546"
-msgid "Choose which windows to enable for each of the four additional Copacetic views. Keep any views you don't use disabled to speed up loading when a new media window is opened in Kodi."
-msgstr "Välj vilka fönster som ska aktiveras för var och en av de fyra extra Copacetic-vyerna. Låt alla vyer som du inte använder vara inaktiverade för att påskynda laddningen när ett nytt mediefönster öppnas i Kodi."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31717"
-msgid "Enable scrolling on long titles instead of truncation (...)"
-msgstr "Aktivera rullning för långa titlar istället för avkortning (...)"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31447"
-msgid "Enable view for add-on and program windows"
-msgstr "Aktivera vy för tilläggs- och programfönster"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31734"
-msgid "Enable view for favourites browser"
-msgstr "Aktivera visning för favoritwebbläsare"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31448"
-msgid "Enable view for pictures window"
-msgstr "Aktivera vy för bildfönster"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31715"
-msgid "Item artwork size and orientation"
-msgstr "Storlek och orientering på artikelns illustration"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31815"
-msgid "Choose how big you wish items to be presented in Grid panel views and whether you wish to scroll vertically or horizontally. For Fanart views, 'Horizontal large' displays 3 items per row and 'Horizontal small' displays 4. For Poster and Square views, 'Horizontal large' displays 5 items per row and 'Horizontal small' displays 7. 'Vertical' displays two rows at all times."
-msgstr "Välj hur stora du vill att objekten ska vara i Grid-panelen och om du vill skrolla vertikalt eller horisontellt. För Fanart-vyer visar \"Horisontell stor\" 3 objekt per rad och \"Horisontell liten\" 4. I vyerna Poster och Square visar \"Horizontal large\" 5 objekt per rad och \"Horizontal small\" 7. \"Vertical\" visar två rader hela tiden."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31449"
-msgid "Dim artwork for watched items or disabled add-ons"
-msgstr "Dimma illustrationer för bevakade objekt eller inaktiverade tillägg"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31450"
-msgid "Checkmarks for watched items or enabled add-ons"
-msgstr "Bockar för bevakade objekt eller aktiverade tillägg"
-
-# Customisations
-# /16x9/Content_Settings.xml
-msgctxt "#31451"
-msgid "Show unwatched episodes count"
-msgstr "Visa antalet osedda avsnitt"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31551"
-msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
-msgstr "Visa det totala antalet otittade avsnitt för ett tv-program eller en säsong ovanpå förloppsindikatorn."
-
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31452"
-msgid "Preferred classification ratings"
-msgstr "Föredragna klassificeringar"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31552"
-msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
-msgstr "Välj det klassificeringssystem som ska användas vid visning av flaggor för åldersklassificering. Om det klassificeringssystem som du föredrar inte finns, kan du begära det på forumet."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31453"
-msgid "Scroll by sort letter"
-msgstr "Rulla efter sorteringsbokstav"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31553"
-msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
-msgstr "När funktionen är aktiverad kan du trycka nedåt på de horisontella rullningslisterna och höger på de vertikala rullningslisterna för att bläddra efter sorteringsbokstav/nummer. Detta beror på vilken sorteringsmetod som är vald för tillfället. Du kan bläddra efter Namn, Fil, Artist, Artist/år, Album, Titel, Originaltitel, Betyg, Användarbetyg, Spelningsantal, Antal skivor, Varaktighet, Förekomster."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31454"
-msgid "Liked song rating threshold"
-msgstr "Tröskelvärde för betyg för gillad låt"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31716"
-msgid "Prefer white to grey text colour for plot in Showcase and Strip views"
-msgstr "Föredrar vit till grå textfärg för tomt i Showcase- och Strip-vyer"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31554"
-msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Lägg ett binärt användarbetygssystem (gillat eller inte) ovanpå standardanvändarbetyg för låtar. Användarbetyg som är lika med eller högre än detta tröskelvärde \"gillas\". Du kan \"gilla\" (ange ett användarbetyg som motsvarar tröskelvärdet) eller \"ogilla\" (ta bort användarbetyget) en låt via snabbmenyn eller den inbäddade musikspelaren om den är aktiverad under Extrafunktioner. Tröskelvärdet kommer också att användas av widgeten \"Gillade låtar\". Ställ in på \"Av\" för att inaktivera."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31484"
-msgid "Info screens"
-msgstr "Infoskärmar"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31703"
-msgid "Use TMDbHelper for info screen widgets instead of library content"
-msgstr "Använd TMDbHelper för widgetar på infoskärmen istället för biblioteksinnehåll"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31803"
-msgid "As long as this plugin is enabled on your system, it will be used to populate info screen widgets including actor and director credits, similar movies/shows and more."
-msgstr "Så länge detta plugin är aktiverat på ditt system kommer det att användas för att fylla i widgets för informationsskärmen, inklusive skådespelare och regissörskrediter, liknande filmer / serier och mer."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31485"
-msgid "Disable star ratings"
-msgstr "Inaktivera stjärnbetyg"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31478"
-msgid "Video player"
-msgstr "Videospelare"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31711"
-msgid "Limit quick subtitle switcher in video OSD to a preferred language"
-msgstr "Begränsa snabbväxlaren för undertexter i video OSD till ett önskat språk"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31811"
-msgid "Enter the three-letter code of your preferred language, e.g. 'eng' for English. If subtitles in this language are available for the currently playing video, the quick subtitle switcher will toggle on/off for the first subtitle stream in this language, ignoring other streams. If the language is not available, it will toggle between all streams as normal."
-msgstr "Ange koden med tre bokstäver för det språk du vill använda, t.ex. \"eng\" för engelska. Om undertexter på det här språket är tillgängliga för den video som spelas upp kommer snabbväxlaren för undertexter att växla mellan på/av för den första undertextströmmen på det här språket och ignorera andra strömmar. Om språket inte är tillgängligt växlar den mellan alla strömmar som vanligt."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31713"
-msgid "Disable video information being displayed at the start of playback"
-msgstr "Inaktivera visning av videoinformation i början av uppspelningen"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31718"
-msgid "Prefer time remaining to video duration in player seek bar"
-msgstr "Föredra återstående tid till videospeltid i spelarens sökfält"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31813"
-msgid "This disables the label that appears upon video playback showing information about the video including end time, resolution and age rating."
-msgstr "Detta inaktiverar etiketten som visas vid videouppspelning och som innehåller information om videon, inklusive sluttid, upplösning och åldersbedömning."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31490"
-msgid "Enable Up Next widget during playback"
-msgstr "Aktivera widgeten Up Next under uppspelning"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31590"
-msgid "Up Next is a third-party addon that enabled Netflix-style autoplay of the next episode with an 'Are you still watching' prompt. Selecting this option will install and enable the addon, which can be configured under Add-ons."
-msgstr "Up Next är ett tillägg från tredje part som aktiverade autoplay av nästa avsnitt i Netflix-stil med en \"Tittar du fortfarande\"-prompt. Om du väljer det här alternativet installeras och aktiveras tillägget, som kan konfigureras under Tillägg."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31491"
-msgid "Choose artwork type to display in Up Next widget"
-msgstr "Välj typ av omslag som ska visas i widgeten Up Next"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31591"
-msgid "Choose between different layout options for the Up Next widget that will appear on the screen as an episode concludes."
-msgstr "Välj mellan olika layoutalternativ för widgeten Up Next som visas på skärmen när ett avsnitt avslutas."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31455"
-msgid "Instantly hide progress bar on pause screen"
-msgstr "Dölj omedelbart förloppsindikatorn på pausskärmen"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31555"
-msgid "Subtitles will not be obscured when video playback is paused."
-msgstr "Undertexter kommer inte att skymmas när videouppspelningen pausas."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31456"
-msgid "Show info on pause screen"
-msgstr "Visa information på pausskärmen"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31556"
-msgid "Video information, which can be displayed during fullscreen video playback by pressing <i>, will also be displayed automatically when the video is paused."
-msgstr "Videoinformation, som kan visas under videouppspelning i helskärm genom att trycka på <i>, visas också automatiskt när videon pausas."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31479"
-msgid "Music player"
-msgstr "Musikspelare"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31480"
-msgid "Enable background fanart"
-msgstr "Aktivera fanart i bakgrund"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31481"
-msgid "Visualisation screen album cover"
-msgstr "Visualiseringsskärm för albumomslag"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31829"
-msgid "Large"
-msgstr "Stor"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31830"
-msgid "Small"
-msgstr "Liten"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31482"
-msgid "Vertical small"
-msgstr "Vertikal liten"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31483"
-msgid "Vertical large"
-msgstr "Vertikal stor"
-
-# /16x9/Content_Settings.xml
+#/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31415"
 msgid "Horizontal"
 msgstr "Horisontell"
 
-# Experiments
-# /16x9/Content_Settings.xml
-msgctxt "#31470"
-msgid "Use unwatched count in info details"
-msgstr "Använd osedda antal i informationsdetaljer"
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31416"
+msgid "Menus"
+msgstr "Menyer"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31570"
-msgid "Replaced 'A/B watched' with 'X/Y unwatched' in all info lines. This information duplicates the unwatched episode count indicator, which can be enabled under Customisations and is integrated into the progress bar."
-msgstr "Ersatte \"A/B sedda\" med \"X/Y osedda\" i alla informationsrader. Den här informationen duplicerar indikatorn för antal osedda avsnitt, som kan aktiveras under Anpassningar och är integrerad i förloppsindikatorn."
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31417"
+msgid "Home menu"
+msgstr "Hemmeny"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31471"
-msgid "Enable 'Fanart' display layout for Grid view in Pictures window"
-msgstr "Aktivera visningslayout för \"Fanart\" för rutnätsvy i Bilder-fönstret"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31422"
+msgid "Clear cache"
+msgstr "Rensa cache"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31571"
-msgid "Enables Grid view fanart layout for the pictures window. Because pictures can take any aspect ratio, it is recommended to stick to square layouts for the optimal experience. Keep disabled to improve performance."
-msgstr "Aktiverar rutnätsvy fanart layout för bildfönstret. Eftersom bilder kan ha vilket bildförhållande som helst rekommenderas det att hålla sig till kvadratiska layouter för optimal upplevelse. Håll inaktiverad för att förbättra prestandan."
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31423"
+msgid "Colourise media flags"
+msgstr "Färglägg medieflaggor"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31714"
-msgid "Enable landscape art for List and Billboard view backgrounds"
-msgstr "Aktivera landskapsbilder för bakgrunder i List- och Billboard-vyerna"
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31426"
+msgid "Limit background slideshow artwork to..."
+msgstr "Begränsa bakgrundsbilderna i bildspelet till..."
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31712"
-msgid "Prefer landscape art to fanart for backgrounds in List and Billboard views"
-msgstr "Föredrar landskapskonst framför fanart för bakgrunder i List- och Billboard-vyer"
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31427"
+msgid "Background slideshow speed"
+msgstr "Hastighet för bakgrundsbildspel"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31812"
-msgid "Will allow landscape artwork to be displayed instead of fanarts if landscape art is preferred - even on these two views where logos on the landscape artwork may interfere with readability of the details presented in these views."
-msgstr "Kommer att tillåta att landskapsbilder visas istället för fanarts om landskapsbilder föredras - även på dessa två vyer där logotyper på landskapsbilderna kan störa läsbarheten av de detaljer som presenteras i dessa vyer."
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31429"
+msgid "Enable widgets on the home screen"
+msgstr "Aktivera widgetar på hemskärmen"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31702"
-msgid "Move to parent directory automatically if container is empty"
-msgstr "Flytta till överordnad katalog automatiskt om behållaren är tom"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31433"
+msgid "Override home background with global slideshow"
+msgstr "Åsidosätt hemmabakgrund med globalt bildspel"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31802"
-msgid "If the current focused container is empty--for example because your filter is set to unwatched episodes and you have no unwatched episodes to view--enabling this will cause Kodi to automatically move to the parent directory."
-msgstr "Om den aktuella fokuserade behållaren är tom - t.ex. för att ditt filter är inställt på osedda avsnitt och du inte har några osedda avsnitt att visa - kommer Kodi att automatiskt flytta till den överordnade katalogen om du aktiverar detta."
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31436"
+msgid "Movies / TV shows / Artists"
+msgstr "Filmer / TV-serier / Artister"
 
-# Extras
-# /16x9/Content_Settings.xml
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31437"
+msgid "Movies / TV shows"
+msgstr "Filmer / TV-serier"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31438"
+msgid "Custom source"
+msgstr "Anpassad källa"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31439"
+msgid "Choose path or playlist..."
+msgstr "Välj sökväg eller spellista..."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31440"
+msgid "Background slideshow artwork brightness (%)"
+msgstr "Ljusstyrka för bakgrundsbildspel (%)"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31441"
+msgid "Add movement to fullscreen artwork"
+msgstr "Lägg till rörelse i bakgrundsbilder i helskärm"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31442"
+msgid "Enable screensaver"
+msgstr "Aktivera skärmsläckare"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31443"
+msgid "Show clearlogos"
+msgstr "Visa clearlogos"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31444"
+msgid "Furniture to include"
+msgstr "Möblerna ska omfatta"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31445"
+msgid "Widget"
+msgstr "Widget"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31449"
+msgid "Dim artwork for watched items"
+msgstr "Dimma bilder för sedda objekt"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31450"
+msgid "Checkmarks for watched items or enabled add-ons"
+msgstr "Bockar för bevakade objekt eller aktiverade tillägg"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31451"
+msgid "Show unwatched episodes count"
+msgstr "Visa antalet osedda avsnitt"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31452"
+msgid "Preferred classification ratings"
+msgstr "Föredragna klassificeringar"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31453"
+msgid "Scroll by sort letter"
+msgstr "Rulla efter sorteringsbokstav"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31454"
+msgid "Liked song rating threshold"
+msgstr "Tröskelvärde för betyg för gillad låt"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31456"
+msgid "Show info on pause screen"
+msgstr "Visa information på pausskärmen"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31457"
 msgid "Embedded lists"
 msgstr "Inbäddade listor"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
 msgstr "Aktivera inbäddade listor för uppsättningar, tv-serier och artister"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31558"
-msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "Berika video- och musikvyer genom att aktivera inbäddade sekundära listor som gör att du kan bläddra igenom filmerna i en uppsättning, säsongerna i en tv-serie och albumen av en artist utan att klicka på ett objekt. Istället trycker du bara nedåt på ett listobjekt i horisontella vyer eller vänster i vertikala vyer för att navigera i den sekundära listan."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31459"
 msgid "Music player"
 msgstr "Musikspelare"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31460"
 msgid "Enable embedded music player"
 msgstr "Aktivera inbäddad musikspelare"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31560"
-msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visa och kontrollera musikuppspelning från var som helst i Kodi med widgeten för musikspelare, som är inbäddad i varje unik Copacetic-vy. Om du har ställt in ett tröskelvärde för \"gillade låtar\" under Anpassningar kan du också markera låtar som \"gillade\" direkt från widgeten eller hoppa direkt till en vy över den artist som spelas för tillfället."
-
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31461"
 msgid "Multiart"
 msgstr "Multiart"
 
-# /16x9/Content_Settings.xml
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31462"
 msgid "Enable multiart slideshows"
 msgstr "Aktivera bildspel med flera bilder"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31562"
-msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
-msgstr "Njut av fler bakgrundsbilder med bildspel med flera bilder, inbäddade direkt i varje vy. Copacetic spelar upp ett bildspel med alla tillgängliga multiart i ditt bibliotek för en given listpost och bildtyp. För att lägga till flera bilder lägger du helt enkelt till ytterligare bilder i samma mapp som dina huvudbilder med ett nummer i slutet och söker sedan igenom objektet, t.ex. keyart.jpg, keyart1.jpg, keyart2.jpg eller filnamn-poster.jpg, filnamn-poster1.jpg."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31563"
-msgid "Choose how long to display each artwork in the slideshow."
-msgstr "Välj hur länge varje konstverk ska visas i bildspelet."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31464"
-msgid "Trailer autoplay"
-msgstr "Spela automatiskt upp trailer"
-
-# /16x9/Content_Settings.xml
+#/extras/templates/controls/controls_content_types.json
 msgctxt "#31465"
 msgid "Enable trailers to autoplay"
 msgstr "Aktivera automatisk uppspelning av trailers"
 
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31565"
-msgid "Automatically start fullscreen playback of trailers after a short delay, which you can set below. Stop playback by pressing any direction button. In horizontal views, up/down ends playback with no further action until you scroll. Left/right ends playback and scrolls to the previous/next item, meaning the next trailer will begin automatically after the set delay. Directions are switched in vertical views."
-msgstr "Starta automatiskt fullskärmsuppspelning av trailers efter en kort fördröjning, som du kan ställa in nedan. Stoppa uppspelningen genom att trycka på valfri riktningsknapp. I horisontella vyer avslutar upp/ner uppspelningen utan ytterligare åtgärder förrän du scrollar. Vänster/höger avslutar uppspelningen och scrollar till föregående/nästa objekt, vilket innebär att nästa trailer startar automatiskt efter den inställda fördröjningen. Riktningarna växlar i vertikala vyer."
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31467"
+msgid "Automatically play trailers for movies or tv shows in this widget"
+msgstr "Spela automatiskt upp trailers för filmer eller tv-serier i denna widget"
 
-# /16x9/Content_Settings.xml
-msgctxt "#31466"
-msgid "Delay before playback starts (seconds)"
-msgstr "Fördröjning innan uppspelning startar (sekunder)"
-
-# /16x9/Content_Settings.xml
-msgctxt "#31566"
-msgid "Choose how long you must wait on a selected movie or tv show before playback of the trailer starts."
-msgstr "Välj hur länge du måste vänta på en vald film eller tv-serie innan uppspelningen av trailern startar."
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31468"
-msgid "Autoplay trailers for movies in video library"
-msgstr "Automatisk uppspelning av trailers för filmer i videobiblioteket"
-
-# /16x9/Content_Settings.xml
-#, fuzzy
-msgctxt "#31568"
-msgid "Autoplay can be quickly toggled on/off from the options menu within the video library."
-msgstr "Autoplay kan snabbt slås på/av från alternativmenyn i videobiblioteket."
-
-# /16x9/Content_Settings.xml
-msgctxt "#31469"
-msgid "Autoplay trailers for tv shows in video library"
-msgstr "Automatisk uppspelning av trailers för tv-serier i videobiblioteket"
-
-# /16x9/Variables_Labels_Media.xml
+#/16x9/SkinSettings.xml
+#/16x9/Variables_Labels_Media.xml
+#/16x9/copaceticsettings.xml
 msgctxt "#31472"
 msgid "Copacetic"
 msgstr "Copacetic"
 
-# /16x9/Variables_Labels_Media.xml
+#/16x9/Variables_Labels_Media.xml
 msgctxt "#31473"
 msgid "Pause"
 msgstr "Paus"
 
-# /16x9/Variables_Labels_Media.xml
-msgctxt "#31474"
-msgid "Auto-update"
-msgstr "Uppdatera automatiskt"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31475"
+msgid "Kiosk mode"
+msgstr "Kioskläge"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content.xml
-#, fuzzy
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31476"
+msgid "Enable clearlogos"
+msgstr "Aktivera clearlogos"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31477"
+msgid "Prefer thumbnails for episodes instead of tv show fanart"
+msgstr "Föredrar miniatyrbilder för avsnitt istället för tv-serie fanart"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31478"
+msgid "Video player"
+msgstr "Videospelare"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31480"
+msgid "Enable background fanart"
+msgstr "Aktivera fanart i bakgrund"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31481"
+msgid "Visualisation screen album cover"
+msgstr "Visualiseringsskärm för albumomslag"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31482"
+msgid "Vertical small"
+msgstr "Vertikal liten"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31483"
+msgid "Vertical large"
+msgstr "Vertikal stor"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31484"
+msgid "Info screens"
+msgstr "Infoskärmar"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31485"
+msgid "Disable star ratings"
+msgstr "Inaktivera stjärnbetyg"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31487"
+msgid "Opacity of background panels (%)"
+msgstr "Bakgrundspanelernas opacitet (%)"
+
+#/16x9/Content_Settings.xml
+#/16x9/widgetsettings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31489"
+msgid "Configure widgets"
+msgstr "Konfigurera widgetar"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31491"
+msgid "Artwork on the play next card"
+msgstr "Bild på kortet för nästa avsnitt"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31495"
+msgid "Show the name of the current displayed background"
+msgstr "Visa namnet på den bakgrund som visas för tillfället"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31496"
+msgid "Spotlight content with auto scroll"
+msgstr "Spotlight-innehåll med automatisk scrollning"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31498"
+msgid "Prefer keyart for poster views"
+msgstr "Föredrar keyart för affischvisningar"
+
+#/16x9/Content.xml
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31499"
+msgid "Prefer landscape art for fanart views"
+msgstr "Föredrar landskapskonst för fanart-vyer"
+
+#########################################################################################################
+
+#: 315XX  SETTINGS HINTS     The text under a 314XX row (its id + 100)
+
+#########################################################################################################
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31500"
+msgid "Choose your theme and accent colour, colourise media flags and clear the artwork cache."
+msgstr "Välj tema och accentfärg, färglägg medieflaggor och rensa bildcachen."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31501"
+msgid "Get your home screen looking just the way you want it."
+msgstr "Få din hemskärm att se ut precis som du vill ha den."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31502"
+msgid "Build out your home screen with fully customisable widgets."
+msgstr "Bygg ut din hemskärm med helt anpassningsbara widgetar."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31503"
+msgid "Choose how views look and behave. Set the view for each kind of content in View options, here or from the options menu when browsing your media."
+msgstr "Välj hur vyerna ser ut och beter sig. Ställ in vyn för varje typ av innehåll i Visningsalternativ, här eller från alternativmenyn när du bläddrar bland dina medier."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31504"
+msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
+msgstr "Gör Copacetic till din egen med finjusteringar som ändrar funktionaliteten i skalet."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31505"
+msgid "Configure exclusive Copacetic features including embedded lists, the music player widget and in-view multiart slideshows."
+msgstr "Konfigurera exklusiva Copacetic-funktioner som inbäddade listor, widgeten för musikspelare och bildspel med flera bilder i vyerna."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31507"
+msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
+msgstr "Välj temat \"Natt\" eller \"Ljus\". Växla mellan teman direkt via avstängningsmenyn."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31509"
+msgid "Personalise Copacetic with your own accent colour. Where info is displayed on top of this colour, such as the episodes count icon in Grid view, Copacetic will automatically select between white and black text to maximise contrast."
+msgstr "Anpassa Copacetic med din egen accentfärg. När information visas ovanpå den här färgen, t.ex. ikonen för antal avsnitt i rutnätsvyn, väljer Copacetic automatiskt mellan vit och svart text för att maximera kontrasten."
+
+#/16x9/Variables_Labels_Windows.xml
+msgctxt "#31511"
+msgid "Return the accent colour to Copacetic's default."
+msgstr "Återställ accentfärgen till Copacetics standard."
+
+#/extras/templates/controls/controls_copacetic1.json
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31516"
+msgid "Choose the shortcuts you wish to add to your home and shutdown menus"
+msgstr "Välj de genvägar som du vill lägga till i start- och avstängningsmenyerna"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31517"
+msgid "Configure your home menu shortcuts. For each shortcut, you can select an optional background to override the default slideshows."
+msgstr "Konfigurera genvägarna i hemmenyn. För varje genväg kan du välja en valfri bakgrund för att åsidosätta standardbildspelen."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31522"
+msgid "Delete the artwork Copacetic has processed, such as cropped clearlogos and blurred backgrounds, and its saved lookups. It is processed again as you browse."
+msgstr "Radera de bilder som Copacetic har bearbetat, till exempel beskurna clearlogos och suddiga bakgrunder, och dess sparade uppslag. De bearbetas igen när du bläddrar."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31523"
+msgid "With the Night theme, media flags in Showcase and Strip views take their colour from the item's clearlogo, at a brightness that reads on the artwork. A logo with little colour leaves the flags as they are."
+msgstr "Med temat Natt får medieflaggorna i vyerna Visningsfönster och Band sin färg från objektets clearlogo, med en ljusstyrka som syns mot bilden. En logo med lite färg lämnar flaggorna som de är."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31526"
+msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path, playlist or folder of images."
+msgstr "Välj att bara inkludera fanarts från de valda delarna av ditt bibliotek i bakgrundsbildspelet, eller välj en anpassad sökväg, spellista eller mapp med bilder."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31527"
+msgid "Choose how quickly artwork in the slideshow should be refreshed. Default: 10 seconds"
+msgstr "Välj hur snabbt bilderna i bildspelet ska uppdateras. Standard: 10 sekunder"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31529"
+msgid "Show widgets on the home screen. Use 'Configure widgets' below to choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the layout and artwork you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
+msgstr "Visa widgetar på hemskärmen. Använd \"Konfigurera widgetar\" nedan för att välja bland förinställda widgetar, som \"Fortsätt titta\", \"Next up\" och \"Gillade låtar\", eller konfigurera dina egna med valfri plugin-källa. Välj sedan den layout och de bilder som du vill använda för varje widget. För anpassade widgetar kan du också ange namn, sorteringsmetod och gräns."
+
+#/extras/templates/mappings/mappings_copacetic1.json
+msgctxt "#31532"
+msgid "Customise background slideshows, brightness and panel opacity"
+msgstr "Anpassa bakgrundsbildspel, ljusstyrka och panelopacitet"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31533"
+msgid "Use the global background slideshow on the home screen instead of each menu item's own background."
+msgstr "Använd det globala bakgrundsbildspelet på hemskärmen i stället för varje menyalternativs egen bakgrund."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31540"
+msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
+msgstr "Välj ljusstyrka för bakgrunder som visas på hemskärmen och i andra fönster, t.ex. Inställningar och Tillägg. Standard: 33%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31541"
+msgid "Adds a subtle 'Ken Burns effect'-style pan and zoom to the fullscreen background artwork."
+msgstr "Lägger till en subtil panorering och zoomning i stil med \"Ken Burns-effekten\" till bakgrundsbilderna i helskärmsläge."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31542"
+msgid "After 15 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
+msgstr "Efter 15 sekunders inaktivitet döljs hemmenyn och bildspelet med bakgrundsbilder kan köras som skärmsläckare."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31543"
+msgid "Clearlogos will be displayed as part of the screensaver when they are available."
+msgstr "Clearlogos kommer att visas som en del av skärmsläckaren när de är tillgängliga."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31544"
+msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
+msgstr "Välj den möbel som du vill visa i det övre högra hörnet på startskärmen. Observera att för att väderinformation ska inkluderas måste du först installera ett vädertillägg och se till att det är aktiverat under Inställningar > Tjänster > Väder."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31551"
+msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
+msgstr "Visa det totala antalet otittade avsnitt för ett tv-program eller en säsong ovanpå förloppsindikatorn."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31552"
+msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
+msgstr "Välj det klassificeringssystem som ska användas vid visning av flaggor för åldersklassificering. Om det klassificeringssystem som du föredrar inte finns, kan du begära det på forumet."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31553"
+msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
+msgstr "När funktionen är aktiverad kan du trycka nedåt på de horisontella rullningslisterna och höger på de vertikala rullningslisterna för att bläddra efter sorteringsbokstav/nummer. Detta beror på vilken sorteringsmetod som är vald för tillfället. Du kan bläddra efter Namn, Fil, Artist, Artist/år, Album, Titel, Originaltitel, Betyg, Användarbetyg, Spelningsantal, Antal skivor, Varaktighet, Förekomster."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31554"
+msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
+msgstr "Lägg ett binärt användarbetygssystem (gillat eller inte) ovanpå standardanvändarbetyg för låtar. Användarbetyg som är lika med eller högre än detta tröskelvärde \"gillas\". Du kan \"gilla\" (ange ett användarbetyg som motsvarar tröskelvärdet) eller \"ogilla\" (ta bort användarbetyget) en låt via snabbmenyn eller den inbäddade musikspelaren om den är aktiverad under Extrafunktioner. Tröskelvärdet kommer också att användas av widgeten \"Gillade låtar\". Ställ in på \"Av\" för att inaktivera."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31556"
+msgid "Video information, which can be displayed during fullscreen video playback by pressing <i>, will also be displayed automatically when the video is paused."
+msgstr "Videoinformation, som kan visas under videouppspelning i helskärm genom att trycka på <i>, visas också automatiskt när videon pausas."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31558"
+msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
+msgstr "Berika video- och musikvyer genom att aktivera inbäddade sekundära listor som gör att du kan bläddra igenom filmerna i en uppsättning, säsongerna i en tv-serie och albumen av en artist utan att klicka på ett objekt. Istället trycker du bara nedåt på ett listobjekt i horisontella vyer eller vänster i vertikala vyer för att navigera i den sekundära listan."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31560"
+msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
+msgstr "Visa och kontrollera musikuppspelning från var som helst i Kodi med widgeten för musikspelare, som är inbäddad i varje unik Copacetic-vy. Om du har ställt in ett tröskelvärde för \"gillade låtar\" under Anpassningar kan du också markera låtar som \"gillade\" direkt från widgeten eller hoppa direkt till en vy över den artist som spelas för tillfället."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31562"
+msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
+msgstr "Njut av fler bakgrundsbilder med bildspel med flera bilder, inbäddade direkt i varje vy. Copacetic spelar upp ett bildspel med alla tillgängliga multiart i ditt bibliotek för en given listpost och bildtyp. För att lägga till flera bilder lägger du helt enkelt till ytterligare bilder i samma mapp som dina huvudbilder med ett nummer i slutet och söker sedan igenom objektet, t.ex. keyart.jpg, keyart1.jpg, keyart2.jpg eller filnamn-poster.jpg, filnamn-poster1.jpg."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31567"
+msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget."
+msgstr "Trailers kommer att spelas upp automatiskt från alla widgetar som visar filmer eller tv-serier. Aktivera alternativet \"Spotlight-innehåll med automatisk scrollning\" ovan för att skapa en dynamisk spellista med trailers för alla objekt i widgeten."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31575"
+msgid "When kiosk mode is enabled, View options is removed from the options menu in media windows, so views can only be changed from Skin settings."
+msgstr "När kioskläget är aktiverat tas Visningsalternativ bort från alternativmenyn i mediefönster, så vyer kan bara ändras från Skalinställningar."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31587"
+msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
+msgstr "Justera opaciteten för bakgrundspaneler som visas ovanpå bilder. Standard: 75%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31591"
+msgid "Choose the show artwork the play next card shows for the next episode: posters, fanart or square. Fanart is used when the chosen art is missing."
+msgstr "Välj vilken seriebild kortet för nästa avsnitt visar: poster, fanart eller fyrkant. Fanart används när den valda bilden saknas."
+
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31596"
+msgid "Widget will move forward one place every 8 seconds while system is idle. Combined with the trailer autoplay option below, it moves on 4 seconds after each item's trailer finishes, so every trailer in the widget plays in turn."
+msgstr "Widgeten flyttas framåt en plats var 8:e sekund när systemet är inaktivt. I kombination med alternativet för automatisk uppspelning av trailers nedan går den vidare 4 sekunder efter att varje objekts trailer är slut, så att alla trailers i widgeten spelas upp i tur och ordning."
+
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31598"
+msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
+msgstr "Kom ihåg att \"keyart\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"keyart\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
+
+#/extras/templates/controls/controls_content_types.json
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31599"
+msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
+msgstr "Kom ihåg att \"landscape\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"landscape\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
+
+#########################################################################################################
+
+#: 316XX  WINDOWS/DIALOGS    System info, player process info, counts, dialogs
+
+#########################################################################################################
+
+#/16x9/Content.xml
 msgctxt "#31600"
 msgid "Match"
 msgstr "Match"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31601"
 msgid "Limit"
 msgstr "Gräns"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31602"
 msgid "Sort"
 msgstr "Sortera"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31603"
 msgid "Direction"
 msgstr "Riktning"
 
-# /16x9/Content.xml
-msgctxt "#31604"
-msgid "System"
-msgstr "System"
-
-# /16x9/Content.xml
-msgctxt "#31605"
-msgid "Video codec"
-msgstr "Videokodek"
-
-# /16x9/Content.xml
-msgctxt "#31606"
-msgid "Video resolution"
-msgstr "Videoupplösning"
-
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31607"
 msgid "Video aspect ratio"
 msgstr "Bildförhållande för video"
 
-# /16x9/Content.xml
-msgctxt "#31608"
-msgid "Audio codec"
-msgstr "Ljudcodec"
-
-# /16x9/Content.xml
-msgctxt "#31609"
-msgid "Audio channels"
-msgstr "Ljudkanaler"
-
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31610"
 msgid "Audio bitrate"
 msgstr "Ljud överföringshastighet"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31611"
 msgid "Memory"
 msgstr "Minne"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31612"
 msgid "CPU"
 msgstr "CPU"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31613"
 msgid "Video decoder"
 msgstr "Videoavkodare"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31614"
 msgid "Pixel format"
 msgstr "Pixelformat"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31615"
 msgid "Screen resolution"
 msgstr "Skärmupplösning"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
 msgctxt "#31616"
 msgid "System rendering speed"
 msgstr "Systemets renderingshastighet"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
+#/16x9/SettingsSystemInfo.xml
 msgctxt "#31617"
 msgid "System memory usage"
 msgstr "Systemets minnesanvändning"
 
-# /16x9/Content.xml
+#/16x9/Content.xml
+#/16x9/SettingsSystemInfo.xml
 msgctxt "#31618"
 msgid "System CPU usage"
 msgstr "Systemets CPU-användning"
 
-# /16x9/DialogPlayerProcessInfo.xml
+#/16x9/DialogPlayerProcessInfo.xml
 msgctxt "#31619"
 msgid "PVR"
 msgstr "PVR"
 
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31620"
-msgid "Media"
-msgstr "Media"
-
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31621"
-msgid "Player"
-msgstr "Spelare"
-
-# /16x9/DialogPlayerProcessInfo.xml
-msgctxt "#31637"
-msgid "channels in"
-msgstr "kanaler i"
-
-# /16x9/MyPVRChannels.xml
-msgctxt "#31634"
-msgid "Now playing channel"
-msgstr "Nu spelas kanal"
-
-# /16x9/Navigation.xml
-msgctxt "#31635"
-msgid "Global search"
-msgstr "Global sökning"
-
-# /16x9/Navigation.xml
-msgctxt "#31636"
-msgid "Sorry no results found!"
-msgstr "Tyvärr, inga resultat hittades!"
-
-# /16x9/FileManager.xml
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/FileManager.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31622"
 msgid "items"
 msgstr "objekt"
 
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31623"
 msgid "item"
 msgstr "objekt"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31624"
-msgid "Choose preferred classification ratings..."
-msgstr "Välj föredragen klassificering..."
-
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31625"
 msgid "No items"
 msgstr "Inga objekt"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31626"
-msgid "songs"
-msgstr "låtar"
-
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31627"
-msgid "song"
-msgstr "låt"
-
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31628"
 msgid "No songs added"
 msgstr "Inga låtar lades till"
 
-# /16x9/Variables_Labels_Windows.xml
+#/16x9/Variables_Labels_Windows.xml
 msgctxt "#31629"
 msgid "Muted"
 msgstr "Tystad"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31630"
-msgid "On first entry"
-msgstr "Vid första posten"
-
-# /16x9/VideoOSDBookmarks.xml
-msgctxt "#31631"
-msgid "Add"
-msgstr "Lägg till"
-
-# /16x9/VideoOSDBookmarks.xml
-msgctxt "#31632"
-msgid "Clear"
-msgstr "Töm"
-
-# /16x9/VideoOSDBookmarks.xml
+#/16x9/VideoOSDBookmarks.xml
 msgctxt "#31633"
 msgid "Use selected as episode thumb"
 msgstr "Använd vald som avsnittsminiatyr"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31951"
-msgid "BBFC (UK)"
-msgstr "BBFC (UK)"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31635"
+msgid "Global search"
+msgstr "Global sökning"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31952"
-msgid "MPAA / TV-PG (US / others)"
-msgstr "MPAA / TV-PG (US / övriga)"
+#/16x9/DialogSubtitles.xml
+msgctxt "#31638"
+msgid "Local subtitles available"
+msgstr "Lokala undertexter tillgängliga"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31953"
-msgid "ACB (Australia)"
-msgstr "ACB (Australien)"
+#/16x9/OnLoadUnload.xml
+msgctxt "#31639"
+msgid "Copacetic 3.0 has been rebuilt under the hood, so your menus, Home rows, views and skin settings start again from their defaults, and age rating flags from the UK's BBFC. Choose them again in Skin settings."
+msgstr "Copacetic 3.0 har byggts om på djupet, så dina menyer, hemskärmens rader, vyer och skalinställningar återgår till sina standardvärden och flaggorna för åldersklassificering till brittiska BBFC. Välj dem igen i Skalinställningar."
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31954"
-msgid "CHVRS / CBSC (Canada)"
-msgstr "CHVRS / CBSC (Kanada)"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31955"
-msgid "DJCTQ (Brazil)"
-msgstr "DJCTQ (Brasilien)"
+#: 317XX  SETTINGS           Skin settings, continued
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31956"
-msgid "EIRIN (Japan)"
-msgstr "EIRIN (Japan)"
+#########################################################################################################
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31957"
-msgid "FSK (Austria / Germany / Switzerland)"
-msgstr "FSK (Österrike/ Tyskland / Schweiz)"
+#/16x9/Content.xml
+#/extras/templates/controls/controls_widgets.json
+msgctxt "#31701"
+msgid "Movement"
+msgstr "Rörelse"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31958"
-msgid "IFCO (Ireland)"
-msgstr "IFCO (Irland)"
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31704"
+msgid "Enable global search on the home screen"
+msgstr "Aktivera global sökning på hemskärmen"
 
-# /16x9/Content_Settings.xml
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31959"
-msgid "KIJKWIJZER (Luxembourg / Netherlands)"
-msgstr "KIJKWIJZER (Luxembourg / Nederländerna)"
+#/16x9/Content_Settings.xml
+#/16x9/searchsettings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31705"
+msgid "Configure global search"
+msgstr "Konfigurera global sökning"
 
-# ########################################################################################################
-# ########################################################################################################
-# /16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_search.json
+msgctxt "#31707"
+msgid "Include 'plot' field in this search"
+msgstr "Inkludera fältet \"plot\" i denna sökning"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31708"
+msgid "Include 'tag' field in this search"
+msgstr "Inkludera fältet \"tagg\" i denna sökning"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31709"
+msgid "Include 'biography' field in this search"
+msgstr "Inkludera fältet \"biography\" i denna sökning"
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31710"
+msgid "Include 'review' field in this search"
+msgstr "Inkludera fältet \"review\" i denna sökning"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31713"
+msgid "Disable video information being displayed at the start of playback"
+msgstr "Inaktivera visning av videoinformation i början av uppspelningen"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31715"
+msgid "Item artwork size and orientation"
+msgstr "Storlek och orientering på artikelns illustration"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31718"
+msgid "Prefer time remaining to video duration in player seek bar"
+msgstr "Föredra återstående tid till videospeltid i spelarens sökfält"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31719"
+msgid "OSD background brightness during video playback (%)"
+msgstr "Ljusstyrka för OSD-bakgrund under videouppspelning (%)"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31722"
+msgid "Info screen background artwork brightness (%)"
+msgstr "Ljusstyrka för bakgrundsbilder på infoskärmen (%)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31724"
+msgid "Clock"
+msgstr "Klocka"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31726"
+msgid "Clock and date"
+msgstr "Klocka och datum"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31727"
+msgid "Clock, date and weather"
+msgstr "Klocka, datum och väder"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31728"
+msgid "Make persistent across entire home screen, including widgets"
+msgstr "Gör den beständig över hela startskärmen, inklusive widgetar"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31729"
+msgid "Enable second background slideshow"
+msgstr "Aktivera andra bakgrundsbildspel"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31730"
+msgid "Limit second background slideshow to..."
+msgstr "Begränsa andra bakgrundsbildspelet till..."
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31732"
+msgid "seconds"
+msgstr "sekunder"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31733"
+msgid "minutes"
+msgstr "minuter"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31735"
+msgid "First slideshow from"
+msgstr "Första bildspelet från"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31736"
+msgid "Second slideshow from"
+msgstr "Andra bildspelet från"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31737"
+msgid "Optimise for"
+msgstr "Optimera för"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31738"
+msgid "Onscreen keyboard layout"
+msgstr "Layout för skärmtangentbord"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31739"
+msgid "Onscreen keyboard"
+msgstr "Skärmtangentbord"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31740"
+msgid "Subtitle type"
+msgstr "Undertexttyp"
+
+#/16x9/Content_Settings.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31741"
+msgid "Show the card before the end"
+msgstr "Visa kortet före slutet"
+
+#/16x9/Content_Settings.xml
+#/16x9/Variables_Labels_Windows.xml
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31742"
+msgid "Still there?"
+msgstr "Är du kvar?"
+
+#/extras/templates/controls/controls_keyboard.json
+msgctxt "#31743"
+msgid "Value"
+msgstr "Värde"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31744"
+msgid "Forced"
+msgstr "Tvingade"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31745"
+msgid "Full"
+msgstr "Fullständiga"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31746"
+msgid "Hearing impaired"
+msgstr "Nedsatt hörsel"
+
+#########################################################################################################
+
+#: 318XX  SETTINGS HINTS     The text under a 317XX row (its id + 100) and other rows
+
+#########################################################################################################
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31813"
+msgid "This disables the label that appears upon video playback showing information about the video including end time, resolution and age rating."
+msgstr "Detta inaktiverar etiketten som visas vid videouppspelning och som innehåller information om videon, inklusive sluttid, upplösning och åldersbedömning."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31815"
+msgid "Choose the size of items in Grid view and the way it scrolls. 'Vertical large' shows 3 fanart or 5 poster or square items per row and 'Vertical small' shows 4 or 7; both scroll down. 'Horizontal' scrolls sideways in two rows, or three for fanart."
+msgstr "Välj storlek på objekten i vyn Rutnät och hur den rullar. \"Vertikal stor\" visar 3 fanart- eller 5 poster- eller fyrkantsobjekt per rad och \"Vertikal liten\" visar 4 eller 7; båda rullar nedåt. \"Horisontell\" rullar i sidled i två rader, eller tre för fanart."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31819"
+msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
+msgstr "Justera ljusstyrkan på videoklipp när OSD-kontroller eller inställningsskärmar är synliga ovanpå. Standard: 25%"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31822"
+msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 50%"
+msgstr "Välj ljusstyrkan på bakgrundsbilderna som visas när du tar fram information om ett listobjekt. Standard: 50%"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31829"
+msgid "Large"
+msgstr "Stor"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31830"
+msgid "Small"
+msgstr "Liten"
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31837"
+msgid "Remote shows the compact onscreen keyboard and focuses it when search opens. Keyboard hides it and focuses the text field for direct typing."
+msgstr "Fjärrstyrning visar det kompakta skärmtangentbordet och fokuserar det när sökningen öppnas. Tangentbord döljer det och fokuserar textfältet för direkt inmatning."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31838"
+msgid "Reseed all keys from a Kodi keyboard layout."
+msgstr "Återställ alla tangenter från en tangentbordslayout i Kodi."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31839"
+msgid "Configure the compact search keyboard's keys and layout."
+msgstr "Konfigurera det kompakta söktangentbordets tangenter och layout."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31840"
+msgid "Which of that language's subtitles the Subtitles button turns on. Forced shows only signs and foreign dialogue. When the file has no full subtitles it uses hearing impaired ones, and the other way round."
+msgstr "Vilka av det språkets undertexter som knappen Undertexter slår på. Tvingade visar bara skyltar och utländsk dialog. När filen saknar fullständiga undertexter används de för nedsatt hörsel, och tvärtom."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31847"
+msgid "Choose the view layout, artwork and details for each kind of content. View options is also in the options menu when browsing your media."
+msgstr "Välj vylayout, bilder och detaljer för varje typ av innehåll. Visningsalternativ finns också i alternativmenyn när du bläddrar bland dina medier."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31848"
+msgid "Automatically queue the next episode during playback."
+msgstr "Köa automatiskt nästa avsnitt under uppspelning."
+
+#/extras/templates/controls/controls_copacetic1.json
+msgctxt "#31849"
+msgid "With languages set, the player's Subtitles button steps through their subtitles in this order, then off. With none, it steps through every subtitle, then off."
+msgstr "Med inställda språk stegar spelarens knapp Undertexter igenom deras undertexter i denna ordning, sedan av. Utan språk stegar den igenom alla undertexter, sedan av."
+
+#/extras/templates/controls/controls_search.json
+msgctxt "#31850"
+msgid "Select a search to configure."
+msgstr "Välj en sökning att konfigurera."
+
+#########################################################################################################
+
+#: 319XX  LOGIN, AGE RATINGS The login screen, rating systems and what each rating means
+
+#########################################################################################################
+
+#/16x9/LoginScreen.xml
 msgctxt "#31900"
 msgid "Who's watching?"
 msgstr "Vem tittar?"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31901"
-msgid "Good evening"
-msgstr "God kväll"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31915"
+msgid "restricted to 18 years and over"
+msgstr "begränsad till 18 år och äldre"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31902"
-msgid "Good afternoon"
-msgstr "God eftermiddag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31916"
+msgid "recommended for mature audiences"
+msgstr "rekommenderas för vuxen publik"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31903"
-msgid "Good morning"
-msgstr "God morgon"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31917"
+msgid "not suitable for people under 15"
+msgstr "inte lämplig för personer under 15 år"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31904"
-msgid "Happy New Year"
-msgstr "Gott nytt år"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31918"
+msgid "parental guidance recommended"
+msgstr "föräldrars vägledning rekommenderas"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31905"
-msgid "Happy National Popcorn Day"
-msgstr "Glad nationell popcorn-dag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31919"
+msgid "general"
+msgstr "allmän"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31906"
-msgid "Happy Global Movie Day"
-msgstr "Glad globala filmdagen"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31920"
+msgid "exempt from classification"
+msgstr "undantagen från klassificering"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31907"
-msgid "Happy Baftas Day"
-msgstr "Glad Bafta-dag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31921"
+msgid "suitable for all"
+msgstr "lämplig för alla"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31908"
-msgid "Happy International Women's Day"
-msgstr "Glad internationella kvinnodagen"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31922"
+msgid "parental guidance"
+msgstr "föräldrars vägledning"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31909"
-msgid "Happy Razzies Day"
-msgstr "Glad Razzies-dag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31923"
+msgid "suitable for 12 years and over"
+msgstr "lämplig från 12 år"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31910"
-msgid "Happy Oscars Day"
-msgstr "Glad Oscars-dag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31924"
+msgid "suitable for 15 years and over"
+msgstr "lämplig från 15 år"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31911"
-msgid "Happy Xmas"
-msgstr "God jul"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31925"
+msgid "suitable only for adults"
+msgstr "endast lämplig för vuxna"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31912"
-msgid "Ramadan Mubarak"
-msgstr "Ramadan Mubarak"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31926"
+msgid "suitable for people 18 years of age or older"
+msgstr "lämplig för personer som är 18 år eller äldre"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31913"
-msgid "Eid Mubarak"
-msgstr "Eid Mubarak"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31927"
+msgid "suitable for people 14 years of age or older"
+msgstr "lämplig för personer som är 14 år eller äldre"
 
-# /16x9/Variables_Labels_Windows.xml
-msgctxt "#31914"
-msgid "Happy Earth Day"
-msgstr "Glad jorddag"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31928"
+msgid "parental guidance advised"
+msgstr "föräldrars vägledning tillråds"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31482"
-#~ msgid "Small"
-#~ msgstr "Liten"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31929"
+msgid "suitable for viewing by all ages"
+msgstr "lämplig att se för alla åldrar"
 
-# /16x9/Content_Settings.xml
-#~ msgctxt "#31483"
-#~ msgid "Large"
-#~ msgstr "Stor"
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31930"
+msgid "adults"
+msgstr "vuxna"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31931"
+msgid "over 14 years"
+msgstr "över 14 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31932"
+msgid "children over 8 years"
+msgstr "barn över 8 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31933"
+msgid "children"
+msgstr "barn"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31934"
+msgid "not recommended for ages under 18"
+msgstr "rekommenderas inte för under 18 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31935"
+msgid "not recommended for ages under 16"
+msgstr "rekommenderas inte för under 16 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31936"
+msgid "not recommended for ages under 14"
+msgstr "rekommenderas inte för under 14 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31937"
+msgid "not recommended for ages under 12"
+msgstr "rekommenderas inte för under 12 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31938"
+msgid "not recommended for ages under 10"
+msgstr "rekommenderas inte för under 10 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31939"
+msgid "general audiences"
+msgstr "allmän publik"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31940"
+msgid "for persons aged 18 and above only"
+msgstr "endast för personer från 18 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31941"
+msgid "for persons aged 15 and above only"
+msgstr "endast för personer från 15 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31942"
+msgid "parental guidance requested for young people under 12 years"
+msgstr "föräldrars vägledning önskas för unga under 12 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31943"
+msgid "adults only"
+msgstr "endast vuxna"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31944"
+msgid "suitable for 16 years and over"
+msgstr "lämplig från 16 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31945"
+msgid "suitable for those above 12"
+msgstr "lämplig för dem över 12 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31946"
+msgid "no children younger than 6 years"
+msgstr "inga barn under 6 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31947"
+msgid "no age restriction"
+msgstr "ingen åldersgräns"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31948"
+msgid "not allowed for children younger than 18 years"
+msgstr "inte tillåten för barn under 18 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31949"
+msgid "not allowed for children younger than 16 years"
+msgstr "inte tillåten för barn under 16 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31950"
+msgid "not recommended for children younger than 14 years"
+msgstr "rekommenderas inte för barn under 14 år"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31951"
+msgid "BBFC (UK)"
+msgstr "BBFC (UK)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31952"
+msgid "MPAA / TV-PG (US / others)"
+msgstr "MPAA / TV-PG (US / övriga)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31953"
+msgid "ACB (Australia)"
+msgstr "ACB (Australien)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31954"
+msgid "CHVRS / CBSC (Canada)"
+msgstr "CHVRS / CBSC (Kanada)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31955"
+msgid "DJCTQ (Brazil)"
+msgstr "DJCTQ (Brasilien)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31956"
+msgid "EIRIN (Japan)"
+msgstr "EIRIN (Japan)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31957"
+msgid "FSK (Austria / Germany / Switzerland)"
+msgstr "FSK (Österrike/ Tyskland / Schweiz)"
+
+#/extras/templates/configs/configs_copacetic1.json
+msgctxt "#31959"
+msgid "KIJKWIJZER (Luxembourg / Netherlands)"
+msgstr "KIJKWIJZER (Luxembourg / Nederländerna)"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31960"
+msgid "not recommended for children younger than 12 years"
+msgstr "rekommenderas inte för barn under 12 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31961"
+msgid "not recommended for children younger than 9 years"
+msgstr "rekommenderas inte för barn under 9 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31962"
+msgid "not recommended for children younger than 6 years"
+msgstr "rekommenderas inte för barn under 6 år"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31963"
+msgid "suitable for all ages"
+msgstr "lämplig för alla åldrar"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31964"
+msgid "mature audience only"
+msgstr "endast för vuxen publik"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31965"
+msgid "parents strongly cautioned"
+msgstr "föräldrar varnas starkt"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31966"
+msgid "parental guidance suggested"
+msgstr "föräldrars vägledning föreslås"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31967"
+msgid "directed to older children"
+msgstr "riktad till äldre barn"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31968"
+msgid "all children"
+msgstr "alla barn"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31969"
+msgid "adults only, no one 17 and under admitted"
+msgstr "endast vuxna, ingen som är 17 år eller yngre släpps in"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31970"
+msgid "general audiences, all ages admitted"
+msgstr "allmän publik, alla åldrar släpps in"
+
+#/16x9/Variables_Labels_Media.xml
+msgctxt "#31971"
+msgid "restricted"
+msgstr "begränsad"
