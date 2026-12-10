@@ -187,7 +187,7 @@ msgstr "Percorso di navigazione"
 #/extras/templates/configs/configs_widgets.json
 msgctxt "#31031"
 msgid "Spotlight"
-msgstr "Locandina"
+msgstr "In evidenza"
 
 #/extras/templates/mappings/mappings_content_types.json
 msgctxt "#31034"
@@ -219,7 +219,7 @@ msgstr "per"
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31104"
 msgid "including"
-msgstr "Compreso"
+msgstr "compreso"
 
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31105"
@@ -576,7 +576,7 @@ msgstr "Scuro"
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31408"
 msgid "Light"
-msgstr "Leggero"
+msgstr "Chiaro"
 
 #/16x9/Content_Settings.xml
 msgctxt "#31409"
@@ -691,7 +691,7 @@ msgstr "Mostra clearlogo"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31444"
 msgid "Furniture to include"
-msgstr "Arredamento da includere"
+msgstr "Elementi da includere"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_widgets.json
@@ -897,7 +897,7 @@ msgstr "Preferisci keyart per le visualizzazioni dei poster"
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31499"
 msgid "Prefer landscape art for fanart views"
-msgstr "Preferisci visualizzazioni orizzontali per le fanart"
+msgstr "Preferisci landscape per le visualizzazioni fanart"
 
 #########################################################################################################
 
@@ -1019,7 +1019,7 @@ msgstr "I clearlogo verranno visualizzati come parte del salvaschermo quando son
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31544"
 msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
-msgstr "Scegli l'arredamento che desideri mostrare nell'angolo in alto a destra della schermata iniziale. Tieni presente che per includere le informazioni meteo, devi prima installare un add-on meteo e assicurarti che sia abilitato in Impostazioni > Servizi > Meteo."
+msgstr "Scegli gli elementi che desideri mostrare nell'angolo in alto a destra della schermata principale. Tieni presente che per includere le informazioni meteo, devi prima installare un add-on meteo e assicurarti che sia abilitato in Impostazioni > Servizi > Meteo."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31551"
@@ -1039,7 +1039,7 @@ msgstr "Premi verso il basso sulle barre di scorrimento orizzontali e verso dest
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Sovrapponi un sistema binario di valutazione degli utenti (mi piace o non mi piace) alle valutazioni standard dei brani da parte degli utenti. Le valutazioni degli utenti pari o superiori a questa soglia sono \"mi piace\". Puoi mettere \"Mi piace\" (impostare una valutazione utente equivalente alla soglia) o \"Non mi piace\" (cancellare la valutazione utente) a un brano tramite il menu contestuale o il lettore musicale incorporato se abilitato in Extra. La soglia verrà utilizzata anche dal widget \"Canzoni piaciute\". Imposta su 'Off' per disattivare."
+msgstr "Sovrapponi un sistema binario di valutazione degli utenti (mi piace o non mi piace) alle valutazioni standard dei brani da parte degli utenti. Le valutazioni degli utenti pari o superiori a questa soglia sono \"mi piace\". Puoi mettere \"Mi piace\" (impostare una valutazione utente equivalente alla soglia) o \"Non mi piace\" (cancellare la valutazione utente) a un brano tramite il menu contestuale o il lettore musicale incorporato se abilitato in Extra. La soglia verrà utilizzata anche dal widget \"Brani piaciuti\". Imposta su \"Disattivato\" per disattivare."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31556"
@@ -1271,7 +1271,7 @@ msgstr "Includi il campo \"biografia\" in questa ricerca"
 #/extras/templates/controls/controls_search.json
 msgctxt "#31710"
 msgid "Include 'review' field in this search"
-msgstr "Includi il campo \"revisione\" in questa ricerca"
+msgstr "Includi il campo \"recensione\" in questa ricerca"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -1319,7 +1319,7 @@ msgstr "Orologio, data e meteo"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31728"
 msgid "Make persistent across entire home screen, including widgets"
-msgstr "Rendi persistente l'intera schermata principale, inclusi i widget"
+msgstr "Mantieni su tutta la schermata principale, inclusi i widget"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json

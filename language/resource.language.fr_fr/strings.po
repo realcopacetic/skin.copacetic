@@ -482,7 +482,7 @@ msgstr "Plus de"
 #/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31220"
 msgid "More soundtracks"
-msgstr "Plus de pistes audios"
+msgstr "Plus de bandes originales"
 
 #/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31221"
@@ -576,7 +576,7 @@ msgstr "Obscur"
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31408"
 msgid "Light"
-msgstr "Légère"
+msgstr "Clair"
 
 #/16x9/Content_Settings.xml
 msgctxt "#31409"
@@ -680,7 +680,7 @@ msgstr "Ajouter du mouvement aux illustrations en plein écran"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31442"
 msgid "Enable screensaver"
-msgstr "Activier l'économiseur d'écran"
+msgstr "Activer l'économiseur d'écran"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -709,7 +709,7 @@ msgstr "Atténuer les icônes des éléments visionnés"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31450"
 msgid "Checkmarks for watched items or enabled add-ons"
-msgstr "Cochez les éléments visionnés ou les modules complémentaires activés"
+msgstr "Coches pour les éléments visionnés ou les extensions activées"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -721,7 +721,7 @@ msgstr "Afficher le nombre d'épisodes non visionnés"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31452"
 msgid "Preferred classification ratings"
-msgstr "Classificationss préférées"
+msgstr "Classifications préférées"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -750,7 +750,7 @@ msgstr "Listes intégrées"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
-msgstr "Activer les listes intégrées pour les séries, les émissions de télévision et les artistes"
+msgstr "Activer les listes intégrées pour les collections, les émissions de télévision et les artistes"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -877,7 +877,7 @@ msgstr "Illustration de la carte"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31495"
 msgid "Show the name of the current displayed background"
-msgstr "Afficher le nom de l'arrière-plan affiché"
+msgstr "Afficher le nom de l'arrière-plan actuel"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_widgets.json
@@ -938,7 +938,7 @@ msgstr "Configurez les fonctionnalités exclusives de Copacetic : listes intégr
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31507"
 msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
-msgstr "Sélectionnez le thème \"Nuit\" ou \"Lumineux\". Passez d'un thème à l'autre à la volée via le menu d'arrêt."
+msgstr "Sélectionnez le thème \"Obscur\" ou \"Clair\". Passez d'un thème à l'autre à la volée via le menu d'arrêt."
 
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31509"
@@ -999,7 +999,7 @@ msgstr "Utiliser le diaporama global sur l'écran d'accueil au lieu de l'arrièr
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31540"
 msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr "Choisissez la luminosité des arrière-plans affichés sur l'écran d'accueil et dans d'autres fenêtres comme Paramètres et Extensions. Valeur par défaut : 33%"
+msgstr "Choisissez la luminosité des arrière-plans affichés sur l'écran d'accueil et dans d'autres fenêtres comme Paramètres et Extensions. Valeur par défaut : 33 %"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31541"
@@ -1014,7 +1014,7 @@ msgstr "Après 15 secondes d'inactivité, le menu d'accueil est masqué, ce qui 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31543"
 msgid "Clearlogos will be displayed as part of the screensaver when they are available."
-msgstr "Les Clearlogos seront affichés dans l'économiseur d'écran quand ils sont disponibles."
+msgstr "Les clearlogos seront affichés dans l'économiseur d'écran quand ils sont disponibles."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31544"
@@ -1034,27 +1034,27 @@ msgstr "Choisissez le système de classification à utiliser pour afficher les c
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31553"
 msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
-msgstr "Lorsque cette option est activée, appuyez sur les barres de défilement horizontales et verticales pour faire défiler les documents par lettre/numéro de tri. Cela dépend de la méthode de tri sélectionnée. Vous pouvez faire défiler par Nom, Fichier, Artiste, Artiste/Année, Album, Titre, Titre original, Classement, Classement utilisateur, Nombre de lectures, Nombre de disques, Durée, Apparitions."
+msgstr "Lorsque cette option est activée, appuyez vers le bas sur les barres de défilement horizontales et vers la droite sur les barres de défilement verticales pour faire défiler par lettre/numéro de tri. Cela dépend de la méthode de tri sélectionnée. Vous pouvez faire défiler par Nom, Fichier, Artiste, Artiste/Année, Album, Titre, Titre original, Classement, Classement utilisateur, Nombre de lectures, Nombre de disques, Durée, Apparitions."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Superposer un système d'évaluation binaire (aimé ou non) à l'évaluation standard des chansons par les utilisateurs. Les évaluations des utilisateurs égales ou supérieures à ce seuil sont \"appréciées\". Vous pouvez \"aimer\" (définir une évaluation équivalente au seuil) ou \"ne pas aimer\" (effacer l'évaluation) une chanson via le menu contextuel ou le lecteur de musique intégré, s'il est activé dans la section \"Extras\". Le seuil sera également utilisé par le widget \"Chansons aimées\". Pour le désactiver, réglez-le sur \"Off\"."
+msgstr "Superposer un système d'évaluation binaire (aimé ou non) à l'évaluation standard des chansons par les utilisateurs. Les évaluations des utilisateurs égales ou supérieures à ce seuil sont \"appréciées\". Vous pouvez \"aimer\" (définir une évaluation équivalente au seuil) ou \"ne pas aimer\" (effacer l'évaluation) une chanson via le menu contextuel ou le lecteur de musique intégré, s'il est activé dans la section \"Extras\". Le seuil sera également utilisé par le widget \"Chansons favorites\". Pour le désactiver, réglez-le sur \"Non\"."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31556"
 msgid "Video information, which can be displayed during fullscreen video playback by pressing <i>, will also be displayed automatically when the video is paused."
-msgstr "Les informations vidéo affichaient pendant la lecture en plein écran en appuyant sur <i>, s'affichent également lorsque la vidéo est mise en pause."
+msgstr "Les informations vidéo, qui peuvent être affichées pendant la lecture en plein écran en appuyant sur <i>, s'affichent également automatiquement lorsque la vidéo est mise en pause."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31558"
 msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "Enrichissez l'affichage des vidéos et de la musique en activant des listes secondaires intégrées qui vous permettent de faire défiler les films d'une saga, les saisons d'une émission de télévision et les albums d'un artiste sans cliquer sur un élément. Au lieu de cela, il suffit d'appuyer sur un élément de la liste dans les vues horizontales ou sur la gauche dans les vues verticales pour naviguer dans la liste secondaire."
+msgstr "Enrichissez l'affichage des vidéos et de la musique en activant des listes secondaires intégrées qui vous permettent de faire défiler les films d'une collection, les saisons d'une émission de télévision et les albums d'un artiste sans cliquer sur un élément. Il suffit d'appuyer vers le bas sur un élément de la liste dans les vues horizontales, ou vers la gauche dans les vues verticales, pour naviguer dans la liste secondaire."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visualisez et contrôlez la lecture de la musique depuis n'importe quel endroit de Kodi grâce au widget du lecteur de musique, qui est intégré à chaque vue de Copacetic. Si vous avez défini un \"seuil d'évaluation des chansons aimées\" sous Personnalisations, vous pourrez également marquer les chansons comme \"aimées\" directement à partir du widget ou passer directement à une vue de l'artiste en cours de lecture."
+msgstr "Visualisez et contrôlez la lecture de la musique depuis n'importe quel endroit de Kodi grâce au widget du lecteur de musique, qui est intégré à chaque vue de Copacetic. Si vous avez défini un \"Seuil d'évaluation des chansons aimées\" sous Personnalisation, vous pourrez également marquer les chansons comme \"aimées\" directement à partir du widget ou passer directement à une vue de l'artiste en cours de lecture."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31562"
@@ -1079,7 +1079,7 @@ msgstr "Permet de régler l'opacité des panneaux d'arrière-plan qui apparaisse
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31591"
 msgid "Choose the show artwork the play next card shows for the next episode: posters, fanart or square. Fanart is used when the chosen art is missing."
-msgstr "Choisissez l'illustration de la série affichée par la carte Lire ensuite pour l'épisode suivant : affiches, fanart ou carrée. Le fanart est utilisé si l'illustration choisie est absente."
+msgstr "Choisissez l'illustration de la série affichée par la carte Lire ensuite pour l'épisode suivant : affiches, fanart ou carré. Le fanart est utilisé si l'illustration choisie est absente."
 
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31596"
@@ -1132,7 +1132,7 @@ msgstr "Ratio vidéo"
 #/16x9/Content.xml
 msgctxt "#31610"
 msgid "Audio bitrate"
-msgstr "Débit Audio"
+msgstr "Débit audio"
 
 #/16x9/Content.xml
 msgctxt "#31611"
@@ -1190,7 +1190,7 @@ msgstr "éléments"
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31623"
 msgid "item"
-msgstr "Objet"
+msgstr "élément"
 
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31625"
@@ -1200,7 +1200,7 @@ msgstr "Aucun élément"
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31628"
 msgid "No songs added"
-msgstr "Acune chanson ajoutée"
+msgstr "Aucune chanson ajoutée"
 
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31629"
@@ -1345,12 +1345,12 @@ msgstr "minutes"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31735"
 msgid "First slideshow from"
-msgstr "Source du premier diaporama"
+msgstr "Premier diaporama à partir de"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31736"
 msgid "Second slideshow from"
-msgstr "Source du second diaporama"
+msgstr "Second diaporama à partir de"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -1428,12 +1428,12 @@ msgstr "Choisissez la taille des éléments dans la vue Grille et son sens de d�
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31819"
 msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
-msgstr "Règle la luminosité des vidéos lorsque les commandes de l'OSD ou les écrans de paramètres sont affichés par-dessus. Valeur par défaut : 25%"
+msgstr "Règle la luminosité des vidéos lorsque les commandes de l'OSD ou les écrans de paramètres sont affichés par-dessus. Valeur par défaut : 25 %"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31822"
 msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 50%"
-msgstr "Choisissez la luminosité de l'illustration d'arrière-plan affichée lorsque vous ouvrez les informations d'un élément de liste. Valeur par défaut : 50%"
+msgstr "Choisissez la luminosité de l'illustration d'arrière-plan affichée lorsque vous ouvrez les informations d'un élément de liste. Valeur par défaut : 50 %"
 
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31829"

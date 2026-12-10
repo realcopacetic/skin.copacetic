@@ -132,12 +132,12 @@ msgstr "Tytuł i info"
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31019"
 msgid "Title and Plot"
-msgstr "Tytuł i Opis"
+msgstr "Tytuł i fabuła"
 
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31020"
 msgid "Title and Biography"
-msgstr "Tytuł i Biografia"
+msgstr "Tytuł i biografia"
 
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31021"
@@ -147,7 +147,7 @@ msgstr "Tytuł i recenzja"
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31022"
 msgid "Title and Description"
-msgstr "Tytuł i Opis"
+msgstr "Tytuł i opis"
 
 #/extras/templates/controls/controls_content_types.json
 msgctxt "#31023"
@@ -172,7 +172,7 @@ msgstr "Miniaturki"
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31028"
 msgid "Side"
-msgstr "Z Boku"
+msgstr "Z boku"
 
 #/extras/templates/configs/configs_content_types.json
 msgctxt "#31029"
@@ -219,7 +219,7 @@ msgstr "dla"
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31104"
 msgid "including"
-msgstr "Wliczając"
+msgstr "wliczając"
 
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31105"
@@ -442,7 +442,7 @@ msgstr "Albumy losowe"
 #/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31209"
 msgid "Liked songs"
-msgstr "Polubienie utwory"
+msgstr "Polubione utwory"
 
 #/extras/templates/mappings/mappings_infoscreen.json
 msgctxt "#31211"
@@ -467,7 +467,7 @@ msgstr "Podobne utwory"
 #/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31216"
 msgid "More from Season"
-msgstr "Więcej z Sezonu"
+msgstr "Więcej z sezonu"
 
 #/16x9/Variables_Labels_Widgets.xml
 msgctxt "#31217"
@@ -571,12 +571,12 @@ msgstr "Dodatkowe"
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31407"
 msgid "Night"
-msgstr "Nocny (Ciemny)"
+msgstr "Nocny"
 
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31408"
 msgid "Light"
-msgstr "Lekki (Jasny)"
+msgstr "Jasny"
 
 #/16x9/Content_Settings.xml
 msgctxt "#31409"
@@ -652,7 +652,7 @@ msgstr "Filmy / Seriale TV / Artyści"
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31437"
 msgid "Movies / TV shows"
-msgstr "Filmy /Seriale TV"
+msgstr "Filmy / Seriale TV"
 
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31438"
@@ -697,7 +697,7 @@ msgstr "Elementy do wyświetlenia"
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31445"
 msgid "Widget"
-msgstr "Gadżet"
+msgstr "Widżet"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -928,7 +928,7 @@ msgstr "Wybierz wygląd i działanie widoków. Ustaw widok dla każdego rodzaju 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31504"
 msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
-msgstr "Spraw, aby Copacetic stał się dostosowany do twoich po zmianie paru ustawień tego motywu (skina)."
+msgstr "Spraw, by Copacetic był naprawdę twój, dzięki zmianom w działaniu skórki."
 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31505"
@@ -938,7 +938,7 @@ msgstr "Skonfiguruj wyjątkowe funkcje Copacetic, w tym wbudowane listy, widżet
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31507"
 msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
-msgstr "Wybierz 'Nocny' (ciemny) lub 'Lekki' (jasny) motyw.\nWybierz pomiędzy motywami w menu zamknięcia aplikacji."
+msgstr "Wybierz motyw 'Nocny' lub 'Jasny'. Przełączaj motywy w locie z menu zamykania."
 
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31509"
@@ -1345,12 +1345,12 @@ msgstr "minut"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31735"
 msgid "First slideshow from"
-msgstr "Pierwszy pokaz slajdów z"
+msgstr "Pierwszy pokaz slajdów od"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31736"
 msgid "Second slideshow from"
-msgstr "Drugi pokaz slajdów z"
+msgstr "Drugi pokaz slajdów od"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json

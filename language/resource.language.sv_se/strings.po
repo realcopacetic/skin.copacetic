@@ -56,14 +56,14 @@ msgstr "Affischtavla"
 #/extras/templates/configs/configs_widgets.json
 msgctxt "#31002"
 msgid "Showcase"
-msgstr "Visningsfönster"
+msgstr "Skyltfönster"
 
 #/16x9/Variables_Labels_Media.xml
 #/extras/templates/configs/configs_content_types.json
 #/extras/templates/configs/configs_widgets.json
 msgctxt "#31003"
 msgid "Strip"
-msgstr "Band"
+msgstr "Remsa"
 
 #/16x9/Content_Settings.xml
 #/16x9/Variables_Labels_Media.xml
@@ -117,7 +117,7 @@ msgstr "Sortera"
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31013"
 msgid "Order"
-msgstr "Sortera"
+msgstr "Ordning"
 
 #/16x9/Content_Viewtype_Options.xml
 msgctxt "#31014"
@@ -187,7 +187,7 @@ msgstr "Brödsmulor"
 #/extras/templates/configs/configs_widgets.json
 msgctxt "#31031"
 msgid "Spotlight"
-msgstr "Strålkastare"
+msgstr "Rampljus"
 
 #/extras/templates/mappings/mappings_content_types.json
 msgctxt "#31034"
@@ -642,7 +642,7 @@ msgstr "Aktivera widgetar på hemskärmen"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31433"
 msgid "Override home background with global slideshow"
-msgstr "Åsidosätt hemmabakgrund med globalt bildspel"
+msgstr "Åsidosätt hemskärmens bakgrund med globalt bildspel"
 
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31436"
@@ -691,7 +691,7 @@ msgstr "Visa clearlogos"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31444"
 msgid "Furniture to include"
-msgstr "Möblerna ska omfatta"
+msgstr "Hörnelement att visa"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_widgets.json
@@ -703,13 +703,13 @@ msgstr "Widget"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31449"
 msgid "Dim artwork for watched items"
-msgstr "Dimma bilder för sedda objekt"
+msgstr "Dämpa bilder för sedda objekt"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31450"
 msgid "Checkmarks for watched items or enabled add-ons"
-msgstr "Bockar för bevakade objekt eller aktiverade tillägg"
+msgstr "Bockar för sedda objekt eller aktiverade tillägg"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -732,7 +732,7 @@ msgstr "Rulla efter sorteringsbokstav"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31454"
 msgid "Liked song rating threshold"
-msgstr "Tröskelvärde för betyg för gillad låt"
+msgstr "Betygströskel för gillade låtar"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -750,7 +750,7 @@ msgstr "Inbäddade listor"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
-msgstr "Aktivera inbäddade listor för uppsättningar, tv-serier och artister"
+msgstr "Aktivera inbäddade listor för samlingar, tv-serier och artister"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -815,7 +815,7 @@ msgstr "Aktivera clearlogos"
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31477"
 msgid "Prefer thumbnails for episodes instead of tv show fanart"
-msgstr "Föredrar miniatyrbilder för avsnitt istället för tv-serie fanart"
+msgstr "Föredra miniatyrbilder för avsnitt i stället för tv-seriens fanart"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -877,27 +877,27 @@ msgstr "Bild på kortet för nästa avsnitt"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31495"
 msgid "Show the name of the current displayed background"
-msgstr "Visa namnet på den bakgrund som visas för tillfället"
+msgstr "Visa namnet på den aktuella bakgrunden"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31496"
 msgid "Spotlight content with auto scroll"
-msgstr "Spotlight-innehåll med automatisk scrollning"
+msgstr "Lyft fram innehåll med automatisk rullning"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_content_types.json
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31498"
 msgid "Prefer keyart for poster views"
-msgstr "Föredrar keyart för affischvisningar"
+msgstr "Föredra keyart för postervyer"
 
 #/16x9/Content.xml
 #/extras/templates/controls/controls_content_types.json
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31499"
 msgid "Prefer landscape art for fanart views"
-msgstr "Föredrar landskapskonst för fanart-vyer"
+msgstr "Föredra landscape-bilder för fanart-vyer"
 
 #########################################################################################################
 
@@ -969,7 +969,7 @@ msgstr "Radera de bilder som Copacetic har bearbetat, till exempel beskurna clea
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31523"
 msgid "With the Night theme, media flags in Showcase and Strip views take their colour from the item's clearlogo, at a brightness that reads on the artwork. A logo with little colour leaves the flags as they are."
-msgstr "Med temat Natt får medieflaggorna i vyerna Visningsfönster och Band sin färg från objektets clearlogo, med en ljusstyrka som syns mot bilden. En logo med lite färg lämnar flaggorna som de är."
+msgstr "Med temat Natt får medieflaggorna i vyerna Skyltfönster och Remsa sin färg från objektets clearlogo, med en ljusstyrka som syns mot bilden. En logotyp med lite färg lämnar flaggorna som de är."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31526"
@@ -1019,12 +1019,12 @@ msgstr "Clearlogos kommer att visas som en del av skärmsläckaren när de är t
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31544"
 msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
-msgstr "Välj den möbel som du vill visa i det övre högra hörnet på startskärmen. Observera att för att väderinformation ska inkluderas måste du först installera ett vädertillägg och se till att det är aktiverat under Inställningar > Tjänster > Väder."
+msgstr "Välj vilka element som ska visas i det övre högra hörnet på hemskärmen. Observera att för att väderinformation ska visas måste du först installera ett vädertillägg och se till att det är aktiverat under Inställningar > Tjänster > Väder."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31551"
 msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
-msgstr "Visa det totala antalet otittade avsnitt för ett tv-program eller en säsong ovanpå förloppsindikatorn."
+msgstr "Visa det totala antalet osedda avsnitt för en tv-serie eller säsong ovanpå förloppsindikatorn."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
@@ -1034,12 +1034,12 @@ msgstr "Välj det klassificeringssystem som ska användas vid visning av flaggor
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31553"
 msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
-msgstr "När funktionen är aktiverad kan du trycka nedåt på de horisontella rullningslisterna och höger på de vertikala rullningslisterna för att bläddra efter sorteringsbokstav/nummer. Detta beror på vilken sorteringsmetod som är vald för tillfället. Du kan bläddra efter Namn, Fil, Artist, Artist/år, Album, Titel, Originaltitel, Betyg, Användarbetyg, Spelningsantal, Antal skivor, Varaktighet, Förekomster."
+msgstr "När funktionen är aktiverad trycker du nedåt på horisontella rullningslister och åt höger på vertikala rullningslister för att rulla efter sorteringsbokstav/-nummer. Det beror på vilken sorteringsmetod som är vald. Du kan rulla efter Namn, Fil, Artist, Artist/år, Album, Titel, Originaltitel, Betyg, Användarbetyg, Spelningar, Antal skivor, Speltid, Förekomster."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Lägg ett binärt användarbetygssystem (gillat eller inte) ovanpå standardanvändarbetyg för låtar. Användarbetyg som är lika med eller högre än detta tröskelvärde \"gillas\". Du kan \"gilla\" (ange ett användarbetyg som motsvarar tröskelvärdet) eller \"ogilla\" (ta bort användarbetyget) en låt via snabbmenyn eller den inbäddade musikspelaren om den är aktiverad under Extrafunktioner. Tröskelvärdet kommer också att användas av widgeten \"Gillade låtar\". Ställ in på \"Av\" för att inaktivera."
+msgstr "Lägg till ett binärt betygssystem (gillad eller inte) ovanpå de vanliga användarbetygen för låtar. Användarbetyg som är lika med eller högre än detta tröskelvärde räknas som \"gillade\". Du kan \"gilla\" (ge låten ett användarbetyg lika med tröskelvärdet) eller \"ogilla\" (ta bort användarbetyget) en låt via snabbmenyn, eller via den inbäddade musikspelaren om den är aktiverad under Extra. Tröskelvärdet används också av widgeten \"Gillade låtar\". Ställ in på \"Av\" för att inaktivera."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31556"
@@ -1049,12 +1049,12 @@ msgstr "Videoinformation, som kan visas under videouppspelning i helskärm genom
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31558"
 msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "Berika video- och musikvyer genom att aktivera inbäddade sekundära listor som gör att du kan bläddra igenom filmerna i en uppsättning, säsongerna i en tv-serie och albumen av en artist utan att klicka på ett objekt. Istället trycker du bara nedåt på ett listobjekt i horisontella vyer eller vänster i vertikala vyer för att navigera i den sekundära listan."
+msgstr "Berika video- och musikvyer med inbäddade sekundära listor där du kan bläddra igenom filmerna i en samling, säsongerna i en tv-serie och albumen av en artist utan att öppna objektet. Tryck bara nedåt på ett listobjekt i horisontella vyer, eller åt vänster i vertikala vyer, för att navigera i den sekundära listan."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visa och kontrollera musikuppspelning från var som helst i Kodi med widgeten för musikspelare, som är inbäddad i varje unik Copacetic-vy. Om du har ställt in ett tröskelvärde för \"gillade låtar\" under Anpassningar kan du också markera låtar som \"gillade\" direkt från widgeten eller hoppa direkt till en vy över den artist som spelas för tillfället."
+msgstr "Visa och styr musikuppspelningen var som helst i Kodi med musikspelarwidgeten, som är inbäddad i varje unik Copacetic-vy. Om du har ställt in en \"Betygströskel för gillade låtar\" under Anpassningar kan du också markera låtar som \"gillade\" direkt från widgeten eller hoppa direkt till en vy över artisten som spelas just nu."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31562"
@@ -1064,7 +1064,7 @@ msgstr "Njut av fler bakgrundsbilder med bildspel med flera bilder, inbäddade d
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31567"
 msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget."
-msgstr "Trailers kommer att spelas upp automatiskt från alla widgetar som visar filmer eller tv-serier. Aktivera alternativet \"Spotlight-innehåll med automatisk scrollning\" ovan för att skapa en dynamisk spellista med trailers för alla objekt i widgeten."
+msgstr "Trailers spelas upp automatiskt från alla widgetar som visar filmer eller tv-serier. Aktivera alternativet \"Lyft fram innehåll med automatisk rullning\" ovan för att skapa en dynamisk spellista med trailers för alla objekt i widgeten."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31575"
@@ -1090,13 +1090,13 @@ msgstr "Widgeten flyttas framåt en plats var 8:e sekund när systemet är inakt
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31598"
 msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
-msgstr "Kom ihåg att \"keyart\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"keyart\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
+msgstr "Kom ihåg att \"keyart\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller från nätet av scrapers, se till att \"keyart\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
 
 #/extras/templates/controls/controls_content_types.json
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31599"
 msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows, under Settings > Media > Videos > Artwork."
-msgstr "Kom ihåg att \"landscape\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller på distans av scrapers, se till att \"landscape\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
+msgstr "Kom ihåg att \"landscape\" är en anpassad bildtyp. För att säkerställa att den hämtas lokalt eller från nätet av scrapers, se till att \"landscape\" ingår i dina vitlistor för bildtyper för filmer och / eller tv-serier, under Inställningar > Media > Videor > Omslagsbilder."
 
 #########################################################################################################
 
@@ -1107,7 +1107,7 @@ msgstr "Kom ihåg att \"landscape\" är en anpassad bildtyp. För att säkerstä
 #/16x9/Content.xml
 msgctxt "#31600"
 msgid "Match"
-msgstr "Match"
+msgstr "Matchning"
 
 #/16x9/Content.xml
 msgctxt "#31601"
@@ -1261,7 +1261,7 @@ msgstr "Inkludera fältet \"plot\" i denna sökning"
 #/extras/templates/controls/controls_search.json
 msgctxt "#31708"
 msgid "Include 'tag' field in this search"
-msgstr "Inkludera fältet \"tagg\" i denna sökning"
+msgstr "Inkludera fältet \"tag\" i denna sökning"
 
 #/extras/templates/controls/controls_search.json
 msgctxt "#31709"
@@ -1282,7 +1282,7 @@ msgstr "Inaktivera visning av videoinformation i början av uppspelningen"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31715"
 msgid "Item artwork size and orientation"
-msgstr "Storlek och orientering på artikelns illustration"
+msgstr "Storlek och riktning för objektbilder"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -1319,7 +1319,7 @@ msgstr "Klocka, datum och väder"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31728"
 msgid "Make persistent across entire home screen, including widgets"
-msgstr "Gör den beständig över hela startskärmen, inklusive widgetar"
+msgstr "Visa över hela hemskärmen, inklusive widgetar"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -1345,12 +1345,12 @@ msgstr "minuter"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31735"
 msgid "First slideshow from"
-msgstr "Första bildspelet från"
+msgstr "Första bildspelet från kl."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31736"
 msgid "Second slideshow from"
-msgstr "Andra bildspelet från"
+msgstr "Andra bildspelet från kl."
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -1709,7 +1709,7 @@ msgstr "EIRIN (Japan)"
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31957"
 msgid "FSK (Austria / Germany / Switzerland)"
-msgstr "FSK (Österrike/ Tyskland / Schweiz)"
+msgstr "FSK (Österrike / Tyskland / Schweiz)"
 
 #/extras/templates/configs/configs_copacetic1.json
 msgctxt "#31959"

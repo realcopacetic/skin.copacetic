@@ -427,7 +427,7 @@ msgstr "Películas aleatorias"
 #/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31205"
 msgid "Random TV shows"
-msgstr "Series Al Azar"
+msgstr "Series al azar"
 
 #/extras/templates/mappings/mappings_widgets.json
 msgctxt "#31206"
@@ -524,7 +524,7 @@ msgstr "Adelante"
 #/16x9/Notifications.xml
 msgctxt "#31306"
 msgid "Fullscreen"
-msgstr "Pantalla Completa"
+msgstr "Pantalla completa"
 
 #/16x9/Variables_Labels_Media.xml
 msgctxt "#31308"
@@ -601,7 +601,7 @@ msgstr "Horizontal"
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31416"
 msgid "Menus"
-msgstr "Menúes"
+msgstr "Menús"
 
 #/16x9/Content_Settings.xml
 #/16x9/Variables_Labels_Windows.xml
@@ -709,7 +709,7 @@ msgstr "Atenuar ilustraciones de elementos vistos"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31450"
 msgid "Checkmarks for watched items or enabled add-ons"
-msgstr "Marcas de verificación de elementos supervisados o complementos activados"
+msgstr "Marcas de verificación en elementos vistos o complementos activados"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -928,7 +928,7 @@ msgstr "Elige el aspecto y el comportamiento de las vistas. Define la vista de c
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31504"
 msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
-msgstr "Adapta Copacetic a tu gusto con ajustes que cambian la funcionalidad de la piel."
+msgstr "Adapta Copacetic a tu gusto con ajustes que cambian la funcionalidad del skin."
 
 #/extras/templates/mappings/mappings_copacetic1.json
 msgctxt "#31505"
@@ -938,7 +938,7 @@ msgstr "Configura las funciones exclusivas de Copacetic, como las listas incrust
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31507"
 msgid "Select 'Night' or 'Light' theme. Switch between themes on the fly via the shutdown menu."
-msgstr "Seleccionar tema 'Oscuro' o 'Claro'. Cambia de tema sobre la marcha a través del menú de apagado."
+msgstr "Selecciona el tema 'Noche' o 'Claro'. Cambia de tema sobre la marcha a través del menú de apagado."
 
 #/16x9/Variables_Labels_Windows.xml
 msgctxt "#31509"
@@ -1014,7 +1014,7 @@ msgstr "Tras 15 segundos de inactividad, el menú de inicio se ocultará, permit
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31543"
 msgid "Clearlogos will be displayed as part of the screensaver when they are available."
-msgstr "Clearlogos se mostrará como parte del salvapantallas cuando esté disponible."
+msgstr "Los clearlogos se mostrarán como parte del salvapantallas cuando estén disponibles."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31544"
@@ -1039,7 +1039,7 @@ msgstr "Cuando está activada, pulsa hacia abajo en las barras de desplazamiento
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Superponer un sistema binario de valoración de usuarios (me gusta o no me gusta) sobre las valoraciones estándar de usuarios de canciones. Las valoraciones de usuario iguales o superiores a este umbral son \"me gusta\". Puedes \"gustar\" (establecer una valoración de usuario equivalente al umbral) o \"no gustar\" (borrar la valoración de usuario) una canción a través del menú contextual, o del reproductor de música integrado si está habilitado en Extras. El umbral también será utilizado por el widget \"Canciones que han gustado\". Para desactivarlo, selecciona \"Desactivado\"."
+msgstr "Superponer un sistema binario de valoración de usuarios (me gusta o no me gusta) sobre las valoraciones estándar de usuarios de canciones. Las valoraciones de usuario iguales o superiores a este umbral son \"me gusta\". Puedes \"gustar\" (establecer una valoración de usuario equivalente al umbral) o \"no gustar\" (borrar la valoración de usuario) una canción a través del menú contextual, o del reproductor de música integrado si está habilitado en Extras. El umbral también será utilizado por el widget \"Canciones que te gustan\". Para desactivarlo, selecciona \"Apagado\"."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31556"
@@ -1054,7 +1054,7 @@ msgstr "Enriquece las vistas de vídeo y música habilitando listas secundarias 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visualiza y controla la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista única de Copacetic. Si has establecido un \"umbral de clasificación de canciones que te gustan\" en Personalizaciones, también podrás marcar canciones como \"Me gusta\" directamente desde el widget o saltar directamente a una vista del artista que se esté reproduciendo en ese momento."
+msgstr "Visualiza y controla la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista única de Copacetic. Si has establecido un \"Umbral de valoración de la canción Me gusta\" en Personalizaciones, también podrás marcar canciones como \"Me gusta\" directamente desde el widget o saltar directamente a una vista del artista que se esté reproduciendo en ese momento."
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31562"
@@ -1152,7 +1152,7 @@ msgstr "Decodificador de vídeo"
 #/16x9/Content.xml
 msgctxt "#31614"
 msgid "Pixel format"
-msgstr "Formato de Píxel"
+msgstr "Formato de píxel"
 
 #/16x9/Content.xml
 msgctxt "#31615"
@@ -1288,7 +1288,7 @@ msgstr "Tamaño y orientación de los elementos de arte"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31718"
 msgid "Prefer time remaining to video duration in player seek bar"
-msgstr "Preferir tiempo restante de duración del vídeo en la barra de búsqueda"
+msgstr "Preferir el tiempo restante a la duración del vídeo en la barra de búsqueda"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31719"
@@ -1345,12 +1345,12 @@ msgstr "minutos"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31735"
 msgid "First slideshow from"
-msgstr "Primera presentación desde"
+msgstr "Primera presentación a partir de"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31736"
 msgid "Second slideshow from"
-msgstr "Segunda presentación desde"
+msgstr "Segunda presentación a partir de"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json

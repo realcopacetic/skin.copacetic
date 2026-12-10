@@ -21,7 +21,7 @@ msgstr "与您的媒体共度美好时光。"
 
 msgctxt "Addon Description"
 msgid "Clear away the clutter with a minimal skin designed to bring maximum impact to the artwork that you curate for your favourite movies, shows and music. Copacetic is a labour of love more than five years in the making. I hope you enjoy it."
-msgstr "使用简洁的外观清除杂乱，旨在为您和为您喜爱的电影、剧集和音乐的艺术作品带来最大的影响。 Copacetic 是五年多来的心血结晶。我希望你喜欢它。"
+msgstr "使用简洁的外观清除杂乱，旨在让您为喜爱的电影、剧集和音乐精选的艺术作品发挥最大的影响力。Copacetic 是五年多来的心血结晶。希望您喜欢它。"
 
 #########################################################################################################
 
@@ -750,7 +750,7 @@ msgstr "嵌入列表"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
-msgstr "启用场景、电视节目和艺术家的嵌入列表"
+msgstr "启用合集、电视节目和艺术家的嵌入列表"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
@@ -999,7 +999,7 @@ msgstr "在主屏幕上使用全局背景幻灯片，而不是各菜单项自己
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31540"
 msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr "选择主屏幕和其他窗口（如 \"设置 \"和 \"附加组件\"）上显示的背景亮度。默认值：33%"
+msgstr "选择主屏幕和其他窗口（如“设置”和“附加组件”）上显示的背景亮度。默认值：33%"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31541"
@@ -1024,22 +1024,22 @@ msgstr "选择要在主屏幕右上角显示的界面元素。请注意，要包
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31551"
 msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
-msgstr "在进度条顶部显示电视节目或剧集未观看的剧集总数。"
+msgstr "在进度条顶部显示电视节目或季的未观看剧集总数。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31552"
 msgid "Choose the classification system to use when displaying age rating flags. If your preferred classification system is not present, please request it on the forum."
-msgstr "选择显示年龄分级标志时要使用的分类系统。 如果您喜欢的分类系统不存在，请在论坛上请求。"
+msgstr "选择显示年龄分级标志时要使用的分类系统。如果您喜欢的分类系统不存在，请在论坛上请求。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31553"
 msgid "When enabled, press down on horizontal scrollbars and right on vertical scrollbars to scroll by sort letter/number. This is dependent on the sort method currently selected. You can scroll by Name, File, Artist, Artist/Year, Album, Title, Original title, Rating, User rating, Play count, Number of discs, Duration, Appearances."
-msgstr "启用后，按下水平滚动条并向右按下垂直滚动条可按排序字母/数字滚动。 这取决于当前选择的排序方法。 您可以按名称、文件、艺术家、艺术家/年份、专辑、标题、原始标题、评级、用户评级、播放次数、光盘数量、持续时间、外观进行滚动。"
+msgstr "启用后，在水平滚动条上向下按、在垂直滚动条上向右按，可按排序字母/数字滚动。这取决于当前选择的排序方法。您可以按名称、文件、艺术家、艺术家/年份、专辑、标题、原始标题、评级、用户评级、播放次数、光盘数量、时长、出场次数进行滚动。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "在标准歌曲用户评级之上叠加二元用户评级系统（喜欢或不喜欢）。 等于或高于此阈值的用户评级为“喜欢”。 您可以通过上下文菜单或嵌入式音乐播放器（如果在“附加”下启用）“喜欢”（设置等于阈值的用户评级）或“不喜欢”（清除用户评级）歌曲。 “喜欢的歌曲”小部件也将使用该阈值。 设置为“关闭”以禁用。"
+msgstr "在标准歌曲用户评级之上叠加二元用户评级系统（喜欢或不喜欢）。等于或高于此阈值的用户评级为“喜欢”。您可以通过上下文菜单或嵌入式音乐播放器（如果在“额外”下启用）“喜欢”（设置等于阈值的用户评级）或“不喜欢”（清除用户评级）歌曲。“喜欢的歌曲”小部件也将使用该阈值。设置为“关闭”以禁用。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31556"
@@ -1049,17 +1049,17 @@ msgstr "全屏视频播放时按<i>可显示视频信息，视频暂停时也会
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31558"
 msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "通过启用嵌入式二级列表来丰富视频和音乐视图，让您无需单击某个项目即可滚动浏览一组电影、电视节目中的季节以及艺术家的专辑。 相反，只需在水平视图中按下列表项或在垂直视图中向左键即可导航辅助列表。"
+msgstr "通过启用嵌入式二级列表来丰富视频和音乐视图，让您无需单击某个项目即可滚动浏览合集中的电影、电视节目的各季以及艺术家的专辑。只需在水平视图中对列表项向下按，或在垂直视图中向左按，即可浏览二级列表。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "使用音乐播放器小部件在 Kodi 中的任何位置查看和控制音乐播放，该小部件嵌入到每个独特的 Copacetic 视图中。 如果您在“自定义”下设置了“喜欢的歌曲评级阈值”，您还可以直接从小部件将歌曲标记为“喜欢”或直接跳转到当前播放的艺术家的视图。"
+msgstr "使用音乐播放器小部件在 Kodi 中的任何位置查看和控制音乐播放，该小部件嵌入到每个独特的 Copacetic 视图中。如果您在“定制化”下设置了“点赞歌曲评分阈值”，您还可以直接从小部件将歌曲标记为“喜欢”或直接跳转到当前播放的艺术家的视图。"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31562"
 msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
-msgstr "通过直接嵌入到每个视图中的 multiart 幻灯片欣赏更多艺术作品。 Copacetic 将播放您的库中给定列表项和艺术类型的所有可用 multiart 的幻灯片。 要添加 multiart 作品，只需将其他艺术作品添加到与主要艺术作品相同的文件夹中，并在末尾附加一个数字，然后重新扫描该项目，例如 keyart.jpg、keyart1.jpg、keyart2.jpg 或 filename-poster.jpg、filename-poster1.jpg。"
+msgstr "通过直接嵌入到每个视图中的 multiart 幻灯片欣赏更多艺术作品。Copacetic 将播放您的库中给定列表项和艺术类型的所有可用 multiart 的幻灯片。要添加 multiart 作品，只需将其他艺术作品添加到与主要艺术作品相同的文件夹中，并在末尾附加一个数字，然后重新扫描该项目，例如 keyart.jpg、keyart1.jpg、keyart2.jpg 或 filename-poster.jpg、filename-poster1.jpg。"
 
 #/extras/templates/controls/controls_widgets.json
 msgctxt "#31567"
@@ -1345,12 +1345,12 @@ msgstr "分钟"
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31735"
 msgid "First slideshow from"
-msgstr "第一个幻灯片来源"
+msgstr "第一个幻灯片开始时间"
 
 #/extras/templates/controls/controls_copacetic1.json
 msgctxt "#31736"
 msgid "Second slideshow from"
-msgstr "第二个幻灯片来源"
+msgstr "第二个幻灯片开始时间"
 
 #/16x9/Content_Settings.xml
 #/extras/templates/controls/controls_copacetic1.json
