@@ -2,10 +2,13 @@
   "mapping": "infoscreen",
   "variables": {
     "infoscreen_albums": {
-      "note": "An artist's album count in the info line (Info_Infoscreens_Label): Discography's items.",
+      "note": "An artist's album count in the info line (Info_Infoscreens_Label): Discography's items, with a + when the rail is full, as its limit caps the count.",
       "index": { "start": 3201 },
       "filter": "equals({rail}, discography)",
-      "values": [ { "condition": "Integer.IsGreater({container}.NumItems,0)", "value": "$INFO[{container}.NumItems]" } ]
+      "values": [
+        { "condition": "Integer.IsEqual({container}.NumItems,{limit})", "value": "{limit}+" },
+        { "condition": "Integer.IsGreater({container}.NumItems,0)", "value": "$INFO[{container}.NumItems]" }
+      ]
     },
     "infoscreen_albums_divider_bold": {
       "index": { "start": 3201 },
