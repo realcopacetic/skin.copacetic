@@ -407,10 +407,14 @@
 		</control>
 		<control type="radiobutton" id="210">
 			<description>Spotlight</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31496]</label>
 		</control>
 		<control type="radiobutton" id="211">
 			<description>Trailers</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31467]</label>
 		</control>
 		<control type="label" id="212">
@@ -419,18 +423,26 @@
 		</control>
 		<control type="radiobutton" id="213">
 			<description>Clearlogos</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31476]</label>
 		</control>
 		<control type="radiobutton" id="214">
 			<description>Keyart</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31498]</label>
 		</control>
 		<control type="radiobutton" id="215">
 			<description>Landscape</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31499]</label>
 		</control>
 		<control type="radiobutton" id="216">
 			<description>Episode thumbnails</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[31477]</label>
 		</control>
 	</include>
@@ -445,15 +457,23 @@
 		</control>
 		<control type="radiobutton" id="222">
 			<description>Search plots</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 		</control>
 		<control type="radiobutton" id="223">
 			<description>Search tags</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 		</control>
 		<control type="radiobutton" id="224">
 			<description>Search biographies</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 		</control>
 		<control type="radiobutton" id="225">
 			<description>Search reviews and labels</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 		</control>
 	</include>
 
