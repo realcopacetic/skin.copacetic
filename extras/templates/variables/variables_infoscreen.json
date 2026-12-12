@@ -5,12 +5,12 @@
       "note": "An artist's album count in the info line (Info_Infoscreens_Label): Discography's items.",
       "index": { "start": 3201 },
       "filter": "equals({rail}, discography)",
-      "values": [ { "value": "$INFO[{container}.NumItems]" } ]
+      "values": [ { "condition": "Integer.IsGreater({container}.NumItems,0)", "value": "$INFO[{container}.NumItems]" } ]
     },
     "infoscreen_albums_divider_bold": {
       "index": { "start": 3201 },
       "filter": "equals({rail}, discography)",
-      "values": [ { "condition": "!String.IsEmpty({container}.NumItems)", "value": "$VAR[Copacetic_Divider_Bold]" } ]
+      "values": [ { "condition": "Integer.IsGreater({container}.NumItems,0)", "value": "$VAR[Copacetic_Divider_Bold]" } ]
     },
     "infoscreen_albums_label": {
       "note": "Album or Albums after that count (core 558, 132).",
@@ -18,7 +18,7 @@
       "filter": "equals({rail}, discography)",
       "values": [
         { "condition": "Integer.IsEqual({container}.NumItems,1)", "value": "$LOCALIZE[558]" },
-        { "value": "$LOCALIZE[132]" }
+        { "condition": "Integer.IsGreater({container}.NumItems,0)", "value": "$LOCALIZE[132]" }
       ]
     },
     "Title_Label_Infoscreen_Widgets": {
