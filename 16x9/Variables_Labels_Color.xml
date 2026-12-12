@@ -71,6 +71,10 @@
 	<variable name="3100_NumItems_Divider_Bold">
 		<value condition="Integer.IsGreater(Container(3100).NumItems,0)">$VAR[Copacetic_Divider_Bold_Dominant]</value>
 	</variable>
+	<variable name="3100_NumItems_Duration_Divider_Bold">
+		<!-- Between a line's leading song count and the duration: needs both, so the line never opens on a divider -->
+		<value condition="Integer.IsGreater(Container(3100).NumItems,0) + !String.IsEmpty(ListItem.Duration)">$VAR[Copacetic_Divider_Bold_Dominant]</value>
+	</variable>
 
 	<!-- The focused container's item: an info rail's, read from its info line (Info_Label_Infoscreen_Widgets) while it has focus -->
 	<variable name="Container_ListItem_Artist_Divider">
