@@ -252,6 +252,7 @@
 	</include>
 
 	<!-- C1's collection mark on a slot whose item is a set or has versions, which the embedded list opens -->
+	<!-- The slot's item is String.IsEqual's first operand: as the second, Omega drops its offset and reads the focus -->
 	<include name="grp_collection_indicator">
 		<include content="Icon_Component_Indicator" condition="Skin.HasSetting(Secondary_List_Enabled)">
 			<param name="visible" value="Container($PARAM[id]).ListItemNoWrap($PARAM[position]).IsCollection | [Container($PARAM[id]).ListItemNoWrap($PARAM[position]).HasVideoVersions + !String.IsEqual(Container($PARAM[id]).ListItemNoWrap($PARAM[position]).Title,Container.FolderName)]" />
