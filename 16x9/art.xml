@@ -192,12 +192,13 @@
 
 	<!-- A move's slot for the item it left, while 9300 holds it: the hook rewrites artwork_item_primary a frame after the pulse. -->
 	<!-- The second arm carries the focus's held slide while 9300 still holds the embedded list's serve (no family). -->
-	<!-- position: the left item's offset from the focus (-1 after a move next); as the focus, none inside a movie's versions -->
+	<!-- position: the left item's offset from the focus (-1 after a move next); like the focus's art, no slide inside a movie's versions -->
+	<!-- The offset item is String.IsEqual's first operand: as the second, Omega drops its offset and reads the focus -->
 	<include name="img_multiart_left">
 		<param name="visible" default="true" />
 		<definition>
 			<include content="img_multiart_unfocused">
-				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + !String.IsEqual(Container.FolderName,Container($PARAM[id]).ListItem($PARAM[position]).Title) + [$PARAM[visible]]" />
+				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + !String.IsEqual(Container($PARAM[id]).ListItem($PARAM[position]).Title,Container.FolderName) + [$PARAM[visible]]" />
 				<nested />
 			</include>
 		</definition>
@@ -253,7 +254,7 @@
 	<!-- C1's collection mark on a slot whose item is a set or has versions, which the embedded list opens -->
 	<include name="grp_collection_indicator">
 		<include content="Icon_Component_Indicator" condition="Skin.HasSetting(Secondary_List_Enabled)">
-			<param name="visible" value="Container($PARAM[id]).ListItemNoWrap($PARAM[position]).IsCollection | [Container($PARAM[id]).ListItemNoWrap($PARAM[position]).HasVideoVersions + !String.IsEqual(Container.FolderName,Container($PARAM[id]).ListItemNoWrap($PARAM[position]).Title)]" />
+			<param name="visible" value="Container($PARAM[id]).ListItemNoWrap($PARAM[position]).IsCollection | [Container($PARAM[id]).ListItemNoWrap($PARAM[position]).HasVideoVersions + !String.IsEqual(Container($PARAM[id]).ListItemNoWrap($PARAM[position]).Title,Container.FolderName)]" />
 			<param name="width" value="$PARAM[width]" />
 		</include>
 	</include>
