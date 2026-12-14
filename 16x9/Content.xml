@@ -523,6 +523,8 @@
 		<control type="radiobutton" id="24">
 			<texturefocus border="62,2,2,2" colordiffuse="unfocused">dialogs/button_underline_except_60_left.png</texturefocus>
 			<description>Mixed</description>
+			<textwidth>660</textwidth>
+			<radioposx>750</radioposx>
 			<label>$LOCALIZE[467]: $LOCALIZE[21459]</label>
 		</control>
 	</include>
