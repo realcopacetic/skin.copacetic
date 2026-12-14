@@ -418,6 +418,7 @@
 					<include content="img_multiart_left" condition="$EXP[multiart_window]">
 						<param name="dir" value="previous" />
 						<param name="id" value="$PARAM[id]" />
+						<param name="position" value="1" />
 					</include>
 					<include content="grp_collection_indicator">
 						<param name="id" value="$PARAM[id]" />
@@ -586,6 +587,7 @@
 					<include content="img_multiart_left" condition="$EXP[multiart_window]">
 						<param name="dir" value="next" />
 						<param name="id" value="$PARAM[id]" />
+						<param name="position" value="-1" />
 					</include>
 					<include content="grp_collection_indicator">
 						<param name="id" value="$PARAM[id]" />
@@ -609,6 +611,7 @@
 					<include content="img_multiart_left" condition="$EXP[multiart_window]">
 						<param name="dir" value="next" />
 						<param name="id" value="$PARAM[id]" />
+						<param name="position" value="-1" />
 					</include>
 					<include content="grp_collection_indicator">
 						<param name="id" value="$PARAM[id]" />
