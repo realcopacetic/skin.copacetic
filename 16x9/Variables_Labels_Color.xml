@@ -66,7 +66,7 @@
 		<value condition="!String.IsEmpty(Container(3100).ListItem.Year)">$VAR[Copacetic_Divider_Bold_Dominant]</value>
 	</variable>
 	<variable name="3100_NumItems_Divider">
-		<value condition="!String.IsEmpty(Container(3100).NumItems)">$VAR[Copacetic_Divider_Dominant]</value>
+		<value condition="Integer.IsGreater(Container(3100).NumItems,0)">$VAR[Copacetic_Divider_Dominant]</value>
 	</variable>
 	<variable name="3100_NumItems_Divider_Bold">
 		<value condition="Integer.IsGreater(Container(3100).NumItems,0)">$VAR[Copacetic_Divider_Bold_Dominant]</value>
@@ -319,7 +319,7 @@
 		<value condition="Control.HasFocus(3100) + String.IsEqual(ListItem.DBType,movie) + !String.IsEmpty(Container(3100).ListItem.Duration)">$VAR[Copacetic_Divider]</value>
 		<value condition="Control.HasFocus(3100) + String.IsEqual(ListItem.DBType,set) + !String.IsEmpty(Container(3100).ListItem.Duration)">$VAR[Copacetic_Divider]</value>
 		<value condition="Control.HasFocus(3100) + String.IsEqual(ListItem.DBType,artist) + !String.IsEmpty(Container(3100).ListItem.Year)">$VAR[Copacetic_Divider]</value>
-		<value condition="ListItem.IsCollection + !String.IsEmpty(Container(3100).NumItems)">$VAR[Copacetic_Divider]</value>
+		<value condition="ListItem.IsCollection + Integer.IsGreater(Container(3100).NumItems,0)">$VAR[Copacetic_Divider]</value>
 		<value condition="String.IsEqual(ListItem.DBType,movie) + !String.IsEmpty(ListItem.Duration)">$VAR[Copacetic_Divider]</value>
 		<value condition="String.IsEqual(ListItem.DBType,tvshow) + !String.IsEmpty(ListItem.Property(WatchedEpisodes))">$VAR[Copacetic_Divider]</value>
 		<value condition="String.IsEqual(ListItem.DBType,season) + !String.IsEmpty(ListItem.Year)">$VAR[Copacetic_Divider]</value>
