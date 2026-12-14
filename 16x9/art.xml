@@ -192,11 +192,12 @@
 
 	<!-- A move's slot for the item it left, while 9300 holds it: the hook rewrites artwork_item_primary a frame after the pulse. -->
 	<!-- The second arm carries the focus's held slide while 9300 still holds the embedded list's serve (no family). -->
+	<!-- position: the left item's offset from the focus (-1 after a move next); as the focus, none inside a movie's versions -->
 	<include name="img_multiart_left">
 		<param name="visible" default="true" />
 		<definition>
 			<include content="img_multiart_unfocused">
-				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + [$PARAM[visible]]" />
+				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + !String.IsEqual(Container.FolderName,Container($PARAM[id]).ListItem($PARAM[position]).Title) + [$PARAM[visible]]" />
 				<nested />
 			</include>
 		</definition>
