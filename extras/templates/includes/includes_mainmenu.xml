@@ -9,9 +9,9 @@
 				<item id="{index}">
 					<label>{label}</label>
 					<onclick>{action}</onclick>
-					<property name="list">{path}</property>
-					<property name="background">{background}</property>
-					<property name="backgroundPlaylist">{background_playlist}</property>
+					<property name="list">{path?}</property>
+					<property name="background">{background?}</property>
+					<property name="backgroundPlaylist">{background_playlist?}</property>
 				</item>
 			</include>
 		</template>
