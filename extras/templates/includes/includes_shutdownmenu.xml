@@ -8,9 +8,9 @@
 			<index start="1" />
 			<include name="shutdownmenu_items">
 				<item id="{index}">
-					<visible>{visible}</visible>
+					<visible>{visible?}</visible>
 					<label>{label}</label>
-					<onclick condition="{close_condition}">Dialog.Close(all)</onclick>
+					<onclick condition="{close_condition?}">Dialog.Close(all)</onclick>
 					<onclick>{action}</onclick>
 				</item>
 			</include>

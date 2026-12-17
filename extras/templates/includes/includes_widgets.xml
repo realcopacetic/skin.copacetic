@@ -11,7 +11,7 @@
 				<include content="Widget_List">
 					<param name="bypass_min_items" value="{bypass_min_items}" />
 					<param name="click_action" value="{click_action}" />
-					<param name="content" value="{content}{xsp}" />
+					<param name="content" value="{content?}{xsp?}" />
 					<param name="hidden_focus" value="{hidden_focus}" />
 					<param name="id" value="{index}" />
 					<param name="limit" value="{limit}" />
@@ -20,7 +20,7 @@
 					<param name="row_autoscroll" value="{autoscroll}" />
 					<param name="sortby" value="{sortby}" />
 					<param name="sortorder" value="{sortorder}" />
-					<param name="target" value="{target}" />
+					<param name="target" value="{target?}" />
 					<param name="use_custom_click" value="{use_custom_click}" />
 					<param name="widget_type" value="Home_Row" />
 				</include>
