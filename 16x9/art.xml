@@ -198,7 +198,7 @@
 		<param name="visible" default="true" />
 		<definition>
 			<include content="img_multiart_unfocused">
-				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + !String.IsEqual(Container($PARAM[id]).ListItem($PARAM[position]).Title,Container.FolderName) + [$PARAM[visible]]" />
+				<param name="visible" value="Container($PARAM[id]).On$PARAM[dir] + $EXP[multiart_item_current] + [[!String.IsEmpty(Container(9300).ListItem.Art(multiart)) + String.StartsWith(Container(9300).ListItem.Property(identity),$PARAM[id]/) + String.IsEqual(Container(9300).ListItem.Property($PARAM[dir]_pos),Container($PARAM[id]).CurrentItem)] | [$EXP[multiart_slide_current] + String.IsEmpty(Container(9300).ListItem.Art(multiart))]] + ![Container($PARAM[id]).ListItem($PARAM[position]).HasVideoVersions + String.IsEqual(Container($PARAM[id]).ListItem($PARAM[position]).Title,Container.FolderName)] + [$PARAM[visible]]" />
 				<nested />
 			</include>
 		</definition>
