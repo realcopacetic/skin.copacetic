@@ -2,10 +2,22 @@
 <includes>
 
 	<variable name="AudioCodec_Flag">
+		<value condition="VideoPlayer.IsFullscreen + [String.IsEqual(VideoPlayer.AudioCodec,truehd_atmos) | String.IsEqual(VideoPlayer.AudioCodec,eac3_ddp_atmos)]">flags/audio/atmos.png</value>
+		<value condition="VideoPlayer.IsFullscreen + [String.IsEqual(VideoPlayer.AudioCodec,dtshd_ma_x) | String.IsEqual(VideoPlayer.AudioCodec,dtshd_ma_x_imax)]">flags/audio/dtshd_ma.png</value>
+		<value condition="VideoPlayer.IsFullscreen + String.IsEqual(VideoPlayer.AudioCodec,dtshd_hra)">flags/audio/dtshd.png</value>
+		<value condition="VideoPlayer.IsFullscreen + [String.IsEqual(VideoPlayer.AudioCodec,dts_es) | String.IsEqual(VideoPlayer.AudioCodec,dts_96_24) | String.IsEqual(VideoPlayer.AudioCodec,dts_express)]">flags/audio/dts.png</value>
+		<value condition="VideoPlayer.IsFullscreen + String.Contains(VideoPlayer.AudioCodec,aac)">flags/audio/aac.png</value>
+		<value condition="VideoPlayer.IsFullscreen + String.StartsWith(VideoPlayer.AudioCodec,pcm)">flags/audio/pcm.png</value>
 		<value condition="VideoPlayer.IsFullscreen + !String.IsEmpty(VideoPlayer.AudioCodec)">$INFO[VideoPlayer.AudioCodec,flags/audio/,.png]</value>
 		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.DTS-HD.MA)">flags/audio/dtshd_ma.png</value>
 		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.EAC3)">flags/audio/eac3.png</value>
 		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.DD) | String.Contains(Player.FilenameAndPath,.AC3)">flags/audio/ac3.png</value>
+		<value condition="String.IsEqual(ListItem.AudioCodec,truehd_atmos) | String.IsEqual(ListItem.AudioCodec,eac3_ddp_atmos)">flags/audio/atmos.png</value>
+		<value condition="String.IsEqual(ListItem.AudioCodec,dtshd_ma_x) | String.IsEqual(ListItem.AudioCodec,dtshd_ma_x_imax)">flags/audio/dtshd_ma.png</value>
+		<value condition="String.IsEqual(ListItem.AudioCodec,dtshd_hra)">flags/audio/dtshd.png</value>
+		<value condition="String.IsEqual(ListItem.AudioCodec,dts_es) | String.IsEqual(ListItem.AudioCodec,dts_96_24) | String.IsEqual(ListItem.AudioCodec,dts_express)">flags/audio/dts.png</value>
+		<value condition="String.Contains(ListItem.AudioCodec,aac)">flags/audio/aac.png</value>
+		<value condition="String.StartsWith(ListItem.AudioCodec,pcm)">flags/audio/pcm.png</value>
 		<value condition="!String.IsEmpty(ListItem.AudioCodec)">$INFO[ListItem.AudioCodec,flags/audio/,.png]</value>
 		<value condition="String.Contains(ListItem.FilenameAndPath,.DTS-HD.MA)">flags/audio/dtshd_ma.png</value>
 		<value condition="String.Contains(ListItem.FilenameAndPath,.EAC3)">flags/audio/eac3.png</value>
