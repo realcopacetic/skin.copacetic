@@ -11,7 +11,7 @@
 		<value condition="VideoPlayer.IsFullscreen + !String.IsEmpty(VideoPlayer.AudioCodec)">$INFO[VideoPlayer.AudioCodec,flags/audio/,.png]</value>
 		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.DTS-HD.MA)">flags/audio/dtshd_ma.png</value>
 		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.EAC3)">flags/audio/eac3.png</value>
-		<value condition="VideoPlayer.IsFullscreen + String.Contains(Player.FilenameAndPath,.DD) | String.Contains(Player.FilenameAndPath,.AC3)">flags/audio/ac3.png</value>
+		<value condition="VideoPlayer.IsFullscreen + [String.Contains(Player.FilenameAndPath,.DD) | String.Contains(Player.FilenameAndPath,.AC3)]">flags/audio/ac3.png</value>
 		<value condition="String.IsEqual(ListItem.AudioCodec,truehd_atmos) | String.IsEqual(ListItem.AudioCodec,eac3_ddp_atmos)">flags/audio/atmos.png</value>
 		<value condition="String.IsEqual(ListItem.AudioCodec,dtshd_ma_x) | String.IsEqual(ListItem.AudioCodec,dtshd_ma_x_imax)">flags/audio/dtshd_ma.png</value>
 		<value condition="String.IsEqual(ListItem.AudioCodec,dtshd_hra)">flags/audio/dtshd.png</value>
