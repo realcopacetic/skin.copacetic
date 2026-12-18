@@ -102,17 +102,17 @@
     "container_scrolling_widgets_{index}": {
       "note": "A Home row's own scroll names (strip.xml, billboard.xml, reel.xml, through Home_Row_Layout's region): Home's latches, held for every row, while the row's own move latch holds too (widgets_move_latches), so a row reached during another row's latch stays still.",
       "index": { "start": 3201 },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "rules": [ { "type": "append", "value": "$EXP[container_scrolling_widgets] + Control.IsVisible({index+2102})" } ]
     },
     "container_scrolling_widgets_{index}_next": {
       "index": { "start": 3201 },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "rules": [ { "type": "append", "value": "Control.IsVisible(5002) + Control.IsVisible({index+2102})" } ]
     },
     "container_scrolling_widgets_{index}_prev": {
       "index": { "start": 3201 },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "rules": [ { "type": "append", "value": "Control.IsVisible(5001) + Control.IsVisible({index+2102})" } ]
     },
     "container_scrolling_{region}_next": {
