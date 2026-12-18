@@ -103,7 +103,7 @@
 			<param name="type" value="WindowOpen" />
 			<param name="time" value="1x" />
 			<param name="delay" value="1.5x" />
-			<param name="condition" value="![Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]" />
+			<param name="condition" value="!$EXP[settings_window_previous]" />
 			<param name="reversible" value="true" />
 		</include>
 		<include content="fade_animation">
@@ -119,7 +119,7 @@
 			<param name="type" value="WindowOpen" />
 			<param name="time" value="1x" />
 			<param name="delay" value="3x" />
-			<param name="condition" value="![Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]" />
+			<param name="condition" value="!$EXP[settings_window_previous]" />
 			<param name="reversible" value="true" />
 		</include>
 		<include content="fade_animation">
