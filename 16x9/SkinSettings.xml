@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
-	<!-- skinsettings: a shell under the helper's editor (copaceticsettings.xml), which draws Skin settings. The condition
-		stops onload running again (LOAD_EVERY_TIME) while that editor is closing. The cover shows on the way in only from another
-		settings window, where neither it nor the editor fades in; from anywhere else the editor's own fade brings the panel -->
-	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + [Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]">ClearProperty(editor_shown,skinsettings)</onload>
-	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + ![Window.Previous(skinsettings) | Window.Previous(interfacesettings) | Window.Previous(mediasettings) | Window.Previous(playersettings) | Window.Previous(systemsettings) | Window.Previous(servicesettings) | Window.Previous(gamesettings) | Window.Previous(pvrsettings) | Window.Previous(profiles) | Window.Previous(systeminfo) | Window.Previous(filemanager)]">SetProperty(editor_shown,true,skinsettings)</onload>
+	<!-- A shell under the helper's editor (copaceticsettings.xml); the condition stops onload rerunning (LOAD_EVERY_TIME) as it closes.
+		The cover shows only coming from another settings window, where nothing fades in; elsewhere the editor's own fade brings the panel -->
+	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + $EXP[settings_window_previous]">ClearProperty(editor_shown,skinsettings)</onload>
+	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name)) + !$EXP[settings_window_previous]">SetProperty(editor_shown,true,skinsettings)</onload>
 	<onload condition="String.IsEmpty(Window(home).Property(active_editor_name))">RunScript(script.copacetic.helper,action=dynamic_settings_window,host=skinsettings,host_focus=3001,mapping=copacetic1,name=copaceticsettings,optional_buttons=none)</onload>
 	<onunload>ClearProperty(settings_Passthrough,home)</onunload>
 	<backgroundcolor>dark</backgroundcolor>
