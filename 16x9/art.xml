@@ -125,8 +125,8 @@
 	</include>
 
 	<include name="tpl_art_transition">
-		<param name="texture_probe_destination" default="6311" />
-		<param name="texture_probe_source" default="6312" />
+		<param name="texture_probe_destination" />
+		<param name="texture_probe_source" />
 		<param name="zoom_start" default="100" /><!-- C1: fade only. C2 zooms from 108, which spills past a berth with no mask (backlog N30) -->
 		<definition>
 			<include content="img_art">
