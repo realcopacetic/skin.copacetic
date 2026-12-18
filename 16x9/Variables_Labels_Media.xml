@@ -947,15 +947,6 @@
 		<value condition="ListItem.IsCollection + !String.IsEqual(ListItem.Overlay,OverlayWatched.png)">$INFO[Container(9500).ListItem.Property(unwatchedepisodes)]</value>
 	</variable>
 
-	<variable name="Viewtype_Label">
-		<!-- Billboard / Showcase / Strip / Grid / List -->
-		<value condition="Control.IsVisible(501)">$LOCALIZE[31001]</value>
-		<value condition="Control.IsVisible(502)">$LOCALIZE[31002]</value>
-		<value condition="Control.IsVisible(504)">$LOCALIZE[31003]</value>
-		<value condition="Control.IsVisible(505)">$LOCALIZE[31004]</value>
-		<value>$LOCALIZE[535]</value>
-	</variable>
-
 	<variable name="Video_Decoder_Type_Label">
 		<value condition="Player.Process(videohwdecoder)">HW</value>
 		<value>SW</value>
