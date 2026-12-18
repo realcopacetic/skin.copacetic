@@ -122,6 +122,7 @@
 				<include content="tpl_art_focused"><!-- static -->
 					<param name="height" value="$PARAM[height]" />
 					<param name="id" value="$PARAM[id]" />
+					<param name="multiart_overlay" value="false" />
 					<param name="position" value="0" />
 					<param name="texture_stub" value="$PARAM[texture_stub]_base" />
 					<param name="width" value="$PARAM[width]" />
