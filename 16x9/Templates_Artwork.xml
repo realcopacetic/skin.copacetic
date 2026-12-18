@@ -183,19 +183,17 @@
 
 	<include name="ListIcon_Static_Focused">
 		<param name="visible" default="true" />
-		<param name="position" default="0" />
 		<param name="left" default="0" />
 		<param name="top" default="0" />
 		<param name="width" default="100%" />
 		<param name="height" default="100%" />
-		<param name="container" default="Container" />
 		<param name="indicator" default="true" />
 		<param name="id" /><!-- the container: the multiart cursor's prefix -->
 		<param name="multiart" /><!-- the slide may show: the overlay's and the darken's condition -->
 		<definition>
 			<control type="group">
 				<visible>$PARAM[visible]</visible>
-				<visible>![String.IsEmpty($PARAM[container].ListItemNoWrap($PARAM[position]).Art(thumb)) + String.IsEmpty($PARAM[container].ListItemNoWrap($PARAM[position]).Label)] | Window.Is(loginscreen) | Window.Is(videobookmarks) | $EXP[ListView_IsVisible] | $EXP[BillboardView_IsVisible]</visible>
+				<visible>![String.IsEmpty(Container.ListItemNoWrap(0).Art(thumb)) + String.IsEmpty(Container.ListItemNoWrap(0).Label)] | Window.Is(loginscreen) | Window.Is(videobookmarks) | $EXP[ListView_IsVisible] | $EXP[BillboardView_IsVisible]</visible>
 				<left>$PARAM[left]</left>
 				<top>$PARAM[top]</top>
 				<width>$PARAM[width]</width>
@@ -215,7 +213,7 @@
 				</include>
 				<nested />
 				<include content="Icon_Component_Indicator" condition="Skin.HasSetting(Secondary_List_Enabled) + $PARAM[indicator]">
-					<param name="visible" value="$PARAM[container].ListItemNoWrap($PARAM[position]).IsCollection | [$PARAM[container].ListItemNoWrap($PARAM[position]).HasVideoVersions + !String.IsEqual(Container.FolderName,$PARAM[container].ListItemNoWrap($PARAM[position]).Title)]" />
+					<param name="visible" value="Container.ListItemNoWrap(0).IsCollection | [Container.ListItemNoWrap(0).HasVideoVersions + !String.IsEqual(Container.FolderName,Container.ListItemNoWrap(0).Title)]" />
 				</include>
 			</control>
 		</definition>
