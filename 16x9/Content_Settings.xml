@@ -312,8 +312,8 @@
 		</control>
 		<control type="radiobutton" id="1355">
 			<description>Add movement</description>
-			<label>$LOCALIZE[31441]</label>
 			<visible>$EXP[skinsettings_Category_Views]</visible>
+			<label>$LOCALIZE[31441]</label>
 		</control>
 		<control type="label" id="1330">
 			<description>Grid</description>
@@ -363,8 +363,8 @@
 		</control>
 		<control type="radiobutton" id="1402">
 			<description>Show unwatched episodes count</description>
-			<label>$LOCALIZE[31451]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31451]</label>
 		</control>
 		<!-- Age rating flags: rating_system, a select over the systems; the helper shows the pick as label2 -->
 		<control type="button" id="1403">
@@ -374,8 +374,8 @@
 		</control>
 		<control type="radiobutton" id="1404">
 			<description>Scroll by sort letter</description>
-			<label>$LOCALIZE[31453]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31453]</label>
 		</control>
 		<include content="viewsettings_Slider_Row">
 			<param name="id" value="1405" />
@@ -393,8 +393,8 @@
 		</control>
 		<control type="radiobutton" id="1407">
 			<description>Disable star ratings</description>
-			<label>$LOCALIZE[31485]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31485]</label>
 		</control>
 		<control type="label" id="1408">
 			<description>Video Player</description>
@@ -416,13 +416,13 @@
 		</control>
 		<control type="radiobutton" id="1424">
 			<description>Disable video information label during playback</description>
-			<label>$LOCALIZE[31713]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31713]</label>
 		</control>
 		<control type="radiobutton" id="1426">
 			<description>Prefer time remaining to video duration in player seek bar</description>
-			<label>$LOCALIZE[31718]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31718]</label>
 		</control>
 		<!-- Play next: its switch, then two cycles (the helper shows each value as label2) and the card's artwork slider, which the
 			helper hides while it's off -->
@@ -451,8 +451,8 @@
 		</include>
 		<control type="radiobutton" id="1412">
 			<description>Show info on pause screen</description>
-			<label>$LOCALIZE[31456]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31456]</label>
 		</control>
 		<control type="label" id="1413">
 			<description>Visualisation</description>
@@ -462,8 +462,8 @@
 		</control>
 		<control type="radiobutton" id="1414">
 			<description>Enable background fanart</description>
-			<label>$LOCALIZE[31480]</label>
 			<visible>$EXP[skinsettings_Category_Customisations]</visible>
+			<label>$LOCALIZE[31480]</label>
 		</control>
 		<include content="viewsettings_Slider_Row">
 			<param name="id" value="1415" />
