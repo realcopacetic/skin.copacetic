@@ -5,10 +5,10 @@
 		<!-- One view's container then art: each loads only in a window where some content type picks the view -->
 		<template>
 			<include name="blk_media_view_{layout}">
-				<include content="{view}View_Container" condition="$EXP[layout_{layout}_include_$PARAM[window]]">
+				<include content="{view}View_Container">
 					<param name="visible" value="$EXP[layout_{layout}_visible_$PARAM[window]]" />
 				</include>
-				<include content="{view}View_Media" condition="$EXP[layout_{layout}_include_$PARAM[window]]">
+				<include content="{view}View_Media">
 					<param name="secondary" value="$PARAM[secondary]" />
 					<param name="window" value="$PARAM[window]" />
 				</include>
@@ -18,7 +18,7 @@
 			since the builder repeats each child of a template on its own -->
 		<template>
 			<include name="blk_media_views">
-				<include content="blk_media_view_{layout}">
+				<include content="blk_media_view_{layout}" condition="$EXP[layout_{layout}_include_$PARAM[window]]">
 					<param name="secondary" value="$PARAM[secondary]" />
 					<param name="window" value="$PARAM[window]" />
 				</include>
