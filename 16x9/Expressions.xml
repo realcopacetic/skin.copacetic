@@ -235,7 +235,7 @@
 	<expression name="ShowcaseView_Widget_Home_IsVisible">$EXP[ShowcaseView_Display_IsPosters_Widget_Home] | $EXP[ShowcaseView_Display_IsSquare_Widget_Home]</expression>
 	<expression name="ShowcaseView_Widget_Infoscreen_IsVisible">$EXP[ShowcaseView_Display_IsPosters_Widget_Infoscreen] | $EXP[ShowcaseView_Display_IsSquare_Widget_Infoscreen]</expression>
 	<!-- Display: Posters -->
-	<expression name="ShowcaseView_Display_IsPosters">[$EXP[ShowcaseView_Media_IsVisible] + [$EXP[display_posters_visible] | Container.Content(actors)]] | $EXP[ShowcaseView_Display_IsPosters_Widget]</expression>
+	<expression name="ShowcaseView_Display_IsPosters">[$EXP[ShowcaseView_Media_IsVisible] + $EXP[display_posters_visible]] | $EXP[ShowcaseView_Display_IsPosters_Widget]</expression>
 	<expression name="ShowcaseView_Display_IsPosters_Widget">$EXP[ShowcaseView_Display_IsPosters_Widget_Home] | $EXP[ShowcaseView_Display_IsPosters_Widget_Infoscreen]</expression>
 	<!-- Display: Square -->
 	<expression name="ShowcaseView_Display_IsSquare">[$EXP[ShowcaseView_Media_IsVisible] + $EXP[display_square_visible]] | $EXP[ShowcaseView_Display_IsSquare_Widget]</expression>
