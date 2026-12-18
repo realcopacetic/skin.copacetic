@@ -6,7 +6,7 @@
       "index": {
         "start": 3201
       },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "values": [
         [
           {
@@ -113,7 +113,7 @@
       "index": {
         "start": 3201
       },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "values": [
         {
           "condition": "$EXP[Scrollbar_HasFocus]",
@@ -180,7 +180,7 @@
       "index": {
         "start": 3201
       },
-      "filter": "In({widget_preset}, [in_progress, next_up, latest_movies, random_movies, latest_tvshows, random_tvshows, latest_albums, recent_albums, random_albums, liked_songs, favourites, custom])",
+      "filter": "{slot_filter}",
       "outputs": {
         "background": "Home_Scroll_Widget_Background_Color",
         "focused": "Home_Scroll_Widget_Focused_Color"
