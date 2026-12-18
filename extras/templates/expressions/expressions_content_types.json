@@ -216,7 +216,7 @@
           "value": "[!{@windows:{window}.window_visible} + {condition}]"
         },
         {
-          "condition": "In({display}, [posters, fanart, square]) + equals({item}, poster) + In({content_type}, [program_folders, program_files, favourites])",
+          "condition": "In({display}, [posters, fanart, square]) + equals({item}, poster) + equals({content_type}, favourites)",
           "type": "append",
           "value": "[!{@windows:{window}.window_visible} + {condition}]"
         }
