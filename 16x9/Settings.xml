@@ -9,7 +9,7 @@
 	<backgroundcolor>dark</backgroundcolor>
 	<controls>
 		<include content="Focus_Setter">
-			<param name="target_id" value="ReplaceWindowAndFocus(skinsettings,4010)" />
+			<param name="target_id" value="ReplaceWindow(skinsettings)" />
 		</include>
 		<include content="Background_Multiart_Global">
 			<param name="fadein_animation_condition" value="!$EXP[Background_FadeIn_Exceptions]" />
