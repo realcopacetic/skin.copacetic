@@ -11,6 +11,7 @@
 		</definition>
 	</include>
 
+	<!-- Click actions -->
 	<include name="ClickAction_Infoscreen_Open">
 		<definition>
 			<onclick condition="Integer.IsGreater(Container($PARAM[id]).ListItem.DBID,0) + !String.IsEqual(Container($PARAM[id]).ListItem.DBID,Window.Property(SelectedItem))">SetProperty(Breadcrumb_GoToNext,true)</onclick>
@@ -31,7 +32,6 @@
 		</definition>
 	</include>
 
-	<!-- Click actions -->
 	<include name="ClickAction_Blank">
 		<control type="group" />
 	</include>
