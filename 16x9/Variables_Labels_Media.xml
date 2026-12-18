@@ -905,7 +905,6 @@
 		<value condition="Container.Content(videos)">$INFO[ListItem.Artist]</value>
 		<value condition="$EXP[Container_Plugin_Empty] + $EXP[GridView_IsVisible]">$INFO[ListItem.Label]</value>
 		<value condition="Container.Content() + $EXP[GridView_IsVisible]">$INFO[ListItem.Label]</value>
-		<value condition="Window.Is(skinsettings)">$LOCALIZE[31472]</value>
 		<value condition="Window.Is(interfacesettings)">$LOCALIZE[14206]</value>
 		<value condition="Window.Is(mediasettings)">$LOCALIZE[14211]</value>
 		<value condition="Window.Is(playersettings)">$LOCALIZE[14200]</value>

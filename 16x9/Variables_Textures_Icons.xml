@@ -34,7 +34,6 @@
 	</variable>
 
 	<variable name="SettingsCategory_Icon_Texture">
-		<value condition="Window.Is(skinsettings)">settings/Copacetic_focused_60.png</value>
 		<value condition="Window.Is(interfacesettings)">settings/Interface_focused_60.png</value>
 		<value condition="Window.Is(mediasettings)">settings/Media_focused_60.png</value>
 		<value condition="Window.Is(playersettings)">settings/Player_focused_60.png</value>
