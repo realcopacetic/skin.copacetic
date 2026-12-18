@@ -343,6 +343,12 @@
 		<include content="editor_Hidden" />
 	</include>
 
+	<include name="editor_Description_Hidden">
+		<include content="Hidden_Components">
+			<control type="textbox" id="6" /> <!-- the editor's description, which the view and keyboard editors don't show -->
+		</include>
+	</include>
+
 	<include name="editor_Hidden">
 		<!-- Move down, Move up, Add and Delete, drawn in the list's focused row; Up and Down on them move the list (the helper's onAction).
 			The moves are enabled by the skin, as the helper does, but on the frame the row moves, so the drawn buttons change with it -->
@@ -379,12 +385,6 @@
 		</include>
 		<include content="Focus_Setter">
 			<param name="target_id" value="SetFocus(50,1,absolute)" />
-		</include>
-	</include>
-
-	<include name="editor_Description_Hidden">
-		<include content="Hidden_Components">
-			<control type="textbox" id="6" /> <!-- the editor's description, which the view and keyboard editors don't show -->
 		</include>
 	</include>
 
