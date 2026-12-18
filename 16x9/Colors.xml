@@ -70,9 +70,6 @@
 	<variable name="Notification_Widget_Icon_Color">
 		<value condition="[Window.IsVisible(volumebar) | $EXP[Music_Player_IsVisible]] + $EXP[ShowcaseView_Display_IsPosters] + !$EXP[ShowcaseView_Details_Off]">light</value>
 		<value condition="[Window.IsVisible(volumebar) | $EXP[Music_Player_IsVisible]] + [$EXP[ListView_IsVisible] | $EXP[StripView_IsVisible] | $EXP[GridView_IsVisible]]">light</value>
-		<value>$VAR[Notification_Widget_Label_Color]</value>
-	</variable>
-	<variable name="Notification_Widget_Label_Color">
 		<value>$VAR[Breadcrumb_Label_Color]</value>
 	</variable>
 	<variable name="Time_Widget_Label_Color">
@@ -83,7 +80,7 @@
 	<variable name="Volume_Focused_Color">
 		<value condition="$EXP[Music_Player_HasArt]">light</value>
 		<value condition="!$EXP[Infoscreen_IsVisible] + !Window.IsVisible(home) + [$EXP[ListView_Display_IsThumbnails] | $EXP[StripView_IsVisible] | $EXP[GridView_IsVisible]]">light</value>
-		<value>$VAR[Notification_Widget_Label_Color]</value>
+		<value>$VAR[Breadcrumb_Label_Color]</value>
 	</variable>
 
 	<variable name="Common_List_Info_Label_Color">
