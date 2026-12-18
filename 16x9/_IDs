@@ -84,6 +84,8 @@ CHECKERS
 6004          Info label empty
 6005-7        Variable title label lengths
 6021          Star rating checker  
+6253+         Search rail preview probe, rail id + 3052 (generated, prb_search_preview): read by search_preview_{index}
+6263+         Search rail preview probe's last frame, rail id + 3062 (generated, prb_search_preview): holds 6253+ while its rail reloads
 6300          Background art checker
 6303          Studio flag empty
 6304          MPAA flag empty
