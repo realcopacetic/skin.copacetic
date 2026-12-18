@@ -85,7 +85,7 @@
       "rules": [ { "condition": "equals({art_landscape}, true) + not equals({layout}, Billboard)", "type": "append", "value": "{focused}" } ]
     },
     "container_scrolling_{region}": {
-      "note": "A Strip rail's scroll names (strip.xml): each rail window's User_Scroll_Delay latches, 5001 prev and 5002 next, as container_scrolling_primary reads them.",
+      "note": "A Strip rail's scroll names (strip.xml): each rail window's User_Scroll_Delay latches, 5001 prev and 5002 next, as container_scrolling_primary reads them. Home's rows read container_scrolling_widgets through container_scrolling_widgets_{index}.",
       "templates_from": [ "widgets", "search", "infoscreen" ],
       "index": { "start": 3201 },
       "rules": [
