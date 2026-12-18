@@ -11,16 +11,16 @@
       <control type="fadelabel" id="3401">
         <include content="Hidden_Control" />
         <font>Body</font>
-        <nested />
-        <include content="multiart_fanart_infos">
-          <param name="art" value="$PARAM[art]" />
-          <param name="info" value="$PARAM[info]" />
-        </include>
         <randomize>true</randomize>
         <pauseatend>$PARAM[transition_time]</pauseatend>
         <scroll>false</scroll>
         <scrollout>false</scrollout>
         <resetonlabelchange>true</resetonlabelchange>
+        <nested />
+        <include content="multiart_fanart_infos">
+          <param name="art" value="$PARAM[art]" />
+          <param name="info" value="$PARAM[info]" />
+        </include>
       </control>
     </definition>
   </include>
