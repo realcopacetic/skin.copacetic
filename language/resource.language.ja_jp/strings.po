@@ -5,15 +5,15 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2023-12-12 14:12+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-16 16:04+0000\n"
+"Last-Translator: yohru <yohru7@gmail.com>\n"
 "Language-Team: Japanese <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-copacetic/ja_jp/>\n"
 "Language: ja_jp\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.2.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "A real good time with your media."
@@ -74,7 +74,7 @@ msgstr "正方形"
 # Common
 msgctxt "#31031"
 msgid "Spotlight"
-msgstr ""
+msgstr "スポットライト"
 
 # Common
 msgctxt "#31032"
@@ -477,7 +477,7 @@ msgstr ""
 # /16x9/Variables_Labels_Media.xml
 msgctxt "#31308"
 msgid "Timeshift"
-msgstr ""
+msgstr "タイムシフト"
 
 # /16x9/Variables_Labels_Media.xml
 msgctxt "#31309"
@@ -790,12 +790,12 @@ msgstr ""
 # /16x9/Content_Settings.xml
 msgctxt "#31732"
 msgid "seconds"
-msgstr ""
+msgstr "秒"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31733"
 msgid "minutes"
-msgstr ""
+msgstr "分"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31527"
@@ -955,12 +955,12 @@ msgstr ""
 # /16x9/Content_Settings.xml
 msgctxt "#31724"
 msgid "Clock"
-msgstr ""
+msgstr "時計"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31725"
 msgid "None"
-msgstr ""
+msgstr "なし"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31726"
@@ -1300,12 +1300,12 @@ msgstr ""
 # /16x9/Content_Settings.xml
 msgctxt "#31829"
 msgid "Large"
-msgstr ""
+msgstr "大きい"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31830"
 msgid "Small"
-msgstr ""
+msgstr "小さく"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31482"
