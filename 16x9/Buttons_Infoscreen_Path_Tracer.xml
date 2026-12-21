@@ -23,7 +23,9 @@
 				<visible allowhiddenfocus="true">false</visible>
 				<!-- update container with previous path -->
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),01) + String.Contains(Window.Property(ContainerPath_00),db://)">Container.Update($INFO[Window.Property(ContainerPath_00)],replace)</onfocus>
-				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),02) + String.Contains(Window.Property(ContainerPath_01),db://)">Container.Update($INFO[Window.Property(ContainerPath_01)],replace)</onfocus>
+				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),02) + String.Contains(Window.Property(ContainerPath_01),db://) + String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))">Container.Update($INFO[Window.Property(ContainerPath_01)],replace)</onfocus>
+				<!-- The helper builds the xsp path an & or + would break, and sets the return's properties and closes the dialog only if the title is found -->
+				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),02) + !String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))">RunScript(script.copacetic.helper,action=library_open,dbtype=$INFO[Window.Property(Breadcrumb_FirstDBType)],dbid=$INFO[Window.Property(Breadcrumb_FirstDBID)],focus=6001,onfound=ClearProperty(ContainerPath_02,$PARAM[window])|SetProperty(Breadcrumb_GoToPrevious,true,$PARAM[window])|SetProperty(Infoscreen_Transition,true,home))</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),03) + String.Contains(Window.Property(ContainerPath_02),db://)">Container.Update($INFO[Window.Property(ContainerPath_02)],replace)</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),04) + String.Contains(Window.Property(ContainerPath_03),db://)">Container.Update($INFO[Window.Property(ContainerPath_03)],replace)</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),05) + String.Contains(Window.Property(ContainerPath_04),db://)">Container.Update($INFO[Window.Property(ContainerPath_04)],replace)</onfocus>
@@ -34,7 +36,7 @@
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),10) + String.Contains(Window.Property(ContainerPath_09),db://)">Container.Update($INFO[Window.Property(ContainerPath_09)],replace)</onfocus>
 				<!-- clear previous path following update -->
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),01)">ClearProperty(ContainerPath_01,$PARAM[window])</onfocus>
-				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),02)">ClearProperty(ContainerPath_02,$PARAM[window])</onfocus>
+				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),02) + String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))">ClearProperty(ContainerPath_02,$PARAM[window])</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),03)">ClearProperty(ContainerPath_03,$PARAM[window])</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),04)">ClearProperty(ContainerPath_04,$PARAM[window])</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),05)">ClearProperty(ContainerPath_05,$PARAM[window])</onfocus>
@@ -47,12 +49,12 @@
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),01)">ClearProperty(Breadcrumb_Level,$PARAM[window])</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),01)">ClearProperty(Infoscreen_Transition,home)</onfocus>
 				<!-- set properties if not last loop -->
-				<onfocus condition="!String.IsEqual(Window.Property(Breadcrumb_Level),01)">SetProperty(Breadcrumb_GoToPrevious,true,$PARAM[window])</onfocus>
-				<onfocus condition="!String.IsEqual(Window.Property(Breadcrumb_Level),01)">SetProperty(Infoscreen_Transition,true,home)</onfocus>
+				<onfocus condition="!String.IsEqual(Window.Property(Breadcrumb_Level),01) + ![String.IsEqual(Window.Property(Breadcrumb_Level),02) + !String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))]">SetProperty(Breadcrumb_GoToPrevious,true,$PARAM[window])</onfocus>
+				<onfocus condition="!String.IsEqual(Window.Property(Breadcrumb_Level),01) + ![String.IsEqual(Window.Property(Breadcrumb_Level),02) + !String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))]">SetProperty(Infoscreen_Transition,true,home)</onfocus>
 				<!-- set exit routes -->
-				<onfocus>Dialog.Close(all,true)</onfocus>
+				<onfocus condition="![String.IsEqual(Window.Property(Breadcrumb_Level),02) + !String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))]">Dialog.Close(all,true)</onfocus>
 				<onfocus condition="String.IsEqual(Window.Property(Breadcrumb_Level),01) + !String.IsEmpty(Window(home).Property(Origin))">ActivateWindow(home)</onfocus>
-				<onfocus condition="String.Contains(Window($PARAM[window]).Property(ContainerPath_01),db://)">SetFocus(6001)</onfocus>
+				<onfocus condition="String.Contains(Window($PARAM[window]).Property(ContainerPath_01),db://) + ![String.IsEqual(Window.Property(Breadcrumb_Level),02) + !String.IsEmpty(Window.Property(Breadcrumb_FirstDBID))]">SetFocus(6001)</onfocus>
 			</control>
 		</definition>
 	</include>
