@@ -104,6 +104,8 @@
               { "field": "tag", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ], "gate": "query_tag" }
             ]
           },
+          "limit": 30,
+          "order": { "method": "votes", "direction": "descending" },
           "type": "tvshows"
         }
       },
@@ -127,6 +129,8 @@
               { "field": "plot", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ], "gate": "query_plot" }
             ]
           },
+          "limit": 30,
+          "order": { "method": "votes", "direction": "descending" },
           "type": "episodes"
         }
       },
@@ -153,6 +157,8 @@
               { "field": "tag", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ], "gate": "query_tag" }
             ]
           },
+          "limit": 30,
+          "order": { "method": "year", "direction": "descending" },
           "type": "musicvideos"
         }
       },
@@ -174,6 +180,8 @@
               { "field": "biography", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ], "gate": "query_biography" }
             ]
           },
+          "limit": 30,
+          "order": { "method": "artist", "direction": "ascending" },
           "type": "artists"
         }
       },
@@ -197,30 +205,22 @@
               { "field": "review", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ], "gate": "query_review" }
             ]
           },
+          "limit": 30,
+          "order": { "method": "album", "direction": "ascending" },
           "type": "albums"
         }
       },
       "songs": {
         "label": "$LOCALIZE[134]",
         "target": "music",
-        "content": "musicdb://songs/",
+        "content": "plugin://script.copacetic.helper/?info=search_songs&limit=30&query=$INFO[Window(home).Property(search_query)]",
         "sortby": "title",
         "sortorder": "ascending",
         "layout": "Strip",
         "art": "Square",
         "use_custom_click": "true",
         "click_action": "Play_All_Songs",
-        "xsp": {
-          "rules": {
-            "or": [
-              { "field": "title", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ] },
-              { "field": "album", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ] },
-              { "field": "artist", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ] },
-              { "field": "genre", "operator": "contains", "value": [ "$ESCINFO[Window(home).Property(search_query)]" ] }
-            ]
-          },
-          "type": "songs"
-        }
+        "note": "Not musicdb://songs/: Kodi ignores a limit there and builds every match. The query is last in the path."
       }
     }
   }

@@ -2,7 +2,7 @@
   "mapping": "search",
   "variables": {
     "search_path_{index}": {
-      "note": "An empty field asks for nothing (empty.xsp), so no rail loads the library until there is a query.",
+      "note": "An empty field asks for nothing (empty.xsp), so no rail loads the library until there is a query. The xsp's limit and order bound the read: a row's limit only trims it.",
       "index": { "start": 3201 },
       "filter": "In({search_type}, [movies, tvshows, episodes, musicvideos, artists, albums, songs])",
       "values": [
@@ -11,7 +11,7 @@
           "value": "special://skin/extras/playlists/empty.xsp"
         },
         {
-          "value": "{content}{xsp}"
+          "value": "{content}{xsp?}"
         }
       ]
     },
