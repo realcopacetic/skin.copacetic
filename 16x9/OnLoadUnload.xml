@@ -169,6 +169,8 @@
 			which would close the notification (builder_ready is generated). Both conditions are read before either row runs -->
 		<onload condition="System.AddonIsEnabled(service.upnext) + !Skin.HasSetting(upnext_turned_off) + $EXP[builder_ready]">RunScript(script.copacetic.helper,action=toggle_addon,id=service.upnext)</onload>
 		<onload condition="!Skin.HasSetting(upnext_turned_off) + $EXP[builder_ready]">Skin.SetBool(upnext_turned_off)</onload>
+		<!-- 3.0's note (timer firstrun_3) waits for a load with the build: an update keeps helper_active, and the build's reload would close it -->
+		<onload condition="Skin.String(Widget1_View) + !Skin.HasSetting(firstrun_3_shown) + $EXP[builder_ready]">SetProperty(firstrun_3_ready,true,home)</onload>
 	</include>
 
 </includes>
