@@ -42,8 +42,15 @@
 	<include name="prb_serve_net">
 		<!-- The net under the rings (C2's): 6939 shows while a probe that names a handler reads other than its list's Property(params) (a setting or
 		     the item's state changed at rest), and Timers.xml's serve_net rings for it. In each served window, outside anything that hides at rest -->
-		<control type="group" id="6939">
-			<visible>$EXP[serve_net_window]</visible>
+		<!-- Tested once a second (C2's): 6940 shows a frame as a second starts, 6952 still showing the last, and while 6939 does. No delayed animation -->
+		<control type="group" id="6940">
+			<visible>Control.IsVisible(6939) | [Integer.IsOdd(System.Time(ss)) + !Control.IsVisible(6952)] | [!Integer.IsOdd(System.Time(ss)) + Control.IsVisible(6952)]</visible>
+			<control type="group" id="6939">
+				<visible>$EXP[serve_net_window]</visible>
+			</control>
+		</control>
+		<control type="group" id="6952">
+			<visible>Integer.IsOdd(System.Time(ss))</visible>
 		</control>
 	</include>
 
