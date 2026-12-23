@@ -93,6 +93,9 @@
 	<include name="Home_Row_Layout">
 		<control type="group">
 			<visible>Control.HasFocus($PARAM[id])</visible>
+			<include content="efx_subpixel" condition="Skin.HasSetting(List_Ken_Burns_Effect)"><!-- A Billboard row's Ken Burns: lifted here, ahead of the entrance slide, which would shrink under it -->
+				<param name="gate" value="$EXP[BillboardView_Display_IsFanart_Widget_Home]" />
+			</include>
 			<animation effect="slide" start="0" end="0,660" time="0" condition="Control.HasFocus($PARAM[id])">Conditional</animation>
 			<animation effect="slide" start="0" end="0,-660" time="Default_Transition_0.5x" tween="sine" easing="inout" reversible="false" condition="Control.HasFocus($PARAM[id])">Conditional</animation>
 			<animation effect="fade" start="0" end="100" time="Default_Transition_0.5x" tween="sine" easing="inout" reversible="false" condition="Control.HasFocus($PARAM[id])">Conditional</animation>

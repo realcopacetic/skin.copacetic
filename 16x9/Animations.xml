@@ -270,6 +270,19 @@
 		</animation>
 	</include>
 
+	<!-- C2's: Kodi rounds a picture's corners to whole screen pixels, so slow zooms step. This draws the group 8x larger and 8x further
+		away: the same on screen, rounded to an eighth of a pixel. Its first transform, and no ancestor may slide: that slide would shrink 8x. -->
+	<!-- Kodi's skin zoom or calibration would make the size wrong; the helper sets helper_gui_unscaled while neither is in use. -->
+	<include name="efx_subpixel">
+		<param name="gate" />
+		<definition>
+			<animation type="Conditional" condition="[$PARAM[gate]] + !String.IsEmpty(Window(home).Property(helper_gui_unscaled))" reversible="false">
+				<effect type="rotatey" start="180" end="180" center="960,3780" time="0" />
+				<effect type="zoom" start="-800,800" end="-800,800" center="960,540" time="0" />
+			</animation>
+		</definition>
+	</include>
+
 	<include name="Light_Theme_Background_Fade_Animation">
 		<include content="fade_animation">
 			<param name="type" value="WindowOpen" />

@@ -8,6 +8,7 @@
 			<param name="id" value="$PARAM[id]" />
 			<param name="region" value="$PARAM[region]" />
 			<param name="secondary" value="$PARAM[secondary]" />
+			<param name="subpixel" value="$PARAM[subpixel]" />
 			<param name="texture_prefix" value="$PARAM[texture_prefix]" />
 		</include>
 	</include>
@@ -17,6 +18,7 @@
 		<param name="height" default="1080" />
 		<param name="region" default="primary" />
 		<param name="secondary" default="false" /><!-- true where the embedded list (3100) draws its art in the focus region, below the view's -->
+		<param name="subpixel" default="true" /><!-- false where an ancestor slides (a rail's entrance): Home_Row_Layout lifts a Home row's art itself -->
 		<param name="visible" default="true" />
 		<param name="width" default="1920" />
 		<param name="zoom_center_next_secondary" default="960,0" />
@@ -29,6 +31,9 @@
 				<param name="visible" value="$PARAM[visible]" />
 				<param name="width" value="$PARAM[width]" />
 				<animation effect="fadediffuse" end="ff808080" time="0" condition="true">Conditional</animation><!-- C1: half bright under the details, the list's art included -->
+				<include content="efx_subpixel" condition="Skin.HasSetting(List_Ken_Burns_Effect)">
+					<param name="gate" value="$PARAM[subpixel]" />
+				</include>
 				<include content="Ken_Burns_Effect_Animation" condition="Skin.HasSetting(List_Ken_Burns_Effect)" />
 				<include content="img_art"><!-- C1's crossfade: an instant copy under the fading art fills the fade's dip -->
 					<param name="fadetime" value="5" />

@@ -28,6 +28,7 @@
 				<include content="vue_billboard_fanart">
 					<param name="id" value="501" />
 					<param name="secondary" value="[$PARAM[secondary]] + Window.Is(videos)" /><!-- Videos only: Music's list (an artist's albums) shows only in a square berth -->
+					<param name="subpixel" value="true" />
 					<param name="texture_prefix" value="primary" />
 				</include>
 			</include>
@@ -39,6 +40,7 @@
 		<include content="vue_billboard_fanart">
 			<param name="id" value="$PARAM[id]" />
 			<param name="region" value="$PARAM[region]" />
+			<param name="subpixel" value="false" /><!-- the rail's layout slides it in: a Home row's is lifted there (Home_Row_Layout), an info screen's not at all -->
 			<param name="texture_prefix" value="$PARAM[texture_prefix]" />
 		</include>
 	</include>
