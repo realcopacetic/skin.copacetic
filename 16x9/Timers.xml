@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <timers>
+  <timer>
+    <name>firstrun_3</name>
+    <description>3.0's note, once, on Home, for profiles that ran C1 before 3.0 (its Startup wrote Widget1_View). helper_active is set after the helper's build check and its reload, which can come just after Home's onload, so a timer waits for it rather than an onload</description>
+    <start>Window.IsActive(home) + Skin.String(Widget1_View) + !Skin.HasSetting(firstrun_3_shown) + !String.IsEmpty(Window(home).Property(helper_active)) + !System.HasVisibleModalDialog</start>
+    <stop>Skin.HasSetting(firstrun_3_shown)</stop>
+    <onstart>Skin.SetBool(firstrun_3_shown)</onstart>
+    <onstart>RunScript(script.copacetic.helper,action=dialog_textviewer,"heading=$LOCALIZE[24054]","label=$LOCALIZE[31639]")</onstart>
+  </timer>
     <timer>
     <name>infoline_changer</name>
     <start reset="true">Window.IsVisible(videos)</start>
