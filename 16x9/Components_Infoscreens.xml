@@ -47,10 +47,12 @@
 	<include name="Infoscreen_Metadata_List">
 		<!-- The dialog item's first studio and writer, a random director and genre, an album's or song's album artist, served: each open rings
 		     9000:6900 (Serve_Infoscreen_Item_OnLoadUnload), and the service binds 9000 (no <content>) from probe 6900. Readers wait on Infoscreen_Metadata_Ready -->
-		<control type="label" id="6900">
-			<visible>false</visible>
-			<label>info=metadata&amp;target=item&amp;type=$INFO[ListItem.DBType]&amp;id=$INFO[ListItem.DBID]&amp;random_pick=true&amp;genre_aliases=Hip-Hop:Hip%20Hop&amp;label=$INFO[ListItem.Label]</label> <!-- label: two items outside the library share type and id. Last, so a label holding &x= cuts nothing else -->
-		</control>
+		<include content="Hidden_Components">
+			<control type="label" id="6900">
+				<visible>false</visible>
+				<label>info=metadata&amp;target=item&amp;type=$INFO[ListItem.DBType]&amp;id=$INFO[ListItem.DBID]&amp;random_pick=true&amp;genre_aliases=Hip-Hop:Hip%20Hop&amp;label=$INFO[ListItem.Label]</label> <!-- label: two items outside the library share type and id. Last, so a label holding &x= cuts nothing else -->
+			</control>
+		</include>
 		<control type="list" id="9000">
 			<itemlayout />
 			<focusedlayout />

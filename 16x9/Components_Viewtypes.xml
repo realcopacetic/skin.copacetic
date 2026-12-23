@@ -27,10 +27,12 @@
 	<include name="Set_Progress_List">
 		<!-- The focused unwatched set's watched share and count, served (helper docs/service/serve.md): at 9500's turn of the ring the service reads probe
 		     6910 and binds 9500, which has no <content> (an empty one still makes a provider). Any other item binds a blank item, so readers test for a set -->
-		<control type="label" id="6910">
-			<visible>false</visible>
-			<label>$VAR[Set_Progress_Path]</label>
-		</control>
+		<include content="Hidden_Components">
+			<control type="label" id="6910">
+				<visible>false</visible>
+				<label>$VAR[Set_Progress_Path]</label>
+			</control>
+		</include>
 		<control type="list" id="9500">
 			<width>0</width>
 			<height>0</height>
@@ -57,10 +59,12 @@
 	<include name="Clearlogo_Crop_List">
 		<!-- The focused item's art serve, served: at 9300's turn of the ring the service reads probe 6930 (Artwork_Serve) and binds 9300, which has no
 		     <content>. Its cropped clearlogo and multiart; readers match the logo its serve echoes (Clearlogo_Served_*) or the item its bind names -->
-		<control type="label" id="6930">
-			<visible>false</visible>
-			<label>$VAR[Artwork_Serve]</label>
-		</control>
+		<include content="Hidden_Components">
+			<control type="label" id="6930">
+				<visible>false</visible>
+				<label>$VAR[Artwork_Serve]</label>
+			</control>
+		</include>
 		<control type="list" id="9300">
 			<width>0</width>
 			<height>0</height>
