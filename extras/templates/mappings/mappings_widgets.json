@@ -77,9 +77,9 @@
       },
       "latest_movies": {
         "label": "$LOCALIZE[31202]",
-        "content": "videodb://movies/titles/",
+        "content": "videodb://recentlyaddedmovies/",
         "target": "videos",
-        "sortby": "dateadded",
+        "sortby": "userpreference",
         "sortorder": "descending",
         "limit": "20",
         "episode_thumbs": "false",
@@ -121,7 +121,7 @@
         "label": "$LOCALIZE[31203]",
         "content": "videodb://tvshows/titles/",
         "target": "videos",
-        "sortby": "dateadded",
+        "sortby": "userpreference",
         "sortorder": "descending",
         "limit": "20",
         "episode_thumbs": "false",
@@ -142,6 +142,10 @@
                 "value": [ "1" ]
               }
             ]
+          },
+          "order": {
+            "method": "dateadded",
+            "direction": "descending"
           },
           "type": "tvshows"
         }
