@@ -33,8 +33,10 @@
 		<control type="group"><!-- The switches hide the group, not the list, so the list keeps its last visibility through them and the menu
 			key's return can still focus it (3100's second onfocus) -->
 			<visible>!$EXP[Options_Switching] + !$EXP[Container_Switching] + !$EXP[Music_Player_HasFocus]</visible>
+			<!-- A literal target: Kodi 22 reads it off the main thread, where a window test can lock up (C2 96b7a06, xbmc #29298) -->
 			<include content="ctn_secondary">
 				<param name="visible" value="$EXP[secondary_visible]" />
+				<param name="window" value="$PARAM[window]" />
 			</include>
 			<include content="Hidden_List" condition="Window.Is(videos) + $EXP[layout_grid_include_videos]"><!-- Grid's own copy, for a set's year range and count: never
 				focused, so its cursor stays on the first film and ListItem(-1) is the last -->
@@ -58,7 +60,7 @@
 			<orientation>vertical</orientation>
 			<preloaditems>2</preloaditems>
 			<focusposition>0</focusposition>
-			<content target="$VAR[Secondary_List_Target]" sortby="$VAR[Secondary_List_Sort]" sortorder="$VAR[Secondary_List_Sort_Order]" browse="never">$VAR[Secondary_List_Path]</content>
+			<content target="$PARAM[window]" sortby="$VAR[Secondary_List_Sort]" sortorder="$VAR[Secondary_List_Sort_Order]" browse="never">$VAR[Secondary_List_Path]</content>
 			<focusedlayout width="640" height="360">
 				<control type="group"><!-- C1: the hooks wait until the list itself holds focus, not its reset on the way out -->
 					<visible>![Control.HasFocus(50) | Control.HasFocus(501) | Control.HasFocus(502) | Control.HasFocus(504)]</visible>
