@@ -19,8 +19,7 @@
 
 	<variable name="Infoscreen_Widget_MusicVideos_Label">
 		<value condition="String.IsEqual(ListItem.DBType,artist)">$INFO[ListItem.Artist]</value>
-		<value condition="String.IsEqual(ListItem.DBType,album)">$INFO[ListItem.Album]</value>
-		<value condition="String.IsEqual(ListItem.DBType,song)">$INFO[ListItem.Title]</value>
+		<value>$INFO[Container(9000).ListItem.Property(albumartist)]</value> <!-- an album's or song's rail lists its album artist's videos -->
 	</variable>
 
 	<variable name="Infoscreen_Widget_SimilarAlbums_Label">
