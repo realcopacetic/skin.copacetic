@@ -7,7 +7,8 @@
 		<param name="id" />
 		<param name="method" default="from_here" />
 		<definition>
-			<onclick>RunScript(script.copacetic.helper,action=play_items,id=$PARAM[id],type=$PARAM[type],method=$PARAM[method])</onclick>
+			<onclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,play_items?id=$PARAM[id]&amp;type=$PARAM[type]&amp;method=$PARAM[method])</onclick>
+			<onclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=play_items,id=$PARAM[id],type=$PARAM[type],method=$PARAM[method])</onclick><!-- the helper not listening yet: start it -->
 		</definition>
 	</include>
 

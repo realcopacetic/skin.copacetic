@@ -53,13 +53,15 @@
 						<description>Like song</description>
 						<visible>Integer.IsGreater(Skin.String(like_threshold),0) + Integer.IsGreater(MusicPlayer.DBID,0) + Integer.IsLess(MusicPlayer.UserRating,Skin.String(like_threshold))</visible>
 						<label>$LOCALIZE[31009]</label>
-						<onclick>RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=$INFO[Skin.String(like_threshold)])</onclick>
+						<onclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,rate_song?id=$INFO[MusicPlayer.DBID]&amp;rating=$INFO[Skin.String(like_threshold)])</onclick>
+						<onclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=$INFO[Skin.String(like_threshold)])</onclick><!-- the helper not listening yet: start it -->
 					</item>
 					<item>
 						<description>Unlike song</description>
 						<visible>Integer.IsGreater(Skin.String(like_threshold),0) + Integer.IsGreater(MusicPlayer.DBID,0) + !Integer.IsLess(MusicPlayer.UserRating,Skin.String(like_threshold))</visible>
 						<label>$LOCALIZE[31010]</label>
-						<onclick>RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=0)</onclick>
+						<onclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,rate_song?id=$INFO[MusicPlayer.DBID]&amp;rating=0)</onclick>
+						<onclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=0)</onclick><!-- the helper not listening yet: start it -->
 					</item>
 				</content>
 			</control>

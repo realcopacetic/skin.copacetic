@@ -138,8 +138,10 @@
 			<alttexturefocus colordiffuse="$VAR[Accent_Color]">icons/icon_heart_filled_focused_60.png</alttexturefocus>
 			<alttexturenofocus colordiffuse="$VAR[Accent_Color]">icons/icon_heart_filled_unfocused_60.png</alttexturenofocus>
 			<onfocus>SetProperty(OSD_Controls,$VAR[Like_Button_Label],home)</onfocus>
-			<onclick>RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=$INFO[Skin.String(like_threshold)])</onclick>
-			<altclick>RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=0)</altclick>
+			<onclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,rate_song?id=$INFO[MusicPlayer.DBID]&amp;rating=$INFO[Skin.String(like_threshold)])</onclick>
+			<onclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=$INFO[Skin.String(like_threshold)])</onclick><!-- the helper not listening yet: start it -->
+			<altclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,rate_song?id=$INFO[MusicPlayer.DBID]&amp;rating=0)</altclick>
+			<altclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=rate_song,id=$INFO[MusicPlayer.DBID],rating=0)</altclick><!-- the helper not listening yet: start it -->
 			<onup>4</onup>
 			<ondown>60</ondown>
 		</control>
@@ -447,8 +449,10 @@
 			<param name="description" value="Subtitle Language toggle" />
 			<param name="icon" value="subtitles" />
 			<onfocus>SetProperty(OSD_Controls,$LOCALIZE[286],home)</onfocus>
-			<onclick condition="$EXP[osd_subtitle_preferred]">RunScript(script.copacetic.helper,action=player_stream,type=subtitle,lang=$INFO[Skin.String(subtitle_language)],kind=$INFO[Skin.String(subtitle_kind)])</onclick>
-			<onclick condition="!$EXP[osd_subtitle_preferred]">RunScript(script.copacetic.helper,action=player_stream,type=subtitle)</onclick>
+			<onclick condition="$EXP[osd_subtitle_preferred] + !String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,player_stream?type=subtitle&amp;lang=$INFO[Skin.String(subtitle_language)]&amp;kind=$INFO[Skin.String(subtitle_kind)])</onclick>
+			<onclick condition="$EXP[osd_subtitle_preferred] + String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=player_stream,type=subtitle,lang=$INFO[Skin.String(subtitle_language)],kind=$INFO[Skin.String(subtitle_kind)])</onclick><!-- the helper not listening yet: start it -->
+			<onclick condition="!$EXP[osd_subtitle_preferred] + !String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,player_stream?type=subtitle)</onclick>
+			<onclick condition="!$EXP[osd_subtitle_preferred] + String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=player_stream,type=subtitle)</onclick><!-- the helper not listening yet: start it -->
 			<onup>3010</onup>
 			<ondown>60</ondown>
 		</include>

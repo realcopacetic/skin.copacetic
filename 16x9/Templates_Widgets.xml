@@ -216,7 +216,8 @@
 			<texturefocus />
 			<include content="atr_search_input_down" />
 			<include content="atr_search_input_right" />
-			<ontextchange>RunScript(script.copacetic.helper,action=set_search_query,id=4200,min_length=1)</ontextchange>
+			<ontextchange condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,set_search_query?id=4200&amp;min_length=1)</ontextchange>
+			<ontextchange condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=set_search_query,id=4200,min_length=1)</ontextchange><!-- the helper not listening yet: start it -->
 			<include content="search_field_cursor_resets" />
 		</control>
 	</include>
@@ -247,7 +248,8 @@
 					<item>
 						<label>←</label>
 						<onclick>SetProperty(search_log,"$INFO[Window(home).Property(search_log)]←",home)</onclick>
-						<onclick>RunScript(script.copacetic.helper,action=search_backspace)</onclick>
+						<onclick condition="!String.IsEmpty(Window(home).Property(helper_active))">NotifyAll(script.copacetic.helper,search_backspace)</onclick>
+						<onclick condition="String.IsEmpty(Window(home).Property(helper_active))">RunScript(script.copacetic.helper,action=search_backspace)</onclick><!-- the helper not listening yet: start it -->
 					</item>
 				</content>
 				<itemlayout width="48" height="48">
