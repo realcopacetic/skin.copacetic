@@ -58,7 +58,7 @@
 			<include content="WindowOpenClose_Fade_Delayed_Long_Animation" />
 			<control type="group">
 				<visible>Control.HasFocus(3000) | $EXP[Music_Player_HasFocus] | Control.HasFocus(4201)</visible>
-				<visible>!$EXP[TransparentDialog_IsVisible] + !$EXP[Infoscreen_IsVisible]</visible>
+				<visible>!$EXP[TransparentDialog_IsVisible] + !Window.IsVisible(textviewer) + !$EXP[Infoscreen_IsVisible]</visible>
 				<include content="Visible_Fade_Delayed_Animation" />
 				<include content="Trailer_Autoplay_Fade_Animation" condition="$EXP[trailer_include_home]" />
 				<include content="Horizontal_List">
