@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2025-06-11 05:00+0000\n"
+"PO-Revision-Date: 2026-12-26 19:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-copacetic/it_it/>\n"
 "Language: it_it\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "A real good time with your media."
@@ -384,7 +384,7 @@ msgstr "Più riprodotti"
 # /16x9/Templates_Widgets.xml
 msgctxt "#31213"
 msgid "Similar"
-msgstr "Simile"
+msgstr "Simili"
 
 # /16x9/Templates_Widgets.xml
 msgctxt "#31214"
@@ -414,7 +414,7 @@ msgstr "Altri"
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31219"
 msgid "More from"
-msgstr "Altri di"
+msgstr "Altro da"
 
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31220"
@@ -542,12 +542,12 @@ msgstr "Crea la tua schermata principale con un massimo di nove widget completam
 # /16x9/Content_Settings.xml
 msgctxt "#31403"
 msgid "Views"
-msgstr "Visualizzazioni"
+msgstr "Viste"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31503"
 msgid "Choose which views to enable for different parts of Kodi. Views can be customised for each individual content type from the options menu when browsing your media."
-msgstr "Scegli quali visualizzazioni abilitare per le diverse parti di Kodi. Le visualizzazioni possono essere personalizzate per ogni singolo tipo di contenuto dal menu delle opzioni durante la navigazione dei file multimediali."
+msgstr "Scegli quali viste abilitare per le diverse parti di Kodi. Le viste possono essere personalizzate per ogni singolo tipo di contenuto dal menu delle opzioni durante la navigazione dei file multimediali."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31404"
@@ -630,12 +630,12 @@ msgstr "Riduce i tempi di animazione predefiniti per la transizione tra le fines
 # /16x9/Content_Settings.xml
 msgctxt "#31721"
 msgid "Disable all viewtype scroll animations [BETA]"
-msgstr "Disattiva tutte le animazioni di scorrimento del tipo di visualizzazione [BETA]"
+msgstr "Disattiva tutte le animazioni di scorrimento del tipo di vista [BETA]"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31821"
 msgid "Further speeds up browsing by setting the scrolltime for views to 0, removing the transitionary animations when navigating between listitems."
-msgstr "Velocizza ulteriormente la navigazione impostando il tempo di scorrimento per le visualizzazioni su 0, rimuovendo le animazioni transitorie durante la navigazione tra gli elementi dell'elenco."
+msgstr "Velocizza ulteriormente la navigazione impostando il tempo di scorrimento per le viste su 0, rimuovendo le animazioni transitorie durante la navigazione tra gli elementi dell'elenco."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31412"
@@ -700,12 +700,12 @@ msgstr "Regola la quantità di contrasto richiesta tra lo sfondo e il colore del
 # /16x9/Content_Settings.xml
 msgctxt "#31428"
 msgid "Prefer keyart for poster views on info screens and dialogs"
-msgstr "Preferisci keyart per le visualizzazioni dei poster nelle schermate informative e nelle finestre di dialogo"
+msgstr "Preferisci keyart per le viste dei poster nelle schermate informative e nelle finestre di dialogo"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31700"
 msgid "Prefer landscape art for fanart views on info screens and dialogs"
-msgstr "Preferisci visualizzazioni orizzontali per le fanart nelle schermate informative e nelle finestre di dialogo"
+msgstr "Preferisci l'artwork orizzontale per le viste fanart nelle schermate informative e nelle finestre di dialogo"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31417"
@@ -1036,7 +1036,7 @@ msgstr "Abilita clearlogo"
 # /16x9/Content_Settings.xml
 msgctxt "#31498"
 msgid "Prefer keyart for poster views"
-msgstr "Preferisci keyart per le visualizzazioni dei poster"
+msgstr "Preferisci keyart per le viste dei poster"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31598"
@@ -1046,7 +1046,7 @@ msgstr "Ricorda che \"keyart\" è un tipo di grafica personalizzata. Per assicur
 # /16x9/Content_Settings.xml
 msgctxt "#31499"
 msgid "Prefer landscape art for fanart views"
-msgstr "Preferisci visualizzazioni orizzontali per le fanart"
+msgstr "Preferisci l'artwork orizzontale per le viste fanart"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31599"
@@ -1067,7 +1067,7 @@ msgstr "Modalità Kiosk"
 # /16x9/Content_Settings.xml
 msgctxt "#31575"
 msgid "When kiosk mode is enabled, all view customisation options in the hidden menu will be removed so no further changes can be made."
-msgstr "Quando la modalità kiosk è abilitata, tutte le opzioni di personalizzazione della visualizzazione nel menu nascosto verranno rimosse in modo che non possano essere apportate ulteriori modifiche."
+msgstr "Quando la modalità kiosk è abilitata, tutte le opzioni di personalizzazione della vista nel menu nascosto verranno rimosse in modo che non possano essere apportate ulteriori modifiche."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31486"
@@ -1077,12 +1077,12 @@ msgstr "Disabilita menu delle opzioni nascoste"
 # /16x9/Content_Settings.xml
 msgctxt "#31586"
 msgid "With koisk mode enabled, you have the option to completely disable the hidden options menu. Warning: This will limit your ability to switch between views, change sort method, filter or search."
-msgstr "Con la modalità kiosk abilitata, hai la possibilità di disabilitare completamente il menu delle opzioni nascoste. Avviso: questo limiterà la capacità di passare da una visualizzazione all'altra, modificare il metodo di ordinamento, filtrare o effettuare ricerche."
+msgstr "Con la modalità kiosk abilitata, hai la possibilità di disabilitare completamente il menu delle opzioni nascoste. Avviso: questo limiterà la capacità di passare da una vista all'altra, modificare il metodo di ordinamento, filtrare o effettuare ricerche."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31488"
 msgid "Add shutdown menu shortcut to hidden views menu"
-msgstr "Aggiungi il collegamento al menu di spegnimento al menu delle visualizzazioni nascoste"
+msgstr "Aggiungi il collegamento al menu di spegnimento al menu delle viste nascoste"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31441"
@@ -1098,12 +1098,12 @@ msgstr "Aggiunge una sottile panoramica in stile \"effetto Ken Burns\" e uno zoo
 # /16x9/Content_Settings.xml
 msgctxt "#31446"
 msgid "Enable view for video and music windows"
-msgstr "Abilita visualizzazione per le finestre di video e musica"
+msgstr "Abilita vista per le finestre di video e musica"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31546"
 msgid "Choose which windows to enable for each of the four additional Copacetic views. Keep any views you don't use disabled to speed up loading when a new media window is opened in Kodi."
-msgstr "Scegli quali finestre abilitare per ciascuna delle quattro viste Copacetic aggiuntive. Mantieni tutte le visualizzazioni che non usi disabilitate per accelerare il caricamento quando una nuova finestra multimediale viene aperta in Kodi."
+msgstr "Scegli quali finestre abilitare per ciascuna delle quattro viste Copacetic aggiuntive. Mantieni tutte le viste che non usi disabilitate per accelerare il caricamento quando una nuova finestra multimediale viene aperta in Kodi."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31717"
@@ -1113,17 +1113,17 @@ msgstr "Abilita scorrimento sui titoli lunghi anziché il troncamento (...)"
 # /16x9/Content_Settings.xml
 msgctxt "#31447"
 msgid "Enable view for add-on and program windows"
-msgstr "Abilita visualizzazione per le finestre degli add-on e dei programmi"
+msgstr "Abilita vista per le finestre degli add-on e dei programmi"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31734"
 msgid "Enable view for favourites browser"
-msgstr "Abilita visualizzazione del browser dei preferiti"
+msgstr "Abilita vista del browser dei preferiti"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31448"
 msgid "Enable view for pictures window"
-msgstr "Abilita visualizzazione per la finestra delle immagini"
+msgstr "Abilita vista per la finestra delle immagini"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31715"
@@ -1133,7 +1133,7 @@ msgstr "Dimensioni e orientamento dell'elemento artwork"
 # /16x9/Content_Settings.xml
 msgctxt "#31815"
 msgid "Choose how big you wish items to be presented in Grid panel views and whether you wish to scroll vertically or horizontally. For Fanart views, 'Horizontal large' displays 3 items per row and 'Horizontal small' displays 4. For Poster and Square views, 'Horizontal large' displays 5 items per row and 'Horizontal small' displays 7. 'Vertical' displays two rows at all times."
-msgstr "Scegli quanto grandi desideri che gli elementi siano presentati nelle visualizzazioni del pannello Griglia e se desideri scorrere verticalmente o orizzontalmente. Per le visualizzazioni Fanart, \"Orizzontale grande\" visualizza 3 elementi per riga e \"Orizzontale piccolo\" ne visualizza 4. Per le visualizzazioni Poster e Quadrate, \"Orizzontale grande\" visualizza 5 elementi per riga e \"Orizzontale piccolo\" ne visualizza 7. \"Verticale\" visualizza due righe sempre."
+msgstr "Scegli quanto grandi desideri che gli elementi siano presentati nelle viste del pannello Griglia e se desideri scorrere verticalmente o orizzontalmente. Per le viste Fanart, \"Orizzontale grande\" visualizza 3 elementi per riga e \"Orizzontale piccolo\" ne visualizza 4. Per le viste Poster e Quadrate, \"Orizzontale grande\" visualizza 5 elementi per riga e \"Orizzontale piccolo\" ne visualizza 7. \"Verticale\" visualizza due righe sempre."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31449"
@@ -1185,7 +1185,7 @@ msgstr "Soglia di valutazione dei brani piaciuti"
 # /16x9/Content_Settings.xml
 msgctxt "#31716"
 msgid "Prefer white to grey text colour for plot in Showcase and Strip views"
-msgstr "Preferisci il colore del testo da bianco a grigio per la stampa nelle visualizzazioni Vetrina e Striscia"
+msgstr "Preferisci il colore del testo da bianco a grigio per la stampa nelle viste Vetrina e Striscia"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31554"
@@ -1336,7 +1336,7 @@ msgstr "Sostituisce \"A/B visto\" con \"X/Y non visto\" in tutte le righe inform
 # /16x9/Content_Settings.xml
 msgctxt "#31471"
 msgid "Enable 'Fanart' display layout for Grid view in Pictures window"
-msgstr "Abilita disposizione visualizzazione \"Fanart\" per la Griglia nella finestra Immagini"
+msgstr "Abilita disposizione vista \"Fanart\" per la Griglia nella finestra Immagini"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31571"
@@ -1346,17 +1346,17 @@ msgstr "Abilita disposizione fanart della vista Griglia per la finestra delle im
 # /16x9/Content_Settings.xml
 msgctxt "#31714"
 msgid "Enable landscape art for List and Billboard view backgrounds"
-msgstr "Abilita visualizzazione orizzontale per gli sfondi delle viste Elenco e Tabellone"
+msgstr "Abilita l'artwork orizzontale per gli sfondi delle viste Elenco e Tabellone"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31712"
 msgid "Prefer landscape art to fanart for backgrounds in List and Billboard views"
-msgstr "Preferisci la visualizzazione orizzontale per gli sfondi delle viste Elenco e Tabellone"
+msgstr "Preferisci l'artwork orizzontale alle fanart per gli sfondi delle viste Elenco e Tabellone"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31812"
 msgid "Will allow landscape artwork to be displayed instead of fanarts if landscape art is preferred - even on these two views where logos on the landscape artwork may interfere with readability of the details presented in these views."
-msgstr "Consentirà la visualizzazione orizzontale al posto delle fanart se si preferisce la visualizzazione orizzontale, anche su queste due visualizzazioni in cui i loghi sulle fanart orizzontali potrebbero interferire con la leggibilità dei dettagli presentati in queste visualizzazioni."
+msgstr "Consente di mostrare l'artwork orizzontale al posto delle fanart se si preferisce l'artwork orizzontale, anche in queste due viste in cui i loghi sull'artwork orizzontale potrebbero interferire con la leggibilità dei dettagli presentati in queste viste."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31702"
@@ -1382,7 +1382,7 @@ msgstr "Abilita elenchi incorporati per saghe, serie TV e artisti"
 # /16x9/Content_Settings.xml
 msgctxt "#31558"
 msgid "Enrich video and music views by enabling embedded secondary lists that allow you to scroll through the movies in a set, the seasons in a tv show and the albums by an artist without clicking into an item. Instead, just press down on a listitem in horizontal views or left in vertical views to navigate the secondary list."
-msgstr "Arricchisci le visualizzazioni di video e musica abilitando gli elenchi secondari incorporati che ti consentono di scorrere i film in una saga, le stagioni in una serie televisiva e gli album di un artista senza fare clic su un elemento. Invece, basta premere verso il basso su un elemento dell'elenco nelle visualizzazioni orizzontali o a sinistra nelle visualizzazioni verticali per navigare nell'elenco secondario."
+msgstr "Arricchisci le viste di video e musica abilitando gli elenchi secondari incorporati che ti consentono di scorrere i film in una saga, le stagioni in una serie televisiva e gli album di un artista senza fare clic su un elemento. Invece, basta premere verso il basso su un elemento dell'elenco nelle viste orizzontali o a sinistra nelle viste verticali per navigare nell'elenco secondario."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31459"
@@ -1397,7 +1397,7 @@ msgstr "Abilita lettore musicale incorporato"
 # /16x9/Content_Settings.xml
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visualizza e controlla la riproduzione della musica da qualsiasi punto di Kodi con il widget del lettore musicale, che è incorporato in ogni singola vista Copacetic. Se hai impostato una \"Soglia di valutazione dei brani piaciuti\" in Personalizzazioni, potrai anche contrassegnare i brani come \"Piaciuti\" direttamente dal widget o passare direttamente a una visualizzazione dell'artista attualmente in riproduzione."
+msgstr "Visualizza e controlla la riproduzione della musica da qualsiasi punto di Kodi con il widget del lettore musicale, che è incorporato in ogni singola vista Copacetic. Se hai impostato una \"Soglia di valutazione dei brani piaciuti\" in Personalizzazioni, potrai anche contrassegnare i brani come \"Piaciuti\" direttamente dal widget o passare direttamente a una vista dell'artista attualmente in riproduzione."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31461"
@@ -1544,7 +1544,7 @@ msgstr "CPU"
 # /16x9/Content.xml
 msgctxt "#31613"
 msgid "Video decoder"
-msgstr "Decoder video"
+msgstr "Decodificatore video"
 
 # /16x9/Content.xml
 msgctxt "#31614"

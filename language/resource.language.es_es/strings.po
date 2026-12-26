@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2025-06-11 05:00+0000\n"
+"PO-Revision-Date: 2026-12-19 11:26+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-copacetic/es_es/>\n"
 "Language: es_es\n"
@@ -13,15 +13,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "A real good time with your media."
-msgstr "Un buen rato con tu contenido multimedia."
+msgstr "Un buen rato con el contenido."
 
 msgctxt "Addon Description"
 msgid "Clear away the clutter with a minimal skin designed to bring maximum impact to the artwork that you curate for your favourite movies, shows and music. Copacetic is a labour of love more than five years in the making. I hope you enjoy it."
-msgstr "Despeja el desorden con un skin minimalista diseñado para dar el máximo impacto a las ilustraciones que seleccionas para tus películas, series y música favoritas. Copacetic es un trabajo realizado con amor durante más de cinco años. Espero que lo disfrutes."
+msgstr "Despeja el desorden con un skin minimalista diseñado para dar el máximo protagonismo al arte seleccionado para las películas, series y música favoritas. Copacetic es un trabajo hecho con cariño durante más de cinco años. Espero que se disfrute."
 
 # ########################################################################################################
 # ########################################################################################################
@@ -321,7 +321,7 @@ msgstr "Últimas películas"
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31203"
 msgid "Latest TV shows"
-msgstr "Últimas series"
+msgstr "Últimos programas de TV"
 
 # /16x9/Components_Settings.xml
 # /16x9/Templates_Widgets.xml
@@ -335,7 +335,7 @@ msgstr "Películas aleatorias"
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31205"
 msgid "Random TV shows"
-msgstr "Series Al Azar"
+msgstr "Programas de TV aleatorios"
 
 # /16x9/Components_Settings.xml
 # /16x9/Templates_Widgets.xml
@@ -389,7 +389,7 @@ msgstr "Similares"
 # /16x9/Templates_Widgets.xml
 msgctxt "#31214"
 msgid "Similar artists"
-msgstr "Intérpretes similares"
+msgstr "Artistas similares"
 
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31215"
@@ -399,12 +399,12 @@ msgstr "Canciones similares"
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31216"
 msgid "More from Season"
-msgstr "Más de la temporada"
+msgstr "Más de la Temporada"
 
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31217"
 msgid "Episodes from Season"
-msgstr "Episodios de la temporada"
+msgstr "Episodios de la Temporada"
 
 # /16x9/Variables_Labels_Widgets.xml
 msgctxt "#31218"
@@ -494,7 +494,7 @@ msgstr "General"
 # /16x9/Content_Settings.xml
 msgctxt "#31500"
 msgid "Configure your Copacetic theme, menus and background artwork service."
-msgstr "Configurar el tema, los menús y el servicio de ilustraciones de fondo de Copacetic."
+msgstr "Configurar el tema, los menús y el servicio de arte de fondo de Copacetic."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31416"
@@ -527,7 +527,7 @@ msgstr "Inicio"
 # /16x9/Content_Settings.xml
 msgctxt "#31501"
 msgid "Get your home screen looking just the way you want it."
-msgstr "Consigue que tu pantalla de inicio tenga el aspecto que deseas."
+msgstr "Permite dejar la pantalla de inicio con el aspecto deseado."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31402"
@@ -537,7 +537,7 @@ msgstr "Widgets"
 # /16x9/Content_Settings.xml
 msgctxt "#31502"
 msgid "Build out your home screen with up to nine fully customisable widgets."
-msgstr "Crea tu pantalla de inicio con hasta nueve widgets totalmente personalizables."
+msgstr "Permite crear la pantalla de inicio con hasta nueve widgets totalmente personalizables."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31403"
@@ -547,7 +547,7 @@ msgstr "Vistas"
 # /16x9/Content_Settings.xml
 msgctxt "#31503"
 msgid "Choose which views to enable for different parts of Kodi. Views can be customised for each individual content type from the options menu when browsing your media."
-msgstr "Elige qué vistas activar para las distintas partes de Kodi. Las vistas se pueden personalizar para cada tipo de contenido individual desde el menú de opciones cuando se navega por el contenido multimedia."
+msgstr "Permite elegir qué vistas activar en las distintas partes de Kodi. Las vistas se pueden personalizar para cada tipo de contenido desde el menú de opciones al navegar por el contenido."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31404"
@@ -557,7 +557,7 @@ msgstr "Personalizaciones"
 # /16x9/Content_Settings.xml
 msgctxt "#31504"
 msgid "Make Copacetic your own with tweaks that change the functionality of the skin."
-msgstr "Adapta Copacetic a tu gusto con ajustes que cambian la funcionalidad de la piel."
+msgstr "Permite adaptar Copacetic con ajustes que cambian la funcionalidad del skin."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31405"
@@ -645,7 +645,7 @@ msgstr "Ajustes de Kodi recomendados para Copacetic"
 # /16x9/Content_Settings.xml
 msgctxt "#31512"
 msgid "Highlights the Kodi settings recommended to change for optimal Copacetic user experience. Toggle each proposed change on/off to your liking, then accept the changes you wish to keep."
-msgstr "Destaca los ajustes de Kodi que se recomienda cambiar para una experiencia de usuario óptima de Copacetic. Activa/desactiva cada cambio propuesto a tu gusto y, a continuación, acepta los cambios que desees mantener."
+msgstr "Resalta los ajustes de Kodi que se recomienda cambiar para una experiencia óptima con Copacetic. Cada cambio propuesto se puede activar o desactivar al gusto; después, aceptar los cambios que se quieran mantener."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31413"
@@ -665,7 +665,7 @@ msgstr "Activar recorte clearlogo"
 # /16x9/Content_Settings.xml
 msgctxt "#31521"
 msgid "Clearlogos cached in Kodi's texture library will be cropped as they are required. Cropped versions are saved to a separate cache. Once a cropped clearlogo is cached, performance impact should be minimal. No changes are made to the original artwork. This process is run by Copacetic as a background service. Disable to improve performance."
-msgstr "Los Clearlogos almacenados en caché en la librería de texturas de Kodi se recortarán a medida que se necesiten. Las versiones recortadas se guardan en una caché independiente. Una vez que el clearlogo recortado se guarda en la caché, el impacto en el rendimiento debería ser mínimo. No se realiza ningún cambio en el diseño original. Copacetic ejecuta este proceso como un servicio en segundo plano. Desactívalo para mejorar el rendimiento."
+msgstr "Los clearlogos almacenados en la caché de texturas de Kodi se recortan a medida que se necesitan. Las versiones recortadas se guardan en una caché independiente. Una vez guardado el clearlogo recortado, el impacto en el rendimiento debería ser mínimo. No se modifica el arte original. Copacetic ejecuta este proceso como un servicio en segundo plano. Desactivar para mejorar el rendimiento."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31422"
@@ -675,7 +675,7 @@ msgstr "Borrar caché"
 # /16x9/Content_Settings.xml
 msgctxt "#31522"
 msgid "This will delete the cropped clearlogo cache. To prevent cropped clearlogos from being cached, make sure to disable the clearlogo cropping background service above."
-msgstr "Esto borrará la caché de clearlogo recortado. Para evitar que los clearlogos recortados se almacenen en caché, asegúrate de desactivar el servicio en segundo plano de recorte de clearlogo anterior."
+msgstr "Esto borra la caché de clearlogos recortados. Para evitar que se guarden clearlogos recortados en la caché, hay que desactivar también el servicio en segundo plano de recorte de clearlogos de más arriba."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31423"
@@ -685,7 +685,7 @@ msgstr "Colorear los indicadores multimedia"
 # /16x9/Content_Settings.xml
 msgctxt "#31523"
 msgid "Media flags are colourised using the dominant colour from the processed clearlogo. The dominant colour will be used as long as there is enough contrast with the current background colour. You can adjust the contrast thresholds for dark and light backgrounds below."
-msgstr "Los indicadores multimedia se colorean utilizando el color dominante del clearlogo procesado. El color dominante se utilizará siempre que haya suficiente contraste con el color de fondo actual. A continuación puedes ajustar los umbrales de contraste para fondos claros y oscuros."
+msgstr "Los indicadores de contenido se colorean con el color dominante del clearlogo procesado. El color dominante se usa siempre que haya suficiente contraste con el color de fondo actual. A continuación se pueden ajustar los umbrales de contraste para fondos oscuros y claros."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31424"
@@ -695,17 +695,17 @@ msgstr "Ajustar umbrales de contraste de color"
 # /16x9/Content_Settings.xml
 msgctxt "#31524"
 msgid "Adjust the amount of contrast required between the background and the flag colour. Raising the bottom threshold means only lighter colours will be accepted on dark backgrounds. Lowering the top threshold means only darker colours can be used on light backgrounds. Avoids dark flags on dark backgrounds or light flags on light backgrounds. Default range: 65 - 440."
-msgstr ""
+msgstr "Ajusta la cantidad de contraste requerida entre el fondo y el color de la bandera. Aumentar el umbral inferior quiere decir que solo los colores claros se aceptarán en fondos oscuros. Bajar el umbral superior significa que solo los colores oscuros se podrán usar con fondos claros. Hay que evitar banderas oscuras en fondos oscuros y claras con claros. El rango por defecto es 65 - 440."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31428"
 msgid "Prefer keyart for poster views on info screens and dialogs"
-msgstr ""
+msgstr "Preferir keyart para las vistas con carteles en las pantallas de información y en los mensajes"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31700"
 msgid "Prefer landscape art for fanart views on info screens and dialogs"
-msgstr ""
+msgstr "Preferir arte apaisado para las vistas de fanart en las pantallas de información y en los mensajes"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31417"
@@ -715,7 +715,7 @@ msgstr "Menú de inicio"
 # /16x9/Content_Settings.xml
 msgctxt "#31517"
 msgid "Configure your home menu shortcuts. For each shortcut, you can select an optional background to override the default slideshows."
-msgstr "Configurar los accesos directos del menú de inicio. Para cada acceso directo, puedes seleccionar un fondo opcional que sustituya a los pases de diapositivas predeterminados."
+msgstr "Configurar los accesos directos del menú de inicio. Para cada acceso directo se puede seleccionar un fondo opcional que sustituya a las presentaciones por defecto."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31418"
@@ -755,22 +755,22 @@ msgstr "Global"
 # /16x9/Content_Settings.xml
 msgctxt "#31426"
 msgid "Limit background slideshow artwork to..."
-msgstr "Limitar el fondo de presentación de diapositivas a..."
+msgstr "Limitar el arte de la presentación de fondo a..."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31526"
 msgid "Choose to include only fanarts from the selected sections of your library in the background slideshow, or select a custom path, playlist or folder of images."
-msgstr ""
+msgstr "Permite incluir en la presentación de fondo solo los fanarts de las secciones seleccionadas de la colección, o seleccionar una ruta personalizada, una lista de reproducción o una carpeta de imágenes."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31436"
 msgid "Movies / TV shows / Artists"
-msgstr "Películas / Series / Artistas"
+msgstr "Películas / Programas de TV / Artistas"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31437"
 msgid "Movies / TV shows"
-msgstr "Películas / Series"
+msgstr "Películas / programas de TV"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31438"
@@ -785,67 +785,67 @@ msgstr "Elegir ruta o lista de reproducción..."
 # /16x9/Content_Settings.xml
 msgctxt "#31427"
 msgid "Background slideshow speed"
-msgstr ""
+msgstr "Velocidad de presentación de fondos"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31732"
 msgid "seconds"
-msgstr ""
+msgstr "segundos"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31733"
 msgid "minutes"
-msgstr ""
+msgstr "minutos"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31527"
 msgid "Choose how quickly artwork in the slideshow should be refreshed. Default: 10 seconds"
-msgstr "Elija la rapidez con la que deben actualizarse las ilustraciones de la presentación de diapositivas. Por defecto: 10 segundos"
+msgstr "Permite elegir con qué rapidez se renueva el arte de la presentación. Por defecto: 10 segundos"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31440"
 msgid "Background slideshow artwork brightness (%)"
-msgstr ""
+msgstr "Brillo del arte de la presentación de fondo (%)"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31540"
 msgid "Choose the brightness of backgrounds displayed on the home screen and other windows such as Settings and Add-ons. Default: 33%"
-msgstr ""
+msgstr "Establece el brillo de los fondos mostrados en la pantalla principal y otras ventanas como Ajustes y Addons. Por defecto: 33%"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31487"
 msgid "Opacity of background panels (%)"
-msgstr ""
+msgstr "Opacidad de los paneles del fondo (%)"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31587"
 msgid "Adjust the opacity of background panels that appear on top of artwork. Default: 75%"
-msgstr "Ajuste de la opacidad de los paneles de fondo que aparecen encima de las ilustraciones. Por defecto: 75%"
+msgstr "Ajusta la opacidad de los paneles de fondo que aparecen sobre el arte. Por defecto: 75%"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31722"
 msgid "Info screen background artwork brightness (%)"
-msgstr ""
+msgstr "Brillo del arte de fondo en la pantalla de información (%)"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31822"
 msgid "Choose the brightness of background artwork displayed when you bring up info for a list item. Default: 25%"
-msgstr ""
+msgstr "Permite elegir el brillo del arte de fondo que se muestra al abrir la información de un elemento de la lista. Por defecto: 25%"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31723"
 msgid "Library/Playback"
-msgstr ""
+msgstr "Colección/Reproducción"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31719"
 msgid "OSD background brightness during video playback (%)"
-msgstr ""
+msgstr "Brillo del fondo OSD mientras se reproduce vídeo (%)"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31819"
 msgid "Adjust the brightness of videos when OSD controls or settings screens are visible on top. Default: 25%"
-msgstr ""
+msgstr "Ajusta el brillo del vídeo cuando los controles OSD o la pantalla de ajuste se muestran por encima. Por defecto: 25%"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31495"
@@ -865,12 +865,12 @@ msgstr "Utilizar la presentación global seleccionada en la pantalla de inicio e
 # /16x9/Content_Settings.xml
 msgctxt "#31429"
 msgid "Enable widgets on the home screen"
-msgstr ""
+msgstr "Habilitar widgets en la pantalla de inicio"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31529"
 msgid "Add widgets to your homescreen. To configure, go to the Widgets tab in the left menu. Choose from preset widgets, such as 'Continue watching', 'Next up' and 'Liked songs', or configure your own using any plugin source. Then select the view and display type you want to use for each widget. For custom widgets, you can also set the name, sort method and limit."
-msgstr "Añade widgets a tu pantalla de inicio. Para configurarlos, ve a la pestaña Widgets del menú de la izquierda. Elige entre los widgets predefinidos, como \"Seguir viendo\", \"Siguiente\" y \"Canciones favoritas\", o configura los tuyos propios utilizando cualquier fuente de complemento. A continuación, seleccione la vista y el tipo de visualización que desea utilizar para cada widget. Para los widgets personalizados, también puedes establecer el nombre, el método de ordenación y el límite."
+msgstr "Añade widgets a la pantalla de inicio. Para configurarlos, ir a la pestaña Widgets del menú de la izquierda. Se puede elegir entre widgets predefinidos, como 'Seguir viendo', 'Siguiente' y 'Canciones que gustan', o configurar otros propios con cualquier fuente de plugin. Después, seleccionar la vista y el tipo de visualización de cada widget. En los widgets personalizados también se pueden establecer el nombre, el método de ordenación y el límite."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31430"
@@ -880,47 +880,47 @@ msgstr "Restablecer los widgets de la pantalla de inicio"
 # /16x9/Content_Settings.xml
 msgctxt "#31530"
 msgid "Reset home widgets to Copacetic defaults: 1. Continue watching 2. Next up 3. Latest movies 4. Latest TV shows"
-msgstr "Restablecer los widgets de inicio a los valores predeterminados de Copacetic: 1. Seguir viendo 2. Siguiente 3. Últimas películas 4. Últimas series"
+msgstr "Restablecer los widgets de inicio a los valores por defecto de Copacetic: 1. Seguir viendo 2. Siguiente 3. Últimas películas 4. Últimos programas de TV"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31431"
 msgid "Are you sure you want to reset all home widgets back to default?"
-msgstr "¿Estás seguro de que quieres restablecer todos los widgets de inicio a los valores predeterminados?"
+msgstr "¿Restablecer todos los widgets de inicio a los valores por defecto?"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31704"
 msgid "Enable global search on the home screen"
-msgstr ""
+msgstr "Activar búsqueda global en la pantalla de inicio"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31705"
 msgid "Configure global search"
-msgstr ""
+msgstr "Configurar búsqueda global"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31706"
 msgid "Enable global search for this media type"
-msgstr ""
+msgstr "Activar búsqueda global para este tipo de contenido"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31707"
 msgid "Include 'plot' field in this search"
-msgstr ""
+msgstr "Incluir campo 'argumento' en esta búsqueda"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31708"
 msgid "Include 'tag' field in this search"
-msgstr ""
+msgstr "Incluir campo 'etiqueta' en esta búsqueda"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31709"
 msgid "Include 'biography' field in this search"
-msgstr ""
+msgstr "Incluir campo 'biografía' en esta búsqueda"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31710"
 msgid "Include 'review' field in this search"
-msgstr ""
+msgstr "Incluir campo 'reseña' en esta búsqueda"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31442"
@@ -930,7 +930,7 @@ msgstr "Activar salvapantallas"
 # /16x9/Content_Settings.xml
 msgctxt "#31542"
 msgid "After 10 seconds of inactivity, the home menu will be hidden, allowing the background artwork slideshow to run as a screensaver."
-msgstr "Tras 10 segundos de inactividad, el menú de inicio se ocultará, permitiendo que el pase de diapositivas de ilustraciones en segundo plano funcione como salvapantallas."
+msgstr "Tras 10 segundos de inactividad, el menú de inicio se oculta y la presentación del arte de fondo funciona como salvapantallas."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31443"
@@ -945,52 +945,52 @@ msgstr "Clearlogos se mostrará como parte del salvapantallas cuando esté dispo
 # /16x9/Content_Settings.xml
 msgctxt "#31444"
 msgid "Furniture to include"
-msgstr ""
+msgstr "Elementos a incluir"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31544"
 msgid "Choose the furniture you wish to show in the top-right corner of the home screen. Note that for weather information to be included, you must first install a weather add-on and ensure it is enabled under Settings > Services > Weather."
-msgstr ""
+msgstr "Elegir el mobiliario a mostrar en la esquina superior derecha de la pantalla inicial. Nota: Para incluir para la información del tiempo, primero se debe instralar un Addon de tiempo y asegurar de que está activo en Ajustes > Servicios > El Tiempo."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31724"
 msgid "Clock"
-msgstr ""
+msgstr "Reloj"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31725"
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31726"
 msgid "Clock and date"
-msgstr ""
+msgstr "Reloj y fecha"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31727"
 msgid "Clock, date and weather"
-msgstr ""
+msgstr "Reloj, fecha y clima"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31728"
 msgid "Make persistent across entire home screen, including widgets"
-msgstr ""
+msgstr "Hacer persistente en todas las pantallas, incluyendo los widgets"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31729"
 msgid "Enable second background slideshow"
-msgstr ""
+msgstr "Activar presentación secundaria de fondo"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31730"
 msgid "Limit second background slideshow to..."
-msgstr ""
+msgstr "Limitar segundos de presentación secundaria de fondo a..."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31731"
 msgid "Start times"
-msgstr ""
+msgstr "Tiempos de inicio"
 
 # Widgets
 # /16x9/Content_Settings.xml
@@ -1006,57 +1006,57 @@ msgstr "Configurar widgets"
 # /16x9/Content_Settings.xml
 msgctxt "#31701"
 msgid "Movement"
-msgstr ""
+msgstr "Movimiento"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31496"
 msgid "Spotlight content with auto scroll"
-msgstr ""
+msgstr "Resaltar contenido con desplazamiento automático"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31596"
 msgid "Widget will move forward one place every 10 seconds while system is idle. When combined with trailer autoplay option below to allow for each item's trailer to be played automatically as soon as the previous trailer is finished while system is idle."
-msgstr ""
+msgstr "El widget se moverá hacia adelante cada 10 segundos mientras el equipo esté en reposo. Cuando se combina con la opción de reproducción automática de tráilers de abajo se reproducirá el tráiler del siguiente elemento inmediatamente cuando el sistema esté en reposo."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31467"
 msgid "Automatically play trailers for movies or tv shows in this widget"
-msgstr ""
+msgstr "Reproducir tráilers automáticamente para películas y programas de tv en este widget"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31567"
 msgid "Trailers will be played back automatically from any widgets showing movies or tv shows. Enable 'Spotlight content with auto scroll' option above to create a dynamic playlist of trailers for all items in the widget. Set delay in seconds before trailer playback starts under Extras > Trailer autoplay"
-msgstr ""
+msgstr "Se reproducirán automáticamente los trailers en cualquier widget que muestre una película o programa de tv. Activar la opción 'Destacar contenido con desplazamiento automático' de arriba creará una lista dinámica de tráilers de todos los elementos de este widget. Se ajusta el retardo en segundos antes del tráiler en Extras > Autoreproducción de tráilers"
 
 # /16x9/Variables_Labels_Media.xml
 msgctxt "#31476"
 msgid "Enable clearlogos"
-msgstr ""
+msgstr "Activar clearlogos"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31498"
 msgid "Prefer keyart for poster views"
-msgstr ""
+msgstr "Preferir keyart para las vistas de carteles"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31598"
 msgid "Remember 'keyart' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'keyart' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr ""
+msgstr "'keyart' es un tipo de arte personalizado. Para que los scrapers lo obtengan de forma local o remota, hay que asegurarse de que 'keyart' está en las listas de tipos de arte permitidos para películas y/o programas de TV. Se puede hacer eligiendo 'Ajustes Recomendados de Kodi' en Copacetic > General, o en Ajustes > Contenido > Vídeos > Arte."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31499"
 msgid "Prefer landscape art for fanart views"
-msgstr ""
+msgstr "Preferir arte apaisado para las vistas de fanart"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31599"
 msgid "Remember 'landscape' is a custom art type. To ensure it is fetched locally or remotely by scrapers, make sure 'landscape' is included in your art type whitelists for movies and / or tv shows. You can do this by choosing 'Recommended Kodi Settings' under Copacetic > General, or by navigating to Settings > Media > Videos > Artwork."
-msgstr "Recuerda que 'apaisado' es un tipo de arte personalizado. Para asegurarse que se obtiene localmente o remotamente por los scrapers, asegúrate de que el tipo 'apaisado' está incluido en la lista de tipos admitidos para películas o series de tv. Pueds hacerlo escogiendo 'Ajustes Recomendados de Kodi' en Copacetic > General, o en Ajustes > Contenido > Vídeos > Arte."
+msgstr "'apaisado' es un tipo de arte personalizado. Para que los scrapers lo obtengan de forma local o remota, hay que asegurarse de que 'apaisado' está en las listas de tipos de arte permitidos para películas y/o programas de TV. Se puede hacer eligiendo 'Ajustes Recomendados de Kodi' en Copacetic > General, o en Ajustes > Contenido > Vídeos > Arte."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31477"
 msgid "Prefer thumbnails for episodes instead of tv show fanart"
-msgstr "Preferir miniaturas para episodios en lugar de fanart de series de tv"
+msgstr "Preferir miniaturas para episodios en lugar de fanart de programas de tv"
 
 # Views
 # /16x9/Content_Settings.xml
@@ -1077,7 +1077,7 @@ msgstr "Desactivar el menú de opciones ocultas"
 # /16x9/Content_Settings.xml
 msgctxt "#31586"
 msgid "With koisk mode enabled, you have the option to completely disable the hidden options menu. Warning: This will limit your ability to switch between views, change sort method, filter or search."
-msgstr "Con el modo quiosco activado, tienes la opción de desactivar completamente el menú de opciones ocultas. Advertencia: Esto limitará la capacidad de cambiar entre vistas, cambiar el método de ordenación, filtrar o buscar."
+msgstr "Con el modo quiosco activado, se puede desactivar por completo el menú de opciones oculto. Advertencia: esto limita la posibilidad de cambiar de vista, cambiar el método de ordenación, filtrar o buscar."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31488"
@@ -1087,12 +1087,12 @@ msgstr "Añadir acceso directo del menú de apagado al menú de vistas ocultas"
 # /16x9/Content_Settings.xml
 msgctxt "#31441"
 msgid "Add movement to fullscreen artwork"
-msgstr "Añadir movimiento a las ilustraciones a pantalla completa"
+msgstr "Añadir movimiento al arte a pantalla completa"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31541"
 msgid "Adds a subtle 'Ken Burns effect'-style pan and zoom to the fullscreen background artwork."
-msgstr "Añade una sutil panorámica y zoom al estilo del \"efecto Ken Burns\" a las ilustraciones de fondo en pantalla completa."
+msgstr "Añade una sutil panorámica y zoom al estilo del 'efecto Ken Burns' al arte de fondo a pantalla completa."
 
 # Views
 # /16x9/Content_Settings.xml
@@ -1113,7 +1113,7 @@ msgstr "Activar desplazamiento en títulos largos en lugar de truncarlos (...)"
 # /16x9/Content_Settings.xml
 msgctxt "#31447"
 msgid "Enable view for add-on and program windows"
-msgstr "Activar la vista de ventanas de add-on y programas"
+msgstr "Activar la vista de ventanas de Addon y programas"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31734"
@@ -1138,12 +1138,12 @@ msgstr "Escoge cuán grandes se presentarán los elementos en las vistas de Parr
 # /16x9/Content_Settings.xml
 msgctxt "#31449"
 msgid "Dim artwork for watched items or disabled add-ons"
-msgstr "Atenuar las ilustraciones de los elementos supervisados o los complementos desactivados"
+msgstr "Atenuar el arte de los elementos vistos o de los Addons desactivados"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31450"
 msgid "Checkmarks for watched items or enabled add-ons"
-msgstr "Marcas de verificación de elementos supervisados o complementos activados"
+msgstr "Marcas de verificación de elementos supervisados o Addons activados"
 
 # Customisations
 # /16x9/Content_Settings.xml
@@ -1154,7 +1154,7 @@ msgstr "Mostrar recuento de episodios no vistos"
 # /16x9/Content_Settings.xml
 msgctxt "#31551"
 msgid "Display the total number of unwatched episodes for a tv show or season on top of the progress bar."
-msgstr "Muestra el número total de episodios no vistos de una serie o temporada en la parte superior de la barra de progreso."
+msgstr "Muestra el número total de episodios no vistos de una programa de tv o temporada en la parte superior de la barra de progreso."
 
 # /16x9/Content_Settings.xml
 # /16x9/Variables_Labels_Windows.xml
@@ -1165,7 +1165,7 @@ msgstr "Clasificación preferente"
 # /16x9/Content_Settings.xml
 msgctxt "#31552"
 msgid "Choose the classification system to use when displaying age rating flags. If your preferred classication system is not present, please request it on the forum."
-msgstr "Elige el sistema de clasificación que se utilizará al mostrar los indicadores de clasificación por edades. Si tu sistema de clasificación preferido no está presente, solicítalo en el foro."
+msgstr "Permite elegir el sistema de clasificación por edades que se usa en los indicadores. Si el sistema preferido no está, se puede solicitar en el foro."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31453"
@@ -1180,7 +1180,7 @@ msgstr "Cuando está activada, pulsa hacia abajo en las barras de desplazamiento
 # /16x9/Content_Settings.xml
 msgctxt "#31454"
 msgid "Liked song rating threshold"
-msgstr "Umbral de valoración de la canción Me gusta"
+msgstr "Umbral de valoración de la canción me gusta"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31716"
@@ -1190,7 +1190,7 @@ msgstr "Preferir gris claro para el color del texto del argumento en las vistas 
 # /16x9/Content_Settings.xml
 msgctxt "#31554"
 msgid "Overlay a binary user rating system (liked or not) on top of standard song user ratings. User ratings equal to or above this threshold are 'liked'. You can 'like' (set a user rating equivalent to the threshold) or 'unlike' (clear user rating) a song via the context menu, or embedded music player if enabled under Extras. The threshold will also be used by the 'Liked songs' widget. Set to 'Off' to disable."
-msgstr "Superponer un sistema binario de valoración de usuarios (me gusta o no me gusta) sobre las valoraciones estándar de usuarios de canciones. Las valoraciones de usuario iguales o superiores a este umbral son \"me gusta\". Puedes \"gustar\" (establecer una valoración de usuario equivalente al umbral) o \"no gustar\" (borrar la valoración de usuario) una canción a través del menú contextual, o del reproductor de música integrado si está habilitado en Extras. El umbral también será utilizado por el widget \"Canciones que han gustado\". Para desactivarlo, selecciona \"Desactivado\"."
+msgstr "Superpone un sistema binario de valoración (gusta o no) sobre las valoraciones de usuario estándar de las canciones. Las valoraciones iguales o superiores a este umbral cuentan como 'gusta'. Se puede marcar 'gusta' (establecer una valoración igual al umbral) o 'no gusta' (borrar la valoración) en una canción desde el menú contextual, o desde el reproductor de música integrado si está activado en Extras. El umbral también lo usa el widget 'Canciones que gustan'. Poner en 'Apagado' para desactivarlo."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31484"
@@ -1250,17 +1250,17 @@ msgstr "Activar el widget Up Next durante la reproducción"
 # /16x9/Content_Settings.xml
 msgctxt "#31590"
 msgid "Up Next is a third-party addon that enabled Netflix-style autoplay of the next episode with an 'Are you still watching' prompt. Selecting this option will install and enable the addon, which can be configured under Add-ons."
-msgstr ""
+msgstr "A Continuación es un Addon de terceros que habilita la reproducción automática a lo Netflix del siguiente episodio con una pregunta de '¿Sigues ahi?'. Elegir esta opción instalará y activará este Addon, que se puede configurar en Addons."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31491"
 msgid "Choose artwork type to display in Up Next widget"
-msgstr "Elige el tipo de obra que se mostrará en el widget Up Next"
+msgstr "Permite elegir el tipo de arte que se muestra en el widget Up Next"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31591"
 msgid "Choose between different layout options for the Up Next widget that will appear on the screen as an episode concludes."
-msgstr ""
+msgstr "Escoger entre disposiciones diferentes de widget A Continuación que aparecerá cuando un episodio termine."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31455"
@@ -1300,27 +1300,27 @@ msgstr "Pantalla de visualización portada del álbum"
 # /16x9/Content_Settings.xml
 msgctxt "#31829"
 msgid "Large"
-msgstr ""
+msgstr "Grande"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31830"
 msgid "Small"
-msgstr ""
+msgstr "Pequeño"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31482"
 msgid "Vertical small"
-msgstr ""
+msgstr "Vertical pequeño"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31483"
 msgid "Vertical large"
-msgstr ""
+msgstr "Vertical grande"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31415"
 msgid "Horizontal"
-msgstr ""
+msgstr "Horizontal"
 
 # Experiments
 # /16x9/Content_Settings.xml
@@ -1331,42 +1331,42 @@ msgstr "Usar el recuento de no vistos en la información detallada"
 # /16x9/Content_Settings.xml
 msgctxt "#31570"
 msgid "Replaced 'A/B watched' with 'X/Y unwatched' in all info lines. This information duplicates the unwatched episode count indicator, which can be enabled under Customisations and is integrated into the progress bar."
-msgstr "Se ha sustituido \"A/B vistos\" por \"X/Y no vistos\" en todas las líneas de información. Esta información duplica el indicador de episodios no vistos, que puede activarse en Personalizaciones y está integrado en la barra de progreso."
+msgstr "Se ha sustituido 'A/B vistos' por 'X/Y no vistos' en todas las líneas de información. Esta información duplica el indicador de episodios no vistos, que se puede activar en Personalizaciones y está integrado en la barra de progreso."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31471"
 msgid "Enable 'Fanart' display layout for Grid view in Pictures window"
-msgstr ""
+msgstr "Activar disposición 'Fanart' para la vista Parrilla la ventana de Imágenes"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31571"
 msgid "Enables Grid view fanart layout for the pictures window. Because pictures can take any aspect ratio, it is recommended to stick to square layouts for the optimal experience. Keep disabled to improve performance."
-msgstr "Activa la vista de cuadrícula para la ventana de imágenes. Debido a que las imágenes pueden tomar cualquier relación de aspecto, se recomienda atenerse a diseños cuadrados para una experiencia óptima. Mantenlo desactivado para mejorar el rendimiento."
+msgstr "Activa la disposición de fanart en vista de cuadrícula en la ventana de imágenes. Como las imágenes pueden tener cualquier relación de aspecto, se recomienda usar disposiciones cuadradas para una experiencia óptima. Dejar desactivado para mejorar el rendimiento."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31714"
 msgid "Enable landscape art for List and Billboard view backgrounds"
-msgstr ""
+msgstr "Activar arte apaisado para los fondos de las vistas Lista y Cartelera"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31712"
 msgid "Prefer landscape art to fanart for backgrounds in List and Billboard views"
-msgstr ""
+msgstr "Preferir arte apaisado al fanart para los fondos de las vistas Lista y Cartelera"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31812"
 msgid "Will allow landscape artwork to be displayed instead of fanarts if landscape art is preferred - even on these two views where logos on the landscape artwork may interfere with readability of the details presented in these views."
-msgstr ""
+msgstr "Permitirá arte apaisado en lugar de mostrar fanarts incluso cuando en esas dos vistas los logos interfieran con la legibilidad de los detalles presentados en ellas."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31702"
 msgid "Move to parent directory automatically if container is empty"
-msgstr ""
+msgstr "Mover a la carpeta padre automaticámente si el contenedor está vacio"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31802"
 msgid "If the current focused container is empty--for example because your filter is set to unwatched episodes and you have no unwatched episodes to view--enabling this will cause Kodi to automatically move to the parent directory."
-msgstr ""
+msgstr "Si el contenedor elegido esta vacío -por ejemplo, porque esté filtrado por no vistos y no haya episodios no vistos- Kodi automáticamente se moverá a la carpeta padre si esto está activado."
 
 # Extras
 # /16x9/Content_Settings.xml
@@ -1377,7 +1377,7 @@ msgstr "Listas incrustadas"
 # /16x9/Content_Settings.xml
 msgctxt "#31458"
 msgid "Enable embedded lists for sets, tv shows and artists"
-msgstr "Activar listas incrustadas para sagas, series y artistas"
+msgstr "Activar listas incrustadas para sagas, programas de tv e artistas"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31558"
@@ -1397,7 +1397,7 @@ msgstr "Activar el reproductor de música integrado"
 # /16x9/Content_Settings.xml
 msgctxt "#31560"
 msgid "View and control music playback from anywhere in Kodi with the music player widget, which is embedded into each unique Copacetic view. If you've set a 'Liked song rating threshold' under Customisations, you'll also be able to mark songs as 'Liked' straight from the widget or jump straight to a view of the currently playing artist."
-msgstr "Visualiza y controla la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista única de Copacetic. Si has establecido un \"umbral de clasificación de canciones que te gustan\" en Personalizaciones, también podrás marcar canciones como \"Me gusta\" directamente desde el widget o saltar directamente a una vista del artista que se esté reproduciendo en ese momento."
+msgstr "Permite ver y controlar la reproducción de música desde cualquier lugar de Kodi con el widget del reproductor de música, integrado en cada vista de Copacetic. Si se ha establecido un 'Umbral de valoración de canciones que gustan' en Personalizaciones, también se pueden marcar canciones como 'Gusta' directamente desde el widget o ir directamente a una vista del artista que se está reproduciendo."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31461"
@@ -1412,12 +1412,12 @@ msgstr "Habilitar presentaciones de diapositivas multiart"
 # /16x9/Content_Settings.xml
 msgctxt "#31562"
 msgid "Enjoy more artwork with multiart slideshows, embedded directly into each view. Copacetic will play a slideshow of all available multiart in your library for a given listitem and art type. To add multiart, simply add additional artwork to the same folder as your main artwork with a number appended to the end then rescan the item, e.g. keyart.jpg, keyart1.jpg, keyart2.jpg or filename-poster.jpg, filename-poster1.jpg."
-msgstr "Disfruta de más obras de arte con los pases de diapositivas multiart, integrados directamente en cada vista. Copacetic reproducirá un pase de diapositivas de todas las ilustraciones disponibles en tu biblioteca para un determinado elemento de la lista y tipo de ilustración. Para añadir multiart, simplemente añada ilustraciones adicionales a la misma carpeta que su ilustración principal con un número añadido al final y luego vuelva a escanear el elemento, por ejemplo keyart.jpg, keyart1.jpg, keyart2.jpg o filename-poster.jpg, filename-poster1.jpg."
+msgstr "Permite disfrutar de más arte con presentaciones multiart, integradas directamente en cada vista. Copacetic reproduce una presentación con todo el multiart disponible en la colección para un elemento y tipo de arte. Para añadir multiart, basta con poner arte adicional en la misma carpeta que el arte principal, con un número al final del nombre, y volver a escanear el elemento; por ejemplo keyart.jpg, keyart1.jpg, keyart2.jpg o filename-poster.jpg, filename-poster1.jpg."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31563"
 msgid "Choose how long to display each artwork in the slideshow."
-msgstr "Elige cuánto tiempo quieres que aparezca cada ilustración en el pase de diapositivas."
+msgstr "Permite elegir cuánto tiempo se muestra cada arte en la presentación."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31464"
@@ -1432,7 +1432,7 @@ msgstr "Activar la reproducción automática de tráilers"
 # /16x9/Content_Settings.xml
 msgctxt "#31565"
 msgid "Automatically start fullscreen playback of trailers after a short delay, which you can set below. Stop playback by pressing any direction button. In horizontal views, up/down ends playback with no further action until you scroll. Left/right ends playback and scrolls to the previous/next item, meaning the next trailer will begin automatically after the set delay. Directions are switched in vertical views."
-msgstr "Inicia automáticamente la reproducción a pantalla completa de los tráilers tras un breve retardo, que puedes configurar a continuación. Detener la reproducción pulsando cualquier botón de dirección. En las vistas horizontales, arriba/abajo finaliza la reproducción sin más acciones hasta que te desplaces. Izquierda/derecha finaliza la reproducción y se desplaza al elemento anterior/siguiente, lo que significa que el siguiente tráiler comenzará automáticamente tras el retardo establecido. Las direcciones se cambian en las vistas verticales."
+msgstr "Inicia automáticamente la reproducción a pantalla completa de los tráilers tras un breve retardo, que se puede configurar a continuación. La reproducción se detiene pulsando cualquier botón de dirección. En las vistas horizontales, arriba/abajo detiene la reproducción sin hacer nada más hasta que haya desplazamiento. Izquierda/derecha detiene la reproducción y pasa al elemento anterior/siguiente, por lo que el siguiente tráiler empezará automáticamente tras el retardo establecido. En las vistas verticales las direcciones se intercambian."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31466"
@@ -1442,22 +1442,22 @@ msgstr "Retardo antes de que comience la reproducción (segundos)"
 # /16x9/Content_Settings.xml
 msgctxt "#31566"
 msgid "Choose how long you must wait on a selected movie or tv show before playback of the trailer starts."
-msgstr "Elige cuánto tiempo debes esperar en una película o serie de televisión seleccionada antes de que comience la reproducción del tráiler."
+msgstr "Permite elegir cuánto tiempo hay que esperar sobre una película o programa de TV seleccionado antes de que empiece la reproducción del tráiler."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31468"
 msgid "Autoplay trailers for movies in video library"
-msgstr ""
+msgstr "Autorreproducir tráilers para las películas en la colección de vídeo"
 
 # /16x9/Content_Settings.xml
 msgctxt "#31568"
 msgid "Autoplay can be quickly toggled on/off from the options menu within the video library."
-msgstr ""
+msgstr "La reproducción automática puede encenderse y apagarse rápidamente en el menú de opciones de la colección de vídeo."
 
 # /16x9/Content_Settings.xml
 msgctxt "#31469"
 msgid "Autoplay trailers for tv shows in video library"
-msgstr ""
+msgstr "Reproducir automáticamente los tráilers de los programas de tv de la colección de vídeo"
 
 # /16x9/Variables_Labels_Media.xml
 msgctxt "#31472"
@@ -1509,7 +1509,7 @@ msgstr "Códec de vídeo"
 # /16x9/Content.xml
 msgctxt "#31606"
 msgid "Video resolution"
-msgstr "Resolución de Vídeo"
+msgstr "Resolución de vídeo"
 
 # /16x9/Content.xml
 msgctxt "#31607"
@@ -1549,7 +1549,7 @@ msgstr "Decodificador de vídeo"
 # /16x9/Content.xml
 msgctxt "#31614"
 msgid "Pixel format"
-msgstr "Formato de Píxel"
+msgstr "Formato de píxel"
 
 # /16x9/Content.xml
 msgctxt "#31615"
@@ -1620,7 +1620,7 @@ msgstr "elemento"
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31624"
 msgid "Choose preferred classification ratings..."
-msgstr "Elija el sistema de clasificación preferido..."
+msgstr "Elegir el sistema de clasificación preferido..."
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31625"
@@ -1753,32 +1753,32 @@ msgstr "Feliz Año Nuevo"
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31905"
 msgid "Happy National Popcorn Day"
-msgstr "Feliz día nacional de las palomitas"
+msgstr "Feliz Día Nacional de las Palomitas"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31906"
 msgid "Happy Global Movie Day"
-msgstr "Feliz día internacional del cine"
+msgstr "Feliz Día Internacional del Cine"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31907"
 msgid "Happy Baftas Day"
-msgstr "Feliz día de los Baftas"
+msgstr "Feliz Día de los Baftas"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31908"
 msgid "Happy International Women's Day"
-msgstr "Feliz día internacional de la mujer"
+msgstr "Feliz Día Internacional de la Mujer"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31909"
 msgid "Happy Razzies Day"
-msgstr "Feliz día de los Razzies"
+msgstr "Feliz Día de los Razzies"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31910"
 msgid "Happy Oscars Day"
-msgstr "Feliz día de los Óscar"
+msgstr "Feliz Día de los Óscar"
 
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31911"
@@ -1798,7 +1798,7 @@ msgstr "Eid Mubarak"
 # /16x9/Variables_Labels_Windows.xml
 msgctxt "#31914"
 msgid "Happy Earth Day"
-msgstr "Feliz día de la Tierra"
+msgstr "Feliz Día de la Tierra"
 
 # /16x9/Content_Settings.xml
 #~ msgctxt "#31524"
