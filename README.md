@@ -6,6 +6,20 @@ All designs contained in this work are licensed under the Creative Commons Attri
 To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
 or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
 
+### Install
+---
+Copacetic 3.0 is an alpha for Kodi 22. On Kodi 21, stay on 2.7.0.
+
+1. In *Settings > System > Add-ons*, turn on *Unknown sources*.
+2. In *Settings > File manager*, choose *Add source* and enter `https://realcopacetic.github.io`.
+3. In *Settings > Add-ons*, choose *Install from zip file*, open the source you added and pick `realcopacetic.github.io-1.2.zip`.
+4. Choose *Install from repository > realcopacetic Repository > Video add-ons > Copacetic Helper* and install it. Do this before the skin, even if you already have the helper, or Kodi can stop with a dependency error.
+5. In the same repository, choose *Look and feel > Skin > Copacetic* and install or update it.
+
+Updates then arrive from the same repository.
+
+Coming from 2.7.0 or earlier, your menus, Home rows, views and most skin settings go back to their defaults.
+
 ### Credit
 ---
 * __Dodi Achmad on Unsplash__ for image used in addon [fanart.jpg](https://unsplash.com/photos/3qaojaP-6cE). Free for use under Unsplash licence.
