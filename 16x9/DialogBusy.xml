@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<window>
-	<!-- busydialog, busydialognocancel: closes itself while a trailer request is pending or cancelled, so input flows (each copy's condition names only itself, so it never opens the other) -->
-	<visible>[[Window.Is(busydialog) + Window.IsActive(busydialog)] | [Window.Is(busydialognocancel) + Window.IsActive(busydialognocancel)]] + !String.IsEqual(Window(home).Property(trailer_state),pending) + !String.IsEqual(Window(home).Property(trailer_state),cancelled)</visible>
+<window><!-- busydialog, busydialognocancel -->
+	<!-- Kodi reopens a dialog whose own visible reads true at its opening and can then never close it, so a trailer's wait is dropped here. -->
+	<onload condition="String.IsEqual(Window(home).Property(trailer_state),pending) | String.IsEqual(Window(home).Property(trailer_state),cancelled)">Dialog.Close(busydialog,true)</onload>
+	<onload condition="String.IsEqual(Window(home).Property(trailer_state),pending) | String.IsEqual(Window(home).Property(trailer_state),cancelled)">Dialog.Close(busydialognocancel,true)</onload>
 	<include content="WindowOpenClose_Fade_Delayed_Long_Animation" />
 	<controls>
 		<include content="Busy_Spinner">
